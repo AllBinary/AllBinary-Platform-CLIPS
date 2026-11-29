@@ -1,0 +1,97 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.media.image.comparison
+; jclass ImageComparisonResultFrameCacheable extends Object implements CacheableInterface
+; jfield ImageComparisonResultFrameCacheable frame imageComparisonResult
+(defglobal ?*ImageComparisonResultFrameCacheable__sinit* = 0)
+(deffunction ImageComparisonResultFrameCacheable__clinit ()
+    (if (<> ?*ImageComparisonResultFrameCacheable__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ImageComparisonResultFrameCacheable__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__initFields (?this)
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__init_2 (?this ?p_imageComparisonResult ?p_frame)
+    (bind ?l_imageComparisonResult ?p_imageComparisonResult)
+    (bind ?l_frame ?p_frame)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ImageComparisonResultFrameCacheable__initFields ?this)
+    (jm_setImageComparisonResult_1__hO ?this ?l_imageComparisonResult)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ImageComparisonResultFrameCacheable__uset_frame ?this ?l_frame)
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__new_2 (?p_imageComparisonResult ?p_frame)
+    (ImageComparisonResultFrameCacheable__clinit)
+    (bind ?this (jnew ?*jcid_ImageComparisonResultFrameCacheable* ?*jsize_ImageComparisonResultFrameCacheable*))
+    (ImageComparisonResultFrameCacheable__init_2 ?this ?p_imageComparisonResult ?p_frame)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ImageComparisonResultFrameCacheable__m_getKey_0 (?this)
+    (return (ImageComparisonResultFrameCacheable__uget_frame ?this))
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__m_getFrame_0 (?this)
+    (return (ImageComparisonResultFrameCacheable__uget_frame ?this))
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__m_setFrame_1__pO (?this ?p_frame)
+    (bind ?l_frame ?p_frame)
+    (ImageComparisonResultFrameCacheable__uset_frame ?this ?l_frame)
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0 (?this)
+    (return (ImageComparisonResultFrameCacheable__uget_imageComparisonResult ?this))
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO (?this ?p_imageComparisonResult)
+    (bind ?l_imageComparisonResult ?p_imageComparisonResult)
+    (ImageComparisonResultFrameCacheable__uset_imageComparisonResult ?this ?l_imageComparisonResult)
+    (return 0)
+)
+(deffunction ImageComparisonResultFrameCacheable__m_toString_0 (?this)
+    (bind ?l_stringBuffer (StringMaker__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_append_1__hS ?l_stringBuffer (jr_classNameOf ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_append_1__hS ?l_stringBuffer (jr_str " Frame: "))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_appendlong_1__hO ?l_stringBuffer (jm_getFrame_0 ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (jm_toString_0 ?l_stringBuffer))
+    (return 0)
+)
+

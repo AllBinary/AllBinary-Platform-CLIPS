@@ -1,0 +1,113 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.communication.http.request
+; jclass NameSpaceRequestParamData extends Object
+(defglobal ?*NameSpaceRequestParamData__sinit* = 0)
+(defglobal ?*NameSpaceRequestParamData__sv_NAME* = 0)
+(deffunction NameSpaceRequestParamData__sget_NAME ()
+    (NameSpaceRequestParamData__clinit)
+    (return ?*NameSpaceRequestParamData__sv_NAME*)
+)
+(deffunction NameSpaceRequestParamData__sset_NAME (?v)
+    (NameSpaceRequestParamData__clinit)
+    (bind ?*NameSpaceRequestParamData__sv_NAME* ?v)
+    (return ?v)
+)
+(defglobal ?*NameSpaceRequestParamData__sv_VALUE* = 0)
+(deffunction NameSpaceRequestParamData__sget_VALUE ()
+    (NameSpaceRequestParamData__clinit)
+    (return ?*NameSpaceRequestParamData__sv_VALUE*)
+)
+(deffunction NameSpaceRequestParamData__sset_VALUE (?v)
+    (NameSpaceRequestParamData__clinit)
+    (bind ?*NameSpaceRequestParamData__sv_VALUE* ?v)
+    (return ?v)
+)
+(defglobal ?*NameSpaceRequestParamData__sv_PROPERTIES* = 0)
+(deffunction NameSpaceRequestParamData__sget_PROPERTIES ()
+    (NameSpaceRequestParamData__clinit)
+    (return ?*NameSpaceRequestParamData__sv_PROPERTIES*)
+)
+(deffunction NameSpaceRequestParamData__sset_PROPERTIES (?v)
+    (NameSpaceRequestParamData__clinit)
+    (bind ?*NameSpaceRequestParamData__sv_PROPERTIES* ?v)
+    (return ?v)
+)
+(defglobal ?*NameSpaceRequestParamData__sv_SEP* = 0)
+(deffunction NameSpaceRequestParamData__sget_SEP ()
+    (NameSpaceRequestParamData__clinit)
+    (return ?*NameSpaceRequestParamData__sv_SEP*)
+)
+(deffunction NameSpaceRequestParamData__sset_SEP (?v)
+    (NameSpaceRequestParamData__clinit)
+    (bind ?*NameSpaceRequestParamData__sv_SEP* ?v)
+    (return ?v)
+)
+(defglobal ?*NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR* = 0)
+(deffunction NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR ()
+    (NameSpaceRequestParamData__clinit)
+    (return ?*NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR*)
+)
+(deffunction NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR (?v)
+    (NameSpaceRequestParamData__clinit)
+    (bind ?*NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR* ?v)
+    (return ?v)
+)
+(defglobal ?*NameSpaceRequestParamData__sv_DOCUMENT* = 0)
+(deffunction NameSpaceRequestParamData__sget_DOCUMENT ()
+    (NameSpaceRequestParamData__clinit)
+    (return ?*NameSpaceRequestParamData__sv_DOCUMENT*)
+)
+(deffunction NameSpaceRequestParamData__sset_DOCUMENT (?v)
+    (NameSpaceRequestParamData__clinit)
+    (bind ?*NameSpaceRequestParamData__sv_DOCUMENT* ?v)
+    (return ?v)
+)
+(deffunction NameSpaceRequestParamData__clinit ()
+    (if (<> ?*NameSpaceRequestParamData__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*NameSpaceRequestParamData__sinit* 1)
+    (Object__clinit)
+    (bind ?*NameSpaceRequestParamData__sv_NAME* (jr_str "NAMESPACE_REQUESTDATA_NAME"))
+    (bind ?*NameSpaceRequestParamData__sv_VALUE* (jr_str "INPUT_VALUE"))
+    (bind ?*NameSpaceRequestParamData__sv_PROPERTIES* (jr_str "_PROPERTIES_"))
+    (bind ?*NameSpaceRequestParamData__sv_SEP* (jr_str "_DOT_"))
+    (bind ?*NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR* (jr_str "_PROPDOT_"))
+    (bind ?*NameSpaceRequestParamData__sv_DOCUMENT* (jr_str "NAMESPACE_REQUESTDATA_DOCUMENT"))
+    (return 0)
+)
+(deffunction NameSpaceRequestParamData__initFields (?this)
+    (return 0)
+)
+(deffunction NameSpaceRequestParamData__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (NameSpaceRequestParamData__initFields ?this)
+    (return 0)
+)
+(deffunction NameSpaceRequestParamData__new_0 ()
+    (NameSpaceRequestParamData__clinit)
+    (bind ?this (jnew ?*jcid_NameSpaceRequestParamData* ?*jsize_NameSpaceRequestParamData*))
+    (NameSpaceRequestParamData__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+

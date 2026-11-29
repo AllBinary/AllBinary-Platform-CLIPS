@@ -1,0 +1,73 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.canvas.transition.progress
+; jclass ProgressCanvasFactory extends Object
+(defglobal ?*ProgressCanvasFactory__sinit* = 0)
+(defglobal ?*ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN* = 0)
+(deffunction ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN ()
+    (ProgressCanvasFactory__clinit)
+    (return ?*ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN*)
+)
+(deffunction ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN (?v)
+    (ProgressCanvasFactory__clinit)
+    (bind ?*ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN* ?v)
+    (return ?v)
+)
+(deffunction ProgressCanvasFactory__clinit ()
+    (if (<> ?*ProgressCanvasFactory__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ProgressCanvasFactory__sinit* 1)
+    (Object__clinit)
+    (bind ?*ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN* (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0)))
+    (return 0)
+)
+(deffunction ProgressCanvasFactory__initFields (?this)
+    (return 0)
+)
+(deffunction ProgressCanvasFactory__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (ProgressCanvasFactory__initFields ?this))
+)
+(deffunction ProgressCanvasFactory__new_0 ()
+    (ProgressCanvasFactory__clinit)
+    (bind ?this (jnew ?*jcid_ProgressCanvasFactory* ?*jsize_ProgressCanvasFactory*))
+    (ProgressCanvasFactory__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ProgressCanvasFactory__s_getInstance_0 ()
+    (ProgressCanvasFactory__clinit)
+    (if (= (ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN) (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) then
+        (ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN (AndroidBasicTitleProgressBar__new_3 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (return (ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN))
+    (return 0)
+)
+(deffunction ProgressCanvasFactory__s_getLazyInstance_0 ()
+    (ProgressCanvasFactory__clinit)
+    (return (NullPaintable__s_getInstance_0))
+    (return 0)
+)
+

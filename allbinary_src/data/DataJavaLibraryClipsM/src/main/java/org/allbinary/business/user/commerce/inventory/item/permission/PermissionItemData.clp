@@ -1,0 +1,112 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.business.user.commerce.inventory.item.permission
+; jclass PermissionItemData extends Object
+(defglobal ?*PermissionItemData__sinit* = 0)
+(defglobal ?*PermissionItemData__sv_WHO* = 0)
+(deffunction PermissionItemData__sget_WHO ()
+    (PermissionItemData__clinit)
+    (return ?*PermissionItemData__sv_WHO*)
+)
+(deffunction PermissionItemData__sset_WHO (?v)
+    (PermissionItemData__clinit)
+    (bind ?*PermissionItemData__sv_WHO* ?v)
+    (return ?v)
+)
+(defglobal ?*PermissionItemData__sv_WHAT* = 0)
+(deffunction PermissionItemData__sget_WHAT ()
+    (PermissionItemData__clinit)
+    (return ?*PermissionItemData__sv_WHAT*)
+)
+(deffunction PermissionItemData__sset_WHAT (?v)
+    (PermissionItemData__clinit)
+    (bind ?*PermissionItemData__sv_WHAT* ?v)
+    (return ?v)
+)
+(defglobal ?*PermissionItemData__sv_TYPE* = 0)
+(deffunction PermissionItemData__sget_TYPE ()
+    (PermissionItemData__clinit)
+    (return ?*PermissionItemData__sv_TYPE*)
+)
+(deffunction PermissionItemData__sset_TYPE (?v)
+    (PermissionItemData__clinit)
+    (bind ?*PermissionItemData__sv_TYPE* ?v)
+    (return ?v)
+)
+(defglobal ?*PermissionItemData__sv_START_TIME* = 0)
+(deffunction PermissionItemData__sget_START_TIME ()
+    (PermissionItemData__clinit)
+    (return ?*PermissionItemData__sv_START_TIME*)
+)
+(deffunction PermissionItemData__sset_START_TIME (?v)
+    (PermissionItemData__clinit)
+    (bind ?*PermissionItemData__sv_START_TIME* ?v)
+    (return ?v)
+)
+(defglobal ?*PermissionItemData__sv_END_TIME* = 0)
+(deffunction PermissionItemData__sget_END_TIME ()
+    (PermissionItemData__clinit)
+    (return ?*PermissionItemData__sv_END_TIME*)
+)
+(deffunction PermissionItemData__sset_END_TIME (?v)
+    (PermissionItemData__clinit)
+    (bind ?*PermissionItemData__sv_END_TIME* ?v)
+    (return ?v)
+)
+(defglobal ?*PermissionItemData__sv_REMOTE_ADDR* = 0)
+(deffunction PermissionItemData__sget_REMOTE_ADDR ()
+    (PermissionItemData__clinit)
+    (return ?*PermissionItemData__sv_REMOTE_ADDR*)
+)
+(deffunction PermissionItemData__sset_REMOTE_ADDR (?v)
+    (PermissionItemData__clinit)
+    (bind ?*PermissionItemData__sv_REMOTE_ADDR* ?v)
+    (return ?v)
+)
+(deffunction PermissionItemData__clinit ()
+    (if (<> ?*PermissionItemData__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*PermissionItemData__sinit* 1)
+    (Object__clinit)
+    (bind ?*PermissionItemData__sv_WHO* (jr_str "PERMISSIONSITEM_WHO"))
+    (bind ?*PermissionItemData__sv_WHAT* (jr_str "PERMISSIONSITEM_WHAT"))
+    (bind ?*PermissionItemData__sv_TYPE* (jr_str "PERMISSIONSITEM_TYPE"))
+    (bind ?*PermissionItemData__sv_START_TIME* (jr_str "PERMISSIONSITEM_START_TIME"))
+    (bind ?*PermissionItemData__sv_END_TIME* (jr_str "PERMISSIONSITEM_END_TIME"))
+    (bind ?*PermissionItemData__sv_REMOTE_ADDR* (jr_str "PERMISSIONSITEM_REMOTE_ADDR"))
+    (return 0)
+)
+(deffunction PermissionItemData__initFields (?this)
+    (return 0)
+)
+(deffunction PermissionItemData__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (PermissionItemData__initFields ?this))
+)
+(deffunction PermissionItemData__new_0 ()
+    (PermissionItemData__clinit)
+    (bind ?this (jnew ?*jcid_PermissionItemData* ?*jsize_PermissionItemData*))
+    (PermissionItemData__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+

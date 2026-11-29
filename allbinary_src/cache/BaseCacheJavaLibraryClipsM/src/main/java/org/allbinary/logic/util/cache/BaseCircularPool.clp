@@ -75,12 +75,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N66262 TRUE)
+    (bind ?jfirst_N66710 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66262) then
+        (if (not ?jfirst_N66710) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N66262 FALSE)
+        (bind ?jfirst_N66710 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

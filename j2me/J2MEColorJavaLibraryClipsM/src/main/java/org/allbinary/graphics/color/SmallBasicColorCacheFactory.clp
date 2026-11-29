@@ -94,12 +94,12 @@
     (bind ?l_colorAsInt ?p_colorAsInt)
     (bind ?l_basicColor 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N66558 TRUE)
+    (bind ?jfirst_N66862 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66558) then
+        (if (not ?jfirst_N66862) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N66558 FALSE)
+        (bind ?jfirst_N66862 FALSE)
         (if (not (< ?l_index (SmallBasicColorCacheFactory__uget_SIZE ?this))) then
             (break)
         )

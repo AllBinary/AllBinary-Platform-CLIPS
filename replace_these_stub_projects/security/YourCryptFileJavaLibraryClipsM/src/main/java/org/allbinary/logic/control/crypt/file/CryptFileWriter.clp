@@ -1,0 +1,40 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.control.crypt.file
+; jclass CryptFileWriter extends Object
+(defglobal ?*CryptFileWriter__sinit* = 0)
+(deffunction CryptFileWriter__clinit ()
+    (if (<> ?*CryptFileWriter__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*CryptFileWriter__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction CryptFileWriter__initFields (?this)
+    (return 0)
+)
+(deffunction CryptFileWriter__init_2 (?this ?p_decryptedExtension ?p_encryptedExtension)
+    (bind ?l_decryptedExtension ?p_decryptedExtension)
+    (bind ?l_encryptedExtension ?p_encryptedExtension)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CryptFileWriter__initFields ?this)
+    (return 0)
+)
+(deffunction CryptFileWriter__new_2 (?p_decryptedExtension ?p_encryptedExtension)
+    (CryptFileWriter__clinit)
+    (bind ?this (jnew ?*jcid_CryptFileWriter* ?*jsize_CryptFileWriter*))
+    (CryptFileWriter__init_2 ?this ?p_decryptedExtension ?p_encryptedExtension)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction CryptFileWriter__m_write_2__pOO (?this ?p_fileAbPath ?p_document)
+    (bind ?l_fileAbPath ?p_fileAbPath)
+    (bind ?l_document ?p_document)
+    (return 0)
+)
+

@@ -1,0 +1,57 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.image.opengles
+; jclass OpenGLStrings extends Object
+; jfield OpenGLStrings GL_ERROR_LABEL SET
+(defglobal ?*OpenGLStrings__sinit* = 0)
+(defglobal ?*OpenGLStrings__sv_instance* = 0)
+(deffunction OpenGLStrings__sget_instance ()
+    (OpenGLStrings__clinit)
+    (return ?*OpenGLStrings__sv_instance*)
+)
+(deffunction OpenGLStrings__sset_instance (?v)
+    (OpenGLStrings__clinit)
+    (bind ?*OpenGLStrings__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction OpenGLStrings__clinit ()
+    (if (<> ?*OpenGLStrings__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*OpenGLStrings__sinit* 1)
+    (Object__clinit)
+    (bind ?*OpenGLStrings__sv_instance* (OpenGLStrings__new_0))
+    (return 0)
+)
+(deffunction OpenGLStrings__initFields (?this)
+    (OpenGLStrings__uset_GL_ERROR_LABEL ?this (jr_str "GLError: "))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (OpenGLStrings__uset_SET ?this (jr_str "set(GL10)"))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLStrings__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (OpenGLStrings__initFields ?this))
+)
+(deffunction OpenGLStrings__new_0 ()
+    (OpenGLStrings__clinit)
+    (bind ?this (jnew ?*jcid_OpenGLStrings* ?*jsize_OpenGLStrings*))
+    (OpenGLStrings__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction OpenGLStrings__s_getInstance_0 ()
+    (OpenGLStrings__clinit)
+    (return (OpenGLStrings__sget_instance))
+    (return 0)
+)
+

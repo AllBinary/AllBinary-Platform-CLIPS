@@ -1,0 +1,94 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2022 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.animation.image
+; jclass AnimationFactoryInitializationVisitor extends Object
+; jfield AnimationFactoryInitializationVisitor width height dx dy originalDx originalDy
+(defglobal ?*AnimationFactoryInitializationVisitor__sinit* = 0)
+(deffunction AnimationFactoryInitializationVisitor__clinit ()
+    (if (<> ?*AnimationFactoryInitializationVisitor__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*AnimationFactoryInitializationVisitor__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction AnimationFactoryInitializationVisitor__initFields (?this)
+    (return 0)
+)
+(deffunction AnimationFactoryInitializationVisitor__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (AnimationFactoryInitializationVisitor__initFields ?this))
+)
+(deffunction AnimationFactoryInitializationVisitor__new_0 ()
+    (AnimationFactoryInitializationVisitor__clinit)
+    (bind ?this (jnew ?*jcid_AnimationFactoryInitializationVisitor* ?*jsize_AnimationFactoryInitializationVisitor*))
+    (AnimationFactoryInitializationVisitor__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction AnimationFactoryInitializationVisitor__m_visit_0 (?this)
+    (return 0)
+)
+(deffunction AnimationFactoryInitializationVisitor__m_toString_0 (?this)
+    (bind ?l_commonSeps (CommonSeps__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_commonLabels (CommonLabels__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_stringBuffer (StringMaker__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_appendfloat_1__hD (jm_append_1__hS ?l_stringBuffer (jgetf_DX_LABEL (PositionStrings__s_getInstance_0))) (jd2f (float (AnimationFactoryInitializationVisitor__uget_dx ?this))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_appendfloat_1__hD (jm_append_1__hS ?l_stringBuffer (jgetf_DY_LABEL (PositionStrings__s_getInstance_0))) (jd2f (float (AnimationFactoryInitializationVisitor__uget_dy ?this))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_append_1__hS ?l_stringBuffer (jgetf_WIDTH_LABEL ?l_commonLabels))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_appendint_1__hI ?l_stringBuffer (AnimationFactoryInitializationVisitor__uget_width ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_append_1__hS ?l_stringBuffer (jgetf_SPACE ?l_commonSeps))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_append_1__hS ?l_stringBuffer (jgetf_HEIGHT_LABEL ?l_commonLabels))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_appendint_1__hI ?l_stringBuffer (AnimationFactoryInitializationVisitor__uget_height ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (jm_toString_0 ?l_stringBuffer))
+    (return 0)
+)
+

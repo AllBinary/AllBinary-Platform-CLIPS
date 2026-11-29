@@ -1,0 +1,75 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.android.input
+; jclass VirtualKeyboard extends Object
+(defglobal ?*VirtualKeyboard__sinit* = 0)
+(defglobal ?*VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD* = 0)
+(deffunction VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD ()
+    (VirtualKeyboard__clinit)
+    (return ?*VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD*)
+)
+(deffunction VirtualKeyboard__sset_NULL_VIRTUAL_KEYBOARD (?v)
+    (VirtualKeyboard__clinit)
+    (bind ?*VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD* ?v)
+    (return ?v)
+)
+(deffunction VirtualKeyboard__clinit ()
+    (if (<> ?*VirtualKeyboard__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*VirtualKeyboard__sinit* 1)
+    (Object__clinit)
+    (bind ?*VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD* (VirtualKeyboard__new_0))
+    (return 0)
+)
+(deffunction VirtualKeyboard__initFields (?this)
+    (return 0)
+)
+(deffunction VirtualKeyboard__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (VirtualKeyboard__initFields ?this))
+)
+(deffunction VirtualKeyboard__new_0 ()
+    (VirtualKeyboard__clinit)
+    (bind ?this (jnew ?*jcid_VirtualKeyboard* ?*jsize_VirtualKeyboard*))
+    (VirtualKeyboard__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction VirtualKeyboard__m_onEvent_1__pO (?this ?p_eventObject)
+    (bind ?l_eventObject ?p_eventObject)
+    (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO (?this ?p_virtualKeyboardEvent)
+    (bind ?l_virtualKeyboardEvent ?p_virtualKeyboardEvent)
+    (return 0)
+)
+(deffunction VirtualKeyboard__m_forceHide_0 (?this)
+    (return 0)
+)
+(deffunction VirtualKeyboard__m_hide_0 (?this)
+    (return 0)
+)
+

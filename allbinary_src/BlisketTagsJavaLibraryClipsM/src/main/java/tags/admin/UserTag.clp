@@ -1,0 +1,180 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage tags.admin
+; jclass UserTag extends StoreValidationTransformTag
+; jfield UserTag role
+(defglobal ?*UserTag__sinit* = 0)
+(deffunction UserTag__clinit ()
+    (if (<> ?*UserTag__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*UserTag__sinit* 1)
+    (StoreValidationTransformTag__clinit)
+    (return 0)
+)
+(deffunction UserTag__initFields (?this)
+    (return 0)
+)
+(deffunction UserTag__init_0 (?this)
+    (StoreValidationTransformTag__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (UserTag__initFields ?this)
+    (return 0)
+)
+(deffunction UserTag__new_0 ()
+    (UserTag__clinit)
+    (bind ?this (jnew ?*jcid_UserTag* ?*jsize_UserTag*))
+    (UserTag__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction UserTag__m_setRole_1__pS (?this ?p_value)
+    (bind ?l_value ?p_value)
+    (UserTag__uset_role ?this ?l_value)
+    (jm_put_2__hSS (jm_getPropertiesHashMap_0 ?this) (UserRoleData__sget_NAME) (UserTag__uget_role ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction UserTag__m_doStartTag_0 (?this)
+    (while TRUE do
+        (if (<> (jm_getCommand_0 ?this) 0) then
+            (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (GLOBALS2__sget_NEW)) 0) then
+                (jm_setName_1__hS ?this (jr_str "New User View"))
+                (if (<> ?*jexc* 0) then
+                    (break)
+                )
+                (jm_setObjectFile_1__hS ?this (jr_str "views.admin.user.NewUserView"))
+                (if (<> ?*jexc* 0) then
+                    (break)
+                )
+            else
+                (if (or (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (jgetf_INSERT (UserTag__uget_commonStrings ?this))) 0) (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (jgetf_INSERT_INTO (SqlStrings__s_getInstance_0))) 0)) then
+                    (jm_setName_1__hS ?this (jr_str "Add Validation User View"))
+                    (if (<> ?*jexc* 0) then
+                        (break)
+                    )
+                    (jm_setObjectFile_1__hS ?this (jr_str "views.admin.user.AddValidationUserView"))
+                    (if (<> ?*jexc* 0) then
+                        (break)
+                    )
+                else
+                    (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (GLOBALS2__sget_VIEW)) 0) then
+                        (jm_setName_1__hS ?this (jr_str "Validation User View"))
+                        (if (<> ?*jexc* 0) then
+                            (break)
+                        )
+                        (jm_setObjectFile_1__hS ?this (jr_str "views.admin.user.ViewValidationUserView"))
+                        (if (<> ?*jexc* 0) then
+                            (break)
+                        )
+                    else
+                        (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (GLOBALS2__sget_EDIT)) 0) then
+                            (jm_setName_1__hS ?this (jr_str "Validation User View"))
+                            (if (<> ?*jexc* 0) then
+                                (break)
+                            )
+                            (jm_setObjectFile_1__hS ?this (jr_str "views.admin.user.EditValidationUserView"))
+                            (if (<> ?*jexc* 0) then
+                                (break)
+                            )
+                        else
+                            (if (or (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (jgetf_UPDATE (UserTag__uget_commonStrings ?this))) 0) (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (jgetf_UPDATE (SqlStrings__s_getInstance_0))) 0)) then
+                                (jm_setName_1__hS ?this (jr_str "Update Validation User View"))
+                                (if (<> ?*jexc* 0) then
+                                    (break)
+                                )
+                                (jm_setObjectFile_1__hS ?this (jr_str "views.admin.user.UpdateValidationUserView"))
+                                (if (<> ?*jexc* 0) then
+                                    (break)
+                                )
+                            else
+                                (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (jgetf_DELETE (UserTag__uget_commonStrings ?this))) 0) then
+                                    (jm_setName_1__hS ?this (jr_str "Delete Validation User View"))
+                                    (if (<> ?*jexc* 0) then
+                                        (break)
+                                    )
+                                    (jm_setObjectFile_1__hS ?this (jr_str "views.admin.user.DeleteValidationUserView"))
+                                    (if (<> ?*jexc* 0) then
+                                        (break)
+                                    )
+                                else
+                                    (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (GLOBALS2__sget_BACKUP)) 0) then
+                                        (jthrow (Exception__new_1 (jr_str "View not implemented")))
+                                        (if (<> ?*jexc* 0) then
+                                            (break)
+                                        )
+                                    else
+                                        (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (GLOBALS2__sget_RESTORE)) 0) then
+                                            (jthrow (Exception__new_1 (jr_str "View not implemented")))
+                                            (if (<> ?*jexc* 0) then
+                                                (break)
+                                            )
+                                        else
+                                            (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (jgetf_DROP (UserTag__uget_commonStrings ?this))) 0) then
+                                                (jthrow (Exception__new_1 (jr_str "View not implemented")))
+                                                (if (<> ?*jexc* 0) then
+                                                    (break)
+                                                )
+                                            else
+                                                (if (= (jm_compareTo_1__hS (jm_getCommand_0 ?this) (jgetf_CREATE (UserTag__uget_commonStrings ?this))) 0) then
+                                                    (jthrow (Exception__new_1 (jr_str "View not implemented")))
+                                                    (if (<> ?*jexc* 0) then
+                                                        (break)
+                                                    )
+                                                else
+                                                    (jthrow (Exception__new_1 (jr_concat (jr_str "No Such View Command: ") (jr_strOf (jm_getCommand_0 ?this)))))
+                                                    (if (<> ?*jexc* 0) then
+                                                        (break)
+                                                    )
+                                                )
+                                            )
+                                        )
+                                    )
+                                )
+                            )
+                        )
+                    )
+                )
+            )
+            (return (StoreValidationTransformTag__m_doStartTag_0 ?this))
+        )
+        (jthrow (Exception__new_1 (jr_str "Command Null")))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (break)
+    )
+    (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+        (bind ?l_e ?*jexc*)
+        (bind ?*jexc* 0)
+        (AbResponseHandler__s_sendJspTagRedirect_2__hUU (UserTag__uget_pageContext ?this) ?l_e)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (return (UserTag__uget_SKIP_BODY ?this))
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

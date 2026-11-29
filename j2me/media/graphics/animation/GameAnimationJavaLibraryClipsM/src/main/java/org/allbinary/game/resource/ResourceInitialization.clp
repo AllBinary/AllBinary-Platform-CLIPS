@@ -1,0 +1,46 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.resource
+; jclass ResourceInitialization extends Init
+(defglobal ?*ResourceInitialization__sinit* = 0)
+(deffunction ResourceInitialization__clinit ()
+    (if (<> ?*ResourceInitialization__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ResourceInitialization__sinit* 1)
+    (Init__clinit)
+    (return 0)
+)
+(deffunction ResourceInitialization__initFields (?this)
+    (return 0)
+)
+(deffunction ResourceInitialization__init_0 (?this)
+    (Init__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (ResourceInitialization__initFields ?this))
+)
+(deffunction ResourceInitialization__new_0 ()
+    (ResourceInitialization__clinit)
+    (bind ?this (jnew ?*jcid_ResourceInitialization* ?*jsize_ResourceInitialization*))
+    (ResourceInitialization__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+

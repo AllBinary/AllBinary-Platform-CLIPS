@@ -1,0 +1,80 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2025 AllBinary 
+; * 
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; * 
+; * Created By: Travis Berthelot 
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.io
+; jclass NullReader extends Reader
+(defglobal ?*NullReader__sinit* = 0)
+(defglobal ?*NullReader__sv_NULL_READER* = 0)
+(deffunction NullReader__sget_NULL_READER ()
+    (NullReader__clinit)
+    (return ?*NullReader__sv_NULL_READER*)
+)
+(deffunction NullReader__sset_NULL_READER (?v)
+    (NullReader__clinit)
+    (bind ?*NullReader__sv_NULL_READER* ?v)
+    (return ?v)
+)
+(deffunction NullReader__clinit ()
+    (if (<> ?*NullReader__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*NullReader__sinit* 1)
+    (Reader__clinit)
+    (bind ?*NullReader__sv_NULL_READER* (NullReader__new_0))
+    (return 0)
+)
+(deffunction NullReader__initFields (?this)
+    (return 0)
+)
+(deffunction NullReader__init_0 (?this)
+    (Reader__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (NullReader__initFields ?this))
+)
+(deffunction NullReader__new_0 ()
+    (NullReader__clinit)
+    (bind ?this (jnew ?*jcid_NullReader* ?*jsize_NullReader*))
+    (NullReader__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction NullReader__m_read_0 (?this)
+    (return -1)
+    (return 0)
+)
+(deffunction NullReader__m_read_3__pAII (?this ?p_cbuf ?p_off ?p_len)
+    (bind ?l_cbuf ?p_cbuf)
+    (bind ?l_off ?p_off)
+    (bind ?l_len ?p_len)
+    (return -1)
+    (return 0)
+)
+(deffunction NullReader__m_ready_0 (?this)
+    (return 0)
+    (return 0)
+)
+(deffunction NullReader__m_skip_1__pL (?this ?p_n)
+    (bind ?l_n ?p_n)
+    (return 0)
+    (return 0)
+)
+(deffunction NullReader__m_close_0 (?this)
+    (return 0)
+)
+

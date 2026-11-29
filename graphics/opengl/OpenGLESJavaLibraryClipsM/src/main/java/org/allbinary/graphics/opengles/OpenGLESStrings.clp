@@ -1,0 +1,166 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.opengles
+; jclass OpenGLESStrings extends Object
+(defglobal ?*OpenGLESStrings__sinit* = 0)
+(deffunction OpenGLESStrings__clinit ()
+    (if (<> ?*OpenGLESStrings__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*OpenGLESStrings__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction OpenGLESStrings__initFields (?this)
+    (return 0)
+)
+(deffunction OpenGLESStrings__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (OpenGLESStrings__initFields ?this))
+)
+(deffunction OpenGLESStrings__new_0 ()
+    (OpenGLESStrings__clinit)
+    (bind ?this (jnew ?*jcid_OpenGLESStrings* ?*jsize_OpenGLESStrings*))
+    (OpenGLESStrings__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction OpenGLESStrings__m_set_1__pO (?this ?p_gl)
+    (bind ?l_gl ?p_gl)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_initFont_3__pOII (?this ?p_gl ?p_width ?p_height)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_width ?p_width)
+    (bind ?l_height ?p_height)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_update_3__pOII (?this ?p_gl ?p_width ?p_height)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_width ?p_width)
+    (bind ?l_height ?p_height)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_drawChar_6__pOOCIII (?this ?p_gl ?p_graphics ?p_character ?p_x ?p_y ?p_anchor)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_graphics ?p_graphics)
+    (bind ?l_character ?p_character)
+    (bind ?l_x ?p_x)
+    (bind ?l_y ?p_y)
+    (bind ?l_anchor ?p_anchor)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_drawChars_8__pOOAIIIII (?this ?p_gl ?p_graphics ?p_data ?p_offset ?p_length ?p_x ?p_y ?p_anchor)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_graphics ?p_graphics)
+    (bind ?l_data ?p_data)
+    (bind ?l_offset ?p_offset)
+    (bind ?l_length ?p_length)
+    (bind ?l_x ?p_x)
+    (bind ?l_y ?p_y)
+    (bind ?l_anchor ?p_anchor)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_drawString_6__pOOSIII (?this ?p_gl ?p_graphics ?p_string ?p_x ?p_y ?p_anchor)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_graphics ?p_graphics)
+    (bind ?l_string ?p_string)
+    (bind ?l_x ?p_x)
+    (bind ?l_y ?p_y)
+    (bind ?l_anchor ?p_anchor)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_drawSubstring_8__pOOSIIIII (?this ?p_gl ?p_graphics ?p_string ?p_offset ?p_len ?p_x ?p_y ?p_anchor)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_graphics ?p_graphics)
+    (bind ?l_string ?p_string)
+    (bind ?l_offset ?p_offset)
+    (bind ?l_len ?p_len)
+    (bind ?l_x ?p_x)
+    (bind ?l_y ?p_y)
+    (bind ?l_anchor ?p_anchor)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_charWidth_1__pC (?this ?p_ch)
+    (bind ?l_ch ?p_ch)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_charsWidth_3__pAII (?this ?p_ch ?p_offset ?p_length)
+    (bind ?l_ch ?p_ch)
+    (bind ?l_offset ?p_offset)
+    (bind ?l_length ?p_length)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_stringWidth_1__pS (?this ?p_string)
+    (bind ?l_string ?p_string)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction OpenGLESStrings__m_stringWidth_3__pSII (?this ?p_string ?p_offset ?p_len)
+    (bind ?l_string ?p_string)
+    (bind ?l_offset ?p_offset)
+    (bind ?l_len ?p_len)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

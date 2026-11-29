@@ -1,0 +1,96 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2025 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.opengles.shader
+; jclass ShaderManager extends Object
+; jfield ShaderManager commonStrings LOAD_SHADER __VERSION__ GL_VERTEX_SHADER GL_FRAGMENT_SHADER
+(defglobal ?*ShaderManager__sinit* = 0)
+(defglobal ?*ShaderManager__sv_instance* = 0)
+(deffunction ShaderManager__sget_instance ()
+    (ShaderManager__clinit)
+    (return ?*ShaderManager__sv_instance*)
+)
+(deffunction ShaderManager__sset_instance (?v)
+    (ShaderManager__clinit)
+    (bind ?*ShaderManager__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction ShaderManager__clinit ()
+    (if (<> ?*ShaderManager__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ShaderManager__sinit* 1)
+    (Object__clinit)
+    (bind ?*ShaderManager__sv_instance* (ShaderManager__new_2 -1 -1))
+    (return 0)
+)
+(deffunction ShaderManager__initFields (?this)
+    (ShaderManager__uset_commonStrings ?this (CommonStrings__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ShaderManager__uset_LOAD_SHADER ?this (jr_str "loadShader"))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ShaderManager__uset___VERSION__ ?this (jr_str "__VERSION__"))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction ShaderManager__s_getInstance_0 ()
+    (ShaderManager__clinit)
+    (return (ShaderManager__sget_instance))
+    (return 0)
+)
+(deffunction ShaderManager__init_2 (?this ?p_GL_VERTEX_SHADER ?p_GL_FRAGMENT_SHADER)
+    (bind ?l_GL_VERTEX_SHADER ?p_GL_VERTEX_SHADER)
+    (bind ?l_GL_FRAGMENT_SHADER ?p_GL_FRAGMENT_SHADER)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ShaderManager__initFields ?this)
+    (ShaderManager__uset_GL_VERTEX_SHADER ?this ?l_GL_VERTEX_SHADER)
+    (ShaderManager__uset_GL_FRAGMENT_SHADER ?this ?l_GL_FRAGMENT_SHADER)
+    (return 0)
+)
+(deffunction ShaderManager__new_2 (?p_GL_VERTEX_SHADER ?p_GL_FRAGMENT_SHADER)
+    (ShaderManager__clinit)
+    (bind ?this (jnew ?*jcid_ShaderManager* ?*jsize_ShaderManager*))
+    (ShaderManager__init_2 ?this ?p_GL_VERTEX_SHADER ?p_GL_FRAGMENT_SHADER)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ShaderManager__m_load_4__pOSAI (?this ?p_gl ?p_resource ?p_shaderAsStringArray ?p_shaderType)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_resource ?p_resource)
+    (bind ?l_shaderAsStringArray ?p_shaderAsStringArray)
+    (bind ?l_shaderType ?p_shaderType)
+    (return -1)
+    (return 0)
+)
+(deffunction ShaderManager__m_loadShader_4__pOSOI (?this ?p_gl ?p_resource ?p_stringList ?p_shaderType)
+    (bind ?l_gl ?p_gl)
+    (bind ?l_resource ?p_resource)
+    (bind ?l_stringList ?p_stringList)
+    (bind ?l_shaderType ?p_shaderType)
+    (return -1)
+    (return 0)
+)
+

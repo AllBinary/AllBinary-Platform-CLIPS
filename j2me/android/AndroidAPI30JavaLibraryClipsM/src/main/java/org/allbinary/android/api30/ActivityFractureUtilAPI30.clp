@@ -1,0 +1,82 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.android.api30
+; jclass ActivityFractureUtilAPI30 extends ActivityFractureUtilAPI5
+(defglobal ?*ActivityFractureUtilAPI30__sinit* = 0)
+(defglobal ?*ActivityFractureUtilAPI30__sv_instance30* = 0)
+(deffunction ActivityFractureUtilAPI30__sget_instance30 ()
+    (ActivityFractureUtilAPI30__clinit)
+    (return ?*ActivityFractureUtilAPI30__sv_instance30*)
+)
+(deffunction ActivityFractureUtilAPI30__sset_instance30 (?v)
+    (ActivityFractureUtilAPI30__clinit)
+    (bind ?*ActivityFractureUtilAPI30__sv_instance30* ?v)
+    (return ?v)
+)
+(deffunction ActivityFractureUtilAPI30__clinit ()
+    (if (<> ?*ActivityFractureUtilAPI30__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ActivityFractureUtilAPI30__sinit* 1)
+    (ActivityFractureUtilAPI5__clinit)
+    (bind ?*ActivityFractureUtilAPI30__sv_instance30* (ActivityFractureUtilAPI30__new_0))
+    (return 0)
+)
+(deffunction ActivityFractureUtilAPI30__initFields (?this)
+    (return 0)
+)
+(deffunction ActivityFractureUtilAPI30__init_0 (?this)
+    (ActivityFractureUtilAPI5__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (ActivityFractureUtilAPI30__initFields ?this))
+)
+(deffunction ActivityFractureUtilAPI30__new_0 ()
+    (ActivityFractureUtilAPI30__clinit)
+    (bind ?this (jnew ?*jcid_ActivityFractureUtilAPI30* ?*jsize_ActivityFractureUtilAPI30*))
+    (ActivityFractureUtilAPI30__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ActivityFractureUtilAPI30__s_getInstance_0 ()
+    (ActivityFractureUtilAPI30__clinit)
+    (return (ActivityFractureUtilAPI30__sget_instance30))
+    (return 0)
+)
+(deffunction ActivityFractureUtilAPI30__m_setFullScreen_1__pO (?this ?p_activity)
+    (bind ?l_activity ?p_activity)
+    (bind ?l_window (jm_getWindow_0 ?l_activity))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_windowInsetsController (WindowCompat__s_getInsetsController_2__hOU ?l_window (jm_getDecorView_0 ?l_window)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_hide_1__hU ?l_windowInsetsController (jm_systemBars_0 (WindowInsetsCompat__sget_Type)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_setSystemBarsBehavior_1__hU ?l_windowInsetsController (WindowInsetsControllerCompat__sget_BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

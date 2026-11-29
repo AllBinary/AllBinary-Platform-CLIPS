@@ -1,0 +1,150 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.media.image.comparison.motion
+; jclass SaveMotionRectanglesResultsWorker extends Object implements MotionRectanglesResultsListener
+; jfield SaveMotionRectanglesResultsWorker logUtil commonStrings running motionRectanglesVector
+(defglobal ?*SaveMotionRectanglesResultsWorker__sinit* = 0)
+(deffunction SaveMotionRectanglesResultsWorker__clinit ()
+    (if (<> ?*SaveMotionRectanglesResultsWorker__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*SaveMotionRectanglesResultsWorker__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__initFields (?this)
+    (SaveMotionRectanglesResultsWorker__uset_logUtil ?this (LogUtil__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (SaveMotionRectanglesResultsWorker__uset_commonStrings ?this (CommonStrings__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (SaveMotionRectanglesResultsWorker__initFields ?this)
+    (SaveMotionRectanglesResultsWorker__uset_motionRectanglesVector ?this (BasicArrayListD__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__new_0 ()
+    (SaveMotionRectanglesResultsWorker__clinit)
+    (bind ?this (jnew ?*jcid_SaveMotionRectanglesResultsWorker* ?*jsize_SaveMotionRectanglesResultsWorker*))
+    (SaveMotionRectanglesResultsWorker__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction SaveMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0 (?this)
+    (return (SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector ?this))
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO (?this ?p_motionRectanglesResultsEvent)
+    (bind ?l_motionRectanglesResultsEvent ?p_motionRectanglesResultsEvent)
+    (jm_add_1__hO (jm_getMotionRectanglesVector_0 ?this) ?l_motionRectanglesResultsEvent)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_run_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__m_onEvent_1__pO (?this ?p_allBinaryEventObject)
+    (bind ?l_allBinaryEventObject ?p_allBinaryEventObject)
+    (jm_onMotionRectanglesImageComparisonResultsEvent_1__hO ?this ?l_allBinaryEventObject)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__m_isRunning_0 (?this)
+    (return (SaveMotionRectanglesResultsWorker__uget_running ?this))
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__m_setRunning_1__pZ (?this ?p_running)
+    (bind ?l_running ?p_running)
+    (SaveMotionRectanglesResultsWorker__uset_running ?this ?l_running)
+    (return 0)
+)
+(deffunction SaveMotionRectanglesResultsWorker__m_run_0 (?this)
+    (while TRUE do
+        (jm_putF_3__hSOS (SaveMotionRectanglesResultsWorker__uget_logUtil ?this) (jgetf_START (SaveMotionRectanglesResultsWorker__uget_commonStrings ?this)) ?this (jgetf_RUN (SaveMotionRectanglesResultsWorker__uget_commonStrings ?this)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_setRunning_1__hZ ?this 1)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_timeHelper (TimeDelayHelper__new_1 1000))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_setStartTimeTNT_0 ?l_timeHelper)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_motionRectanglesResultsEvent (jm_get_1__hI (jm_getMotionRectanglesVector_0 ?this) 0))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_motionRectangles (jm_getMotionRectangles_0 ?l_motionRectanglesResultsEvent))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_save_2__hOU (MotionRectanglesImageInputOutput__new_0) ?l_motionRectangles (jm_getFrame_0 ?l_motionRectanglesResultsEvent))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_remove_1__hO (jm_getMotionRectanglesVector_0 ?this) ?l_motionRectangles)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_putF_3__hSOS (SaveMotionRectanglesResultsWorker__uget_logUtil ?this) (jr_concat (jgetf_ELAPSED (CommonLabels__s_getInstance_0)) (jr_strOfLong (jm_getElapsedTNT_0 ?l_timeHelper))) ?this (jgetf_RUN (SaveMotionRectanglesResultsWorker__uget_commonStrings ?this)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_putF_3__hSOS (SaveMotionRectanglesResultsWorker__uget_logUtil ?this) (jgetf_END (SaveMotionRectanglesResultsWorker__uget_commonStrings ?this)) ?this (jgetf_RUN (SaveMotionRectanglesResultsWorker__uget_commonStrings ?this)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (break)
+    )
+    (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+        (bind ?l_e ?*jexc*)
+        (bind ?*jexc* 0)
+        (jm_put_4__hSOSU (SaveMotionRectanglesResultsWorker__uget_logUtil ?this) (jgetf_EXCEPTION (SaveMotionRectanglesResultsWorker__uget_commonStrings ?this)) ?this (jgetf_RUN (SaveMotionRectanglesResultsWorker__uget_commonStrings ?this)) ?l_e)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

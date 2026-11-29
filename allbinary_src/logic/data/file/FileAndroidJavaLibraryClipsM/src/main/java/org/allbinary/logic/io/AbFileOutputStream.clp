@@ -1,0 +1,113 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.io
+; jclass AbFileOutputStream extends OutputStream
+; jfield AbFileOutputStream fileOutputStream
+(defglobal ?*AbFileOutputStream__sinit* = 0)
+(deffunction AbFileOutputStream__clinit ()
+    (if (<> ?*AbFileOutputStream__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*AbFileOutputStream__sinit* 1)
+    (OutputStream__clinit)
+    (return 0)
+)
+(deffunction AbFileOutputStream__initFields (?this)
+    (return 0)
+)
+(deffunction AbFileOutputStream__s_createFromAbFile_1__pO (?p_file)
+    (AbFileOutputStream__clinit)
+    (bind ?l_file ?p_file)
+    (return (AbFileOutputStream__new_1 (FileOutputStream__new_1 (AbFileNativeUtil__s_get_1__hO ?l_file))))
+    (return 0)
+)
+(deffunction AbFileOutputStream__s_createFromAbFileAppend_2__pOZ (?p_file ?p_append)
+    (AbFileOutputStream__clinit)
+    (bind ?l_file ?p_file)
+    (bind ?l_append ?p_append)
+    (return (AbFileOutputStream__new_1 (FileOutputStream__new_1 (jm_getPath_0 ?l_file))))
+    (return 0)
+)
+(deffunction AbFileOutputStream__s_createFromFilePath_1__pS (?p_name)
+    (AbFileOutputStream__clinit)
+    (bind ?l_name ?p_name)
+    (return (AbFileOutputStream__new_1 (FileOutputStream__new_1 ?l_name)))
+    (return 0)
+)
+(deffunction AbFileOutputStream__s_createFromFilePathAppend_2__pSZ (?p_name ?p_append)
+    (AbFileOutputStream__clinit)
+    (bind ?l_name ?p_name)
+    (bind ?l_append ?p_append)
+    (return (AbFileOutputStream__new_1 (FileOutputStream__new_1 ?l_name)))
+    (return 0)
+)
+(deffunction AbFileOutputStream__init_1 (?this ?p_fileOutputStream)
+    (bind ?l_fileOutputStream ?p_fileOutputStream)
+    (OutputStream__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (AbFileOutputStream__initFields ?this)
+    (AbFileOutputStream__uset_fileOutputStream ?this ?l_fileOutputStream)
+    (return 0)
+)
+(deffunction AbFileOutputStream__new_1 (?p_fileOutputStream)
+    (AbFileOutputStream__clinit)
+    (bind ?this (jnew ?*jcid_AbFileOutputStream* ?*jsize_AbFileOutputStream*))
+    (AbFileOutputStream__init_1 ?this ?p_fileOutputStream)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction AbFileOutputStream__m_close_0 (?this)
+    (jm_close_0 (AbFileOutputStream__uget_fileOutputStream ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction AbFileOutputStream__m_getChannel_0 (?this)
+    (return (jm_getChannel_0 (AbFileOutputStream__uget_fileOutputStream ?this)))
+    (return 0)
+)
+(deffunction AbFileOutputStream__m_write_1__pA (?this ?p_buffer)
+    (bind ?l_buffer ?p_buffer)
+    (jm_write_1__hA (AbFileOutputStream__uget_fileOutputStream ?this) ?l_buffer)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction AbFileOutputStream__m_write_3__pAII (?this ?p_buffer ?p_offset ?p_count)
+    (bind ?l_buffer ?p_buffer)
+    (bind ?l_offset ?p_offset)
+    (bind ?l_count ?p_count)
+    (jm_write_3__hAII (AbFileOutputStream__uget_fileOutputStream ?this) ?l_buffer ?l_offset ?l_count)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction AbFileOutputStream__m_write_1__pI (?this ?p_b)
+    (bind ?l_b ?p_b)
+    (jm_write_1__hI (AbFileOutputStream__uget_fileOutputStream ?this) ?l_b)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

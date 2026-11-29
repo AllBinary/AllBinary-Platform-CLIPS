@@ -110,12 +110,12 @@
         )
         (bind ?l_pooledThread 0)
         (bind ?l_i 0)
-        (bind ?jfirst_N67971 TRUE)
+        (bind ?jfirst_N70721 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N67971) then
+            (if (not ?jfirst_N70721) then
                 (bind ?l_i (ji (+ ?l_i 1)))
             )
-            (bind ?jfirst_N67971 FALSE)
+            (bind ?jfirst_N70721 FALSE)
             (if (not (< ?l_i (ThreadPool__uget_numThreads ?this))) then
                 (break)
             )
@@ -161,12 +161,12 @@
         (bind ?l_runnable 0)
         (bind ?l_lowerPriorityRunnable (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil ?this)))
         (bind ?l_index 0)
-        (bind ?jfirst_N68417 TRUE)
+        (bind ?jfirst_N71167 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N68417) then
+            (if (not ?jfirst_N71167) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N68417 FALSE)
+            (bind ?jfirst_N71167 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

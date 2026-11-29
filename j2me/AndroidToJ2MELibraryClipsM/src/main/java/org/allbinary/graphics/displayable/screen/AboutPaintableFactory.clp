@@ -1,0 +1,67 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2022 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; * 
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.displayable.screen
+; jclass AboutPaintableFactory extends Object
+; jfield AboutPaintableFactory paintableArray
+(defglobal ?*AboutPaintableFactory__sinit* = 0)
+(defglobal ?*AboutPaintableFactory__sv_instance* = 0)
+(deffunction AboutPaintableFactory__sget_instance ()
+    (AboutPaintableFactory__clinit)
+    (return ?*AboutPaintableFactory__sv_instance*)
+)
+(deffunction AboutPaintableFactory__sset_instance (?v)
+    (AboutPaintableFactory__clinit)
+    (bind ?*AboutPaintableFactory__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction AboutPaintableFactory__clinit ()
+    (if (<> ?*AboutPaintableFactory__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*AboutPaintableFactory__sinit* 1)
+    (Object__clinit)
+    (bind ?*AboutPaintableFactory__sv_instance* (AboutPaintableFactory__new_0))
+    (return 0)
+)
+(deffunction AboutPaintableFactory__initFields (?this)
+    (AboutPaintableFactory__uset_paintableArray ?this (jr_arrayOf (create$ (NullPaintable__s_getInstance_0))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction AboutPaintableFactory__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (AboutPaintableFactory__initFields ?this))
+)
+(deffunction AboutPaintableFactory__new_0 ()
+    (AboutPaintableFactory__clinit)
+    (bind ?this (jnew ?*jcid_AboutPaintableFactory* ?*jsize_AboutPaintableFactory*))
+    (AboutPaintableFactory__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction AboutPaintableFactory__s_getInstance_0 ()
+    (AboutPaintableFactory__clinit)
+    (return (AboutPaintableFactory__sget_instance))
+    (return 0)
+)
+

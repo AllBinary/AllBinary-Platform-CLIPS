@@ -1,0 +1,40 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.input
+; jclass CompleteMotionGestureInputEventListener extends Object implements CompleteMotionGestureInputEventListenerInterface
+(defglobal ?*CompleteMotionGestureInputEventListener__sinit* = 0)
+(deffunction CompleteMotionGestureInputEventListener__clinit ()
+    (if (<> ?*CompleteMotionGestureInputEventListener__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*CompleteMotionGestureInputEventListener__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventListener__initFields (?this)
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventListener__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (CompleteMotionGestureInputEventListener__initFields ?this))
+)
+(deffunction CompleteMotionGestureInputEventListener__new_0 ()
+    (CompleteMotionGestureInputEventListener__clinit)
+    (bind ?this (jnew ?*jcid_CompleteMotionGestureInputEventListener* ?*jsize_CompleteMotionGestureInputEventListener*))
+    (CompleteMotionGestureInputEventListener__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction CompleteMotionGestureInputEventListener__m_onEvent_1__pO (?this ?p_eventObject)
+    (bind ?l_eventObject ?p_eventObject)
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO (?this ?p_completeMotionGestureInputEvent)
+    (bind ?l_completeMotionGestureInputEvent ?p_completeMotionGestureInputEvent)
+    (return 0)
+)
+

@@ -1,0 +1,113 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.input.automation.module.generic
+; jclass GenericConfigData extends Object
+(defglobal ?*GenericConfigData__sinit* = 0)
+(defglobal ?*GenericConfigData__sv_RELATIVE_PATH* = 0)
+(deffunction GenericConfigData__sget_RELATIVE_PATH ()
+    (GenericConfigData__clinit)
+    (return ?*GenericConfigData__sv_RELATIVE_PATH*)
+)
+(deffunction GenericConfigData__sset_RELATIVE_PATH (?v)
+    (GenericConfigData__clinit)
+    (bind ?*GenericConfigData__sv_RELATIVE_PATH* ?v)
+    (return ?v)
+)
+(defglobal ?*GenericConfigData__sv_CONFIG_PATH* = 0)
+(deffunction GenericConfigData__sget_CONFIG_PATH ()
+    (GenericConfigData__clinit)
+    (return ?*GenericConfigData__sv_CONFIG_PATH*)
+)
+(deffunction GenericConfigData__sset_CONFIG_PATH (?v)
+    (GenericConfigData__clinit)
+    (bind ?*GenericConfigData__sv_CONFIG_PATH* ?v)
+    (return ?v)
+)
+(defglobal ?*GenericConfigData__sv_MODULE_RELATIVE_PATH* = 0)
+(deffunction GenericConfigData__sget_MODULE_RELATIVE_PATH ()
+    (GenericConfigData__clinit)
+    (return ?*GenericConfigData__sv_MODULE_RELATIVE_PATH*)
+)
+(deffunction GenericConfigData__sset_MODULE_RELATIVE_PATH (?v)
+    (GenericConfigData__clinit)
+    (bind ?*GenericConfigData__sv_MODULE_RELATIVE_PATH* ?v)
+    (return ?v)
+)
+(defglobal ?*GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH* = 0)
+(deffunction GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH ()
+    (GenericConfigData__clinit)
+    (return ?*GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH*)
+)
+(deffunction GenericConfigData__sset_GAME_MODULE_RELATIVE_PATH (?v)
+    (GenericConfigData__clinit)
+    (bind ?*GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH* ?v)
+    (return ?v)
+)
+(defglobal ?*GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH* = 0)
+(deffunction GenericConfigData__sget_MMO_GAME_MODULE_RELATIVE_PATH ()
+    (GenericConfigData__clinit)
+    (return ?*GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH*)
+)
+(deffunction GenericConfigData__sset_MMO_GAME_MODULE_RELATIVE_PATH (?v)
+    (GenericConfigData__clinit)
+    (bind ?*GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH* ?v)
+    (return ?v)
+)
+(defglobal ?*GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH* = 0)
+(deffunction GenericConfigData__sget_FREE_MMO_GAME_MODULE_RELATIVE_PATH ()
+    (GenericConfigData__clinit)
+    (return ?*GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH*)
+)
+(deffunction GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PATH (?v)
+    (GenericConfigData__clinit)
+    (bind ?*GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH* ?v)
+    (return ?v)
+)
+(deffunction GenericConfigData__clinit ()
+    (if (<> ?*GenericConfigData__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*GenericConfigData__sinit* 1)
+    (Object__clinit)
+    (bind ?*GenericConfigData__sv_RELATIVE_PATH* (jr_str "./"))
+    (bind ?*GenericConfigData__sv_CONFIG_PATH* (jr_str "modules/configs/"))
+    (bind ?*GenericConfigData__sv_MODULE_RELATIVE_PATH* (jr_concat (jr_concat (GenericConfigData__sget_RELATIVE_PATH) (GenericConfigData__sget_CONFIG_PATH)) (jr_str "allbinary/input/automation/module/")))
+    (bind ?*GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH* (jr_concat (GenericConfigData__sget_MODULE_RELATIVE_PATH) (jr_str "game/")))
+    (bind ?*GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH* (jr_concat (GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH) (jr_str "mmog/")))
+    (bind ?*GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH* (jr_str "free/"))
+    (return 0)
+)
+(deffunction GenericConfigData__initFields (?this)
+    (return 0)
+)
+(deffunction GenericConfigData__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (GenericConfigData__initFields ?this)
+    (return 0)
+)
+(deffunction GenericConfigData__new_0 ()
+    (GenericConfigData__clinit)
+    (bind ?this (jnew ?*jcid_GenericConfigData* ?*jsize_GenericConfigData*))
+    (GenericConfigData__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+

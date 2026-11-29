@@ -1,0 +1,122 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.animation.image
+; jclass ImageArraySpecialAnimation extends ImageArrayAnimation implements SpecialAnimationInterface
+; jfield ImageArraySpecialAnimation timeDelayHelper loopCount loopCountTotal
+(defglobal ?*ImageArraySpecialAnimation__sinit* = 0)
+(deffunction ImageArraySpecialAnimation__clinit ()
+    (if (<> ?*ImageArraySpecialAnimation__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ImageArraySpecialAnimation__sinit* 1)
+    (ImageArrayAnimation__clinit)
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__initFields (?this)
+    (ImageArraySpecialAnimation__uset_timeDelayHelper ?this (TimeDelayHelper__new_1 270))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ImageArraySpecialAnimation__uset_loopCount ?this 0)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ImageArraySpecialAnimation__uset_loopCountTotal ?this 1)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__init_2 (?this ?p_imageArray ?p_animationBehavior)
+    (bind ?l_imageArray ?p_imageArray)
+    (bind ?l_animationBehavior ?p_animationBehavior)
+    (ImageArrayAnimation__init_2 ?this ?l_imageArray ?l_animationBehavior)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ImageArraySpecialAnimation__initFields ?this)
+    (jm_reset_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__new_2 (?p_imageArray ?p_animationBehavior)
+    (ImageArraySpecialAnimation__clinit)
+    (bind ?this (jnew ?*jcid_ImageArraySpecialAnimation* ?*jsize_ImageArraySpecialAnimation*))
+    (ImageArraySpecialAnimation__init_2 ?this ?p_imageArray ?p_animationBehavior)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ImageArraySpecialAnimation__m_getLoopCount_0 (?this)
+    (return (ImageArraySpecialAnimation__uget_loopCount ?this))
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__m_setLastFrame_0 (?this)
+    (jm_setIndex_1__hI (ImageArraySpecialAnimation__uget_circularIndexUtil ?this) (ji (- (jm_getSize_0 (ImageArraySpecialAnimation__uget_circularIndexUtil ?this)) 1)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__m_reset_0 (?this)
+    (jm_setFrame_1__hI ?this (ji (- (jm_getSize_0 ?this) 1)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ImageArraySpecialAnimation__uset_loopCount ?this 0)
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__m_nextFrame_0 (?this)
+    (if (> (jm_getFrame_0 ?this) 0) then
+        (if (<> (jm_isTime_1__hL (ImageArraySpecialAnimation__uget_timeDelayHelper ?this) (jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0))) 0) then
+            (jm_previousFrame_0 ?this)
+            (if (<> ?*jexc* 0) then
+                (return 0)
+            )
+            (if (= (jm_getFrame_0 ?this) 0) then
+                (ImageArraySpecialAnimation__uset_loopCount ?this (ji (+ (ImageArraySpecialAnimation__uget_loopCount ?this) 1)))
+            )
+        )
+    )
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__m_isComplete_0 (?this)
+    (if (or (< (ImageArraySpecialAnimation__uget_loopCount ?this) (ImageArraySpecialAnimation__uget_loopCountTotal ?this)) (<> (jm_getFrame_0 ?this) 0)) then
+        (return 0)
+    else
+        (return 1)
+    )
+    (return 0)
+)
+(deffunction ImageArraySpecialAnimation__m_paintXY_3__pOII (?this ?p_graphics ?p_x ?p_y)
+    (bind ?l_graphics ?p_graphics)
+    (bind ?l_x ?p_x)
+    (bind ?l_y ?p_y)
+    (bind ?l_x (ji (- (jm_getLastHalfWidth_0 (DisplayInfoSingleton__s_getInstance_0)) (jishr (jm_getWidth_0 (jm_getImage_1__hI ?this (jm_getIndex_0 (ImageArraySpecialAnimation__uget_circularIndexUtil ?this)))) 1))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_y 5)
+    (ImageArrayAnimation__m_paintXY_3__hOII ?this ?l_graphics ?l_x ?l_y)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

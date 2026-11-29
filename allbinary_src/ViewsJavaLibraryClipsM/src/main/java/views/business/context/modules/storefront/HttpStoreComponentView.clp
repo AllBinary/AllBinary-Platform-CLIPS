@@ -1,0 +1,109 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage views.business.context.modules.storefront
+; jclass HttpStoreComponentView extends HttpComponentView
+; jfield HttpStoreComponentView logUtil commonStrings
+(defglobal ?*HttpStoreComponentView__sinit* = 0)
+(deffunction HttpStoreComponentView__clinit ()
+    (if (<> ?*HttpStoreComponentView__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*HttpStoreComponentView__sinit* 1)
+    (HttpComponentView__clinit)
+    (return 0)
+)
+(deffunction HttpStoreComponentView__initFields (?this)
+    (HttpStoreComponentView__uset_logUtil ?this (LogUtil__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (HttpStoreComponentView__uset_commonStrings ?this (CommonStrings__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction HttpStoreComponentView__init_1 (?this ?p_transformInfoInterface)
+    (bind ?l_transformInfoInterface ?p_transformInfoInterface)
+    (HttpComponentView__init_1 ?this ?l_transformInfoInterface)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (HttpStoreComponentView__initFields ?this)
+    (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))) 0) then
+        (jm_putF_3__hSOS (HttpStoreComponentView__uget_logUtil ?this) (jr_concat (jr_str "View Name: ") (jm_getName_0 ?l_transformInfoInterface)) ?this (jgetf_CONSTRUCTOR (HttpStoreComponentView__uget_commonStrings ?this)))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (jm_setTransformDocumentInterface_1__hU ?this (TransformStoreDocumentFactory__s_getInstance_2__hUU (jm_getPageContext_0 ?this) (jm_getWeblisketSession_0 ?this)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction HttpStoreComponentView__new_1 (?p_transformInfoInterface)
+    (HttpStoreComponentView__clinit)
+    (bind ?this (jnew ?*jcid_HttpStoreComponentView* ?*jsize_HttpStoreComponentView*))
+    (HttpStoreComponentView__init_1 ?this ?p_transformInfoInterface)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction HttpStoreComponentView__m_view_0 (?this)
+    (while TRUE do
+        (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))) 0) then
+            (jm_putF_3__hSOS (HttpStoreComponentView__uget_logUtil ?this) (jgetf_START (HttpStoreComponentView__uget_commonStrings ?this)) ?this (jr_str "view"))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+        )
+        (jm_toXmlDoc_0 ?this)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_success (XmlDocumentHelper__s_toString_1__hU (jm_getDoc_0 ?this)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_result (jm_translate_1__hS (StoreTransformer__new_2 (HttpStoreComponentView__uget_abeClientInformation ?this) (jm_getTransformInfoInterface_0 ?this)) ?l_success))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?l_result)
+        (break)
+    )
+    (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+        (bind ?l_e ?*jexc*)
+        (bind ?*jexc* 0)
+        (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEWERROR (LogConfigTypeFactory__s_getInstance_0))) 0) then
+            (jm_put_4__hSOSU (HttpStoreComponentView__uget_logUtil ?this) (jgetf_EXCEPTION (HttpStoreComponentView__uget_commonStrings ?this)) ?this (jr_str "view") ?l_e)
+            (if (<> ?*jexc* 0) then
+                (return 0)
+            )
+        )
+        (jthrow ?l_e)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

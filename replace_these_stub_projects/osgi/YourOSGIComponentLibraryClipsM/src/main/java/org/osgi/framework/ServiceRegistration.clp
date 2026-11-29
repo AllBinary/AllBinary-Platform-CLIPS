@@ -1,0 +1,13 @@
+; Generated Code Do Not Modify
+; jpackage org.osgi.framework
+; jinterface ServiceRegistration
+; jabstract ServiceRegistration getReference_0
+(defglobal ?*ServiceRegistration__sinit* = 0)
+(deffunction ServiceRegistration__clinit ()
+    (if (<> ?*ServiceRegistration__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ServiceRegistration__sinit* 1)
+    (return 0)
+)
+

@@ -1,0 +1,100 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2025 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage admin.taghelpers
+; jclass Table extends Object implements TableInterface
+; jfield Table commonStrings
+(defglobal ?*Table__sinit* = 0)
+(deffunction Table__clinit ()
+    (if (<> ?*Table__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*Table__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction Table__initFields (?this)
+    (Table__uset_commonStrings ?this (CommonStrings__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction Table__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (Table__initFields ?this))
+)
+(deffunction Table__new_0 ()
+    (Table__clinit)
+    (bind ?this (jnew ?*jcid_Table* ?*jsize_Table*))
+    (Table__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction Table__m_drop_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction Table__m_create_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction Table__m_restore_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction Table__m_backup_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction Table__m_insert_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction Table__m_delete_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction Table__m_update_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

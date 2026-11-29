@@ -1,0 +1,113 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.communication.sql
+; jclass AbSqlData extends Object
+(defglobal ?*AbSqlData__sinit* = 0)
+(defglobal ?*AbSqlData__sv_ANYSINGLECHARACTERMATCH* = 0)
+(deffunction AbSqlData__sget_ANYSINGLECHARACTERMATCH ()
+    (AbSqlData__clinit)
+    (return ?*AbSqlData__sv_ANYSINGLECHARACTERMATCH*)
+)
+(deffunction AbSqlData__sset_ANYSINGLECHARACTERMATCH (?v)
+    (AbSqlData__clinit)
+    (bind ?*AbSqlData__sv_ANYSINGLECHARACTERMATCH* ?v)
+    (return ?v)
+)
+(defglobal ?*AbSqlData__sv_ANYMULTICHARACTERMATCH* = 0)
+(deffunction AbSqlData__sget_ANYMULTICHARACTERMATCH ()
+    (AbSqlData__clinit)
+    (return ?*AbSqlData__sv_ANYMULTICHARACTERMATCH*)
+)
+(deffunction AbSqlData__sset_ANYMULTICHARACTERMATCH (?v)
+    (AbSqlData__clinit)
+    (bind ?*AbSqlData__sv_ANYMULTICHARACTERMATCH* ?v)
+    (return ?v)
+)
+(defglobal ?*AbSqlData__sv_MAXNUM* = 0)
+(deffunction AbSqlData__sget_MAXNUM ()
+    (AbSqlData__clinit)
+    (return ?*AbSqlData__sv_MAXNUM*)
+)
+(deffunction AbSqlData__sset_MAXNUM (?v)
+    (AbSqlData__clinit)
+    (bind ?*AbSqlData__sv_MAXNUM* ?v)
+    (return ?v)
+)
+(defglobal ?*AbSqlData__sv_MINSTRING* = 0)
+(deffunction AbSqlData__sget_MINSTRING ()
+    (AbSqlData__clinit)
+    (return ?*AbSqlData__sv_MINSTRING*)
+)
+(deffunction AbSqlData__sset_MINSTRING (?v)
+    (AbSqlData__clinit)
+    (bind ?*AbSqlData__sv_MINSTRING* ?v)
+    (return ?v)
+)
+(defglobal ?*AbSqlData__sv_MAXSTRING* = 0)
+(deffunction AbSqlData__sget_MAXSTRING ()
+    (AbSqlData__clinit)
+    (return ?*AbSqlData__sv_MAXSTRING*)
+)
+(deffunction AbSqlData__sset_MAXSTRING (?v)
+    (AbSqlData__clinit)
+    (bind ?*AbSqlData__sv_MAXSTRING* ?v)
+    (return ?v)
+)
+(defglobal ?*AbSqlData__sv_MAXBLOB* = 0)
+(deffunction AbSqlData__sget_MAXBLOB ()
+    (AbSqlData__clinit)
+    (return ?*AbSqlData__sv_MAXBLOB*)
+)
+(deffunction AbSqlData__sset_MAXBLOB (?v)
+    (AbSqlData__clinit)
+    (bind ?*AbSqlData__sv_MAXBLOB* ?v)
+    (return ?v)
+)
+(deffunction AbSqlData__clinit ()
+    (if (<> ?*AbSqlData__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*AbSqlData__sinit* 1)
+    (Object__clinit)
+    (bind ?*AbSqlData__sv_ANYSINGLECHARACTERMATCH* (jr_str "_"))
+    (bind ?*AbSqlData__sv_ANYMULTICHARACTERMATCH* (jr_str "%"))
+    (bind ?*AbSqlData__sv_MAXNUM* 19)
+    (bind ?*AbSqlData__sv_MINSTRING* 1)
+    (bind ?*AbSqlData__sv_MAXSTRING* 255)
+    (bind ?*AbSqlData__sv_MAXBLOB* 32000)
+    (return 0)
+)
+(deffunction AbSqlData__initFields (?this)
+    (return 0)
+)
+(deffunction AbSqlData__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (AbSqlData__initFields ?this)
+    (return 0)
+)
+(deffunction AbSqlData__new_0 ()
+    (AbSqlData__clinit)
+    (bind ?this (jnew ?*jcid_AbSqlData* ?*jsize_AbSqlData*))
+    (AbSqlData__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+

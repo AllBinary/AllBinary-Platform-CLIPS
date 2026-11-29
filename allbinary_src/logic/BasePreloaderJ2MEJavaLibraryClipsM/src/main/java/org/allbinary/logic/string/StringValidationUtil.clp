@@ -81,12 +81,12 @@
     (bind ?l_value ?p_value)
     (bind ?l_numberOfDecimalPoints 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N66225 TRUE)
+    (bind ?jfirst_N66526 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66225) then
+        (if (not ?jfirst_N66526) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N66225 FALSE)
+        (bind ?jfirst_N66526 FALSE)
         (if (not (< ?l_index (jm_length_0 ?l_value))) then
             (break)
         )

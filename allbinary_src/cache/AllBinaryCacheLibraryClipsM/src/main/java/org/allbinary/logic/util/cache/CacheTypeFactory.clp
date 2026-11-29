@@ -1,0 +1,65 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.util.cache
+; jclass CacheTypeFactory extends Object
+; jfield CacheTypeFactory NO_CACHE CACHE SET CACHE_VECTOR
+(defglobal ?*CacheTypeFactory__sinit* = 0)
+(defglobal ?*CacheTypeFactory__sv_instance* = 0)
+(deffunction CacheTypeFactory__sget_instance ()
+    (CacheTypeFactory__clinit)
+    (return ?*CacheTypeFactory__sv_instance*)
+)
+(deffunction CacheTypeFactory__sset_instance (?v)
+    (CacheTypeFactory__clinit)
+    (bind ?*CacheTypeFactory__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction CacheTypeFactory__clinit ()
+    (if (<> ?*CacheTypeFactory__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*CacheTypeFactory__sinit* 1)
+    (Object__clinit)
+    (bind ?*CacheTypeFactory__sv_instance* (CacheTypeFactory__new_0))
+    (return 0)
+)
+(deffunction CacheTypeFactory__initFields (?this)
+    (CacheTypeFactory__uset_NO_CACHE ?this (CacheType__new_2 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CacheTypeFactory__uset_CACHE ?this (CacheType__new_2 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CacheTypeFactory__uset_SET ?this (CacheType__new_2 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jr_str "Set")))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CacheTypeFactory__uset_CACHE_VECTOR ?this (CacheType__new_2 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CacheTypeFactory__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (CacheTypeFactory__initFields ?this))
+)
+(deffunction CacheTypeFactory__new_0 ()
+    (CacheTypeFactory__clinit)
+    (bind ?this (jnew ?*jcid_CacheTypeFactory* ?*jsize_CacheTypeFactory*))
+    (CacheTypeFactory__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction CacheTypeFactory__s_getInstance_0 ()
+    (CacheTypeFactory__clinit)
+    (return (CacheTypeFactory__sget_instance))
+    (return 0)
+)
+

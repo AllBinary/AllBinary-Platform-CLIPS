@@ -1,0 +1,58 @@
+; Generated Code Do Not Modify
+; jclass AppTest extends Object
+(defglobal ?*AppTest__sinit* = 0)
+(deffunction AppTest__clinit ()
+    (if (<> ?*AppTest__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*AppTest__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction AppTest__initFields (?this)
+    (return 0)
+)
+(deffunction AppTest__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (AppTest__initFields ?this))
+)
+(deffunction AppTest__new_0 ()
+    (AppTest__clinit)
+    (bind ?this (jnew ?*jcid_AppTest* ?*jsize_AppTest*))
+    (AppTest__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction AppTest__m_testAddition_0 (?this)
+    (Assertions__s_assertEquals_2__hII 2 (ji (+ 1 1)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction AppTest__m_testStringEquality_0 (?this)
+    (bind ?l_expected (jr_str "Hello World!"))
+    (bind ?l_actual (jr_str "Hello World!"))
+    (Assertions__s_assertEquals_2__hSS ?l_expected ?l_actual)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction AppTest__m_testBooleanAssertions_0 (?this)
+    (Assertions__s_assertTrue_1__hZ 1)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (Assertions__s_assertFalse_1__hZ 0)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

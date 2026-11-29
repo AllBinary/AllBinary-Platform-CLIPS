@@ -1,0 +1,53 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.util.cache
+; jclass PoolTypeFactory extends Object
+; jfield PoolTypeFactory VECTOR_POOL
+(defglobal ?*PoolTypeFactory__sinit* = 0)
+(defglobal ?*PoolTypeFactory__sv_instance* = 0)
+(deffunction PoolTypeFactory__sget_instance ()
+    (PoolTypeFactory__clinit)
+    (return ?*PoolTypeFactory__sv_instance*)
+)
+(deffunction PoolTypeFactory__sset_instance (?v)
+    (PoolTypeFactory__clinit)
+    (bind ?*PoolTypeFactory__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction PoolTypeFactory__clinit ()
+    (if (<> ?*PoolTypeFactory__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*PoolTypeFactory__sinit* 1)
+    (Object__clinit)
+    (bind ?*PoolTypeFactory__sv_instance* (PoolTypeFactory__new_0))
+    (return 0)
+)
+(deffunction PoolTypeFactory__initFields (?this)
+    (PoolTypeFactory__uset_VECTOR_POOL ?this (PoolType__new_1 (jgetf_NO_CACHE (CacheTypeFactory__s_getInstance_0))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction PoolTypeFactory__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (PoolTypeFactory__initFields ?this))
+)
+(deffunction PoolTypeFactory__new_0 ()
+    (PoolTypeFactory__clinit)
+    (bind ?this (jnew ?*jcid_PoolTypeFactory* ?*jsize_PoolTypeFactory*))
+    (PoolTypeFactory__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction PoolTypeFactory__s_getInstance_0 ()
+    (PoolTypeFactory__clinit)
+    (return (PoolTypeFactory__sget_instance))
+    (return 0)
+)
+

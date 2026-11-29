@@ -1,0 +1,127 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.input.motion.action
+; jclass GameKeyCompleteMotionGestureInputEvent extends CompleteMotionGestureInputEvent implements GameKeyEventSourceInterface
+; jfield GameKeyCompleteMotionGestureInputEvent gameKeyEventFactory SOURCE_ID gameKey gameKeyEvent inputToGameKeyMapping
+(defglobal ?*GameKeyCompleteMotionGestureInputEvent__sinit* = 0)
+(deffunction GameKeyCompleteMotionGestureInputEvent__clinit ()
+    (if (<> ?*GameKeyCompleteMotionGestureInputEvent__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*GameKeyCompleteMotionGestureInputEvent__sinit* 1)
+    (CompleteMotionGestureInputEvent__clinit)
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__initFields (?this)
+    (GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEventFactory ?this (GameKeyEventFactory__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (GameKeyCompleteMotionGestureInputEvent__uset_SOURCE_ID ?this (jgetf_MOTION_GESTURE_SOURCE_ID (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory ?this)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (GameKeyCompleteMotionGestureInputEvent__uset_gameKey ?this (GameKey__sget_NULL_GAME_KEY))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent ?this (GameKeyEvent__sget_NONE))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__init_3 (?this ?p_name ?p_motionGestureInput ?p_inputToGameKeyMapping)
+    (bind ?l_name ?p_name)
+    (bind ?l_motionGestureInput ?p_motionGestureInput)
+    (bind ?l_inputToGameKeyMapping ?p_inputToGameKeyMapping)
+    (CompleteMotionGestureInputEvent__init_2 ?this ?l_name ?l_motionGestureInput)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (GameKeyCompleteMotionGestureInputEvent__initFields ?this)
+    (GameKeyCompleteMotionGestureInputEvent__uset_inputToGameKeyMapping ?this ?l_inputToGameKeyMapping)
+    (jm_add_1__hO (GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0) ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_update_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__new_3 (?p_name ?p_motionGestureInput ?p_inputToGameKeyMapping)
+    (GameKeyCompleteMotionGestureInputEvent__clinit)
+    (bind ?this (jnew ?*jcid_GameKeyCompleteMotionGestureInputEvent* ?*jsize_GameKeyCompleteMotionGestureInputEvent*))
+    (GameKeyCompleteMotionGestureInputEvent__init_3 ?this ?p_name ?p_motionGestureInput ?p_inputToGameKeyMapping)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 (?this)
+    (return (GameKeyCompleteMotionGestureInputEvent__uget_SOURCE_ID ?this))
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__m_update_0 (?this)
+    (while TRUE do
+        (jm_setGameKey_1__hU ?this (jm_getInstance_1__hI (GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping ?this) (jm_getId_0 (jm_getMotionGestureInput_0 ?this))))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_setGameKeyEvent_1__hU ?this (jm_getInstanceForInput_2__hOO (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory ?this) ?this (jm_getGameKey_0 ?this)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (break)
+    )
+    (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+        (bind ?l_e ?*jexc*)
+        (bind ?*jexc* 0)
+        (bind ?l_commonStrings (CommonStrings__s_getInstance_0))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (jm_put_4__hSOSU (GameKeyCompleteMotionGestureInputEvent__uget_logUtil ?this) (jgetf_EXCEPTION ?l_commonStrings) ?this (jgetf_UPDATE ?l_commonStrings) ?l_e)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO (?this ?p_gameKeyEvent)
+    (bind ?l_gameKeyEvent ?p_gameKeyEvent)
+    (GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent ?this ?l_gameKeyEvent)
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 (?this)
+    (return (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent ?this))
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO (?this ?p_gameKey)
+    (bind ?l_gameKey ?p_gameKey)
+    (GameKeyCompleteMotionGestureInputEvent__uset_gameKey ?this ?l_gameKey)
+    (return 0)
+)
+(deffunction GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0 (?this)
+    (return (GameKeyCompleteMotionGestureInputEvent__uget_gameKey ?this))
+    (return 0)
+)
+

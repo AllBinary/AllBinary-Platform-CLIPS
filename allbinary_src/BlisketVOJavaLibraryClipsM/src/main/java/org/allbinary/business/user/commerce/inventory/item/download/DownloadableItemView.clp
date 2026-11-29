@@ -1,0 +1,212 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.business.user.commerce.inventory.item.download
+; jclass DownloadableItemView extends Object implements DomNodeInterface
+; jfield DownloadableItemView logUtil commonStrings downloadableItem
+(defglobal ?*DownloadableItemView__sinit* = 0)
+(deffunction DownloadableItemView__clinit ()
+    (if (<> ?*DownloadableItemView__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*DownloadableItemView__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction DownloadableItemView__initFields (?this)
+    (DownloadableItemView__uset_logUtil ?this (LogUtil__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (DownloadableItemView__uset_commonStrings ?this (CommonStrings__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction DownloadableItemView__init_1 (?this ?p_downloadableItem)
+    (bind ?l_downloadableItem ?p_downloadableItem)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (DownloadableItemView__initFields ?this)
+    (DownloadableItemView__uset_downloadableItem ?this ?l_downloadableItem)
+    (return 0)
+)
+(deffunction DownloadableItemView__new_1 (?p_downloadableItem)
+    (DownloadableItemView__clinit)
+    (bind ?this (jnew ?*jcid_DownloadableItemView* ?*jsize_DownloadableItemView*))
+    (DownloadableItemView__init_1 ?this ?p_downloadableItem)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction DownloadableItemView__m_toXmlNode_1__pO (?this ?p_document)
+    (bind ?l_document ?p_document)
+    (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_PRODUCTSEARCHLOGGING (LogConfigTypeFactory__s_getInstance_0))) 0) then
+        (jm_putF_3__hSOS (DownloadableItemView__uget_logUtil ?this) (jgetf_START (DownloadableItemView__uget_commonStrings ?this)) ?this (jr_str "toXmlNode"))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (bind ?l_hashMap (jm_toHashMap_0 (DownloadableItemView__uget_downloadableItem ?this)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_totalTime (jm_longValue_0 (jm_getValidTime_0 (DownloadableItemView__uget_downloadableItem ?this))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_calendar (Calendar__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_year (jm_get_1__hI ?l_calendar (Calendar__sget_YEAR)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_month (jm_get_1__hI ?l_calendar (Calendar__sget_MONTH)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_day (jm_get_1__hI ?l_calendar (Calendar__sget_DAY_OF_MONTH)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_hour (jm_get_1__hI ?l_calendar (Calendar__sget_HOUR)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_minute (jm_get_1__hI ?l_calendar (Calendar__sget_MINUTE)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_second (jm_get_1__hI ?l_calendar (Calendar__sget_SECOND)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_setTimeInMillis_1__hL ?l_calendar (+ (jm_getTimeInMillis_0 ?l_calendar) ?l_totalTime))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_yearDelta (jm_get_1__hI ?l_calendar (Calendar__sget_YEAR)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_monthDelta (jm_get_1__hI ?l_calendar (Calendar__sget_MONTH)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_dayDelta (jm_get_1__hI ?l_calendar (Calendar__sget_DAY_OF_MONTH)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_hourDelta (jm_get_1__hI ?l_calendar (Calendar__sget_HOUR)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_minuteDelta (jm_get_1__hI ?l_calendar (Calendar__sget_MINUTE)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_secondDelta (jm_get_1__hI ?l_calendar (Calendar__sget_SECOND)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_put_2__hSU ?l_hashMap (DownloadItemData__sget_VALID_TIME_YEARS) (Integer__s_valueOf_1__hI (ji (- ?l_yearDelta ?l_year))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_put_2__hSU ?l_hashMap (DownloadItemData__sget_VALID_TIME_MONTHS) (Integer__s_valueOf_1__hI (ji (- ?l_monthDelta ?l_month))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_put_2__hSU ?l_hashMap (DownloadItemData__sget_VALID_TIME_DAYS) (Integer__s_valueOf_1__hI (ji (- ?l_dayDelta ?l_day))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_put_2__hSU ?l_hashMap (DownloadItemData__sget_VALID_TIME_HOURS) (Integer__s_valueOf_1__hI (ji (- ?l_hourDelta ?l_hour))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_put_2__hSU ?l_hashMap (DownloadItemData__sget_VALID_TIME_MINUTES) (Integer__s_valueOf_1__hI (ji (- ?l_minuteDelta ?l_minute))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_put_2__hSU ?l_hashMap (DownloadItemData__sget_VALID_TIME_SECONDS) (Integer__s_valueOf_1__hI (ji (- ?l_secondDelta ?l_second))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_keySet (jm_keySet_0 ?l_hashMap))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_node (jm_createElement_1__hS ?l_document (DownloadItemData__sget_NAME)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_stringUtil (StringUtil__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_nameArray (jm_toArray_0 ?l_keySet))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_size (jr_alen ?l_nameArray))
+    (bind ?l_index 0)
+    (bind ?jfirst_N72093 TRUE)
+    (while TRUE do
+        (if (not ?jfirst_N72093) then
+            (bind ?l_index (ji (+ ?l_index 1)))
+        )
+        (bind ?jfirst_N72093 FALSE)
+        (if (not (< ?l_index ?l_size)) then
+            (break)
+        )
+        (bind ?l_name (jr_aget ?l_nameArray ?l_index))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_value (jm_get_1__hS ?l_hashMap ?l_name))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_value (jm_getNonNull_1__hS ?l_stringUtil ?l_value))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_appendChild_1__hU ?l_node (ModDomHelper__s_createNameValueNodes_3__hOSS ?l_document ?l_name ?l_value))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?l_node)
+    (return 0)
+)
+(deffunction DownloadableItemView__m_toXmlDoc_0 (?this)
+    (return 0)
+    (return 0)
+)
+(deffunction DownloadableItemView__m_view_0 (?this)
+    (return 0)
+    (return 0)
+)
+

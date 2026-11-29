@@ -1,0 +1,87 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.input
+; jclass PCGameInputMapping extends PersistentInputMapping
+(defglobal ?*PCGameInputMapping__sinit* = 0)
+(deffunction PCGameInputMapping__clinit ()
+    (if (<> ?*PCGameInputMapping__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*PCGameInputMapping__sinit* 1)
+    (PersistentInputMapping__clinit)
+    (return 0)
+)
+(deffunction PCGameInputMapping__initFields (?this)
+    (return 0)
+)
+(deffunction PCGameInputMapping__init_0 (?this)
+    (PersistentInputMapping__init_1 ?this (jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID (GamePersistanceStrings__s_getInstance_0)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (PCGameInputMapping__initFields ?this)
+    (return 0)
+)
+(deffunction PCGameInputMapping__new_0 ()
+    (PCGameInputMapping__clinit)
+    (bind ?this (jnew ?*jcid_PCGameInputMapping* ?*jsize_PCGameInputMapping*))
+    (PCGameInputMapping__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction PCGameInputMapping__m_init_1__pO (?this ?p_abeClientInformation)
+    (bind ?l_abeClientInformation ?p_abeClientInformation)
+    (jm_putF_3__hSOS (PCGameInputMapping__uget_logUtil ?this) (jgetf_START (PCGameInputMapping__uget_commonStrings ?this)) ?this (jgetf_INIT (PCGameInputMapping__uget_commonStrings ?this)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (PCKeyFactory__s_getInstance_0)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (PersistentInputMapping__m_init_1__hO ?this ?l_abeClientInformation)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (if (or (= (jm_getTotalMapped_0 ?this) 0) (<> (jm_isDefaultNew_0 ?this) 0)) then
+        (jm_addMapping_1__hU (jm_getInputMapping_0 ?this) (jm_getDefault_0 ?this))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (jm_save_1__hO ?this ?l_abeClientInformation)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (return 0)
+)
+(deffunction PCGameInputMapping__m_isDelete_1__pO (?this ?p_input)
+    (bind ?l_input ?p_input)
+    (if (= ?l_input (jgetf_DEL (PCKeyFactory__s_getInstance_0))) then
+        (return 1)
+    else
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction PCGameInputMapping__m_isSystemInput_1__pO (?this ?p_input)
+    (bind ?l_input ?p_input)
+    (return 0)
+    (return 0)
+)
+

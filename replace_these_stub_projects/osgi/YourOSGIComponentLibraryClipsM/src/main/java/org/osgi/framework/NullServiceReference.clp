@@ -1,0 +1,63 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2025 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.osgi.framework
+; jclass NullServiceReference extends Object
+(defglobal ?*NullServiceReference__sinit* = 0)
+(deffunction NullServiceReference__clinit ()
+    (if (<> ?*NullServiceReference__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*NullServiceReference__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction NullServiceReference__initFields (?this)
+    (return 0)
+)
+(deffunction NullServiceReference__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (NullServiceReference__initFields ?this))
+)
+(deffunction NullServiceReference__new_0 ()
+    (NullServiceReference__clinit)
+    (bind ?this (jnew ?*jcid_NullServiceReference* ?*jsize_NullServiceReference*))
+    (NullServiceReference__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction NullServiceReference__m_getProperty_1__pS (?this ?p_key)
+    (bind ?l_key ?p_key)
+    (return (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0)))
+    (return 0)
+)
+(deffunction NullServiceReference__m_getPropertyKeys_0 (?this)
+    (return (jm_getArrayInstance_0 (StringUtil__s_getInstance_0)))
+    (return 0)
+)
+(deffunction NullServiceReference__m_compareTo_1__pO (?this ?p_o)
+    (bind ?l_o ?p_o)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

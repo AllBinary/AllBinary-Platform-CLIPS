@@ -1,0 +1,196 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.combat.canvas
+; jclass CombatGameCanvas extends AllBinaryGameCanvas
+(defglobal ?*CombatGameCanvas__sinit* = 0)
+(defglobal ?*CombatGameCanvas__sv_basicLayerProcessor* = 0)
+(deffunction CombatGameCanvas__sget_basicLayerProcessor ()
+    (CombatGameCanvas__clinit)
+    (return ?*CombatGameCanvas__sv_basicLayerProcessor*)
+)
+(deffunction CombatGameCanvas__sset_basicLayerProcessor (?v)
+    (CombatGameCanvas__clinit)
+    (bind ?*CombatGameCanvas__sv_basicLayerProcessor* ?v)
+    (return ?v)
+)
+(deffunction CombatGameCanvas__clinit ()
+    (if (<> ?*CombatGameCanvas__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*CombatGameCanvas__sinit* 1)
+    (AllBinaryGameCanvas__clinit)
+    (bind ?*CombatGameCanvas__sv_basicLayerProcessor* (jr_newArray 0))
+    (return 0)
+)
+(deffunction CombatGameCanvas__initFields (?this)
+    (return 0)
+)
+(deffunction CombatGameCanvas__init_5 (?this ?p_cmdListener ?p_gameLayerManager ?p_highScoresFactoryInterface ?p_gameInitializationInterfaceFactoryInterface ?p_buffered)
+    (bind ?l_cmdListener ?p_cmdListener)
+    (bind ?l_gameLayerManager ?p_gameLayerManager)
+    (bind ?l_highScoresFactoryInterface ?p_highScoresFactoryInterface)
+    (bind ?l_gameInitializationInterfaceFactoryInterface ?p_gameInitializationInterfaceFactoryInterface)
+    (bind ?l_buffered ?p_buffered)
+    (AllBinaryGameCanvas__init_5 ?this ?l_cmdListener ?l_gameLayerManager ?l_highScoresFactoryInterface ?l_gameInitializationInterfaceFactoryInterface ?l_buffered)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CombatGameCanvas__initFields ?this)
+    (return 0)
+)
+(deffunction CombatGameCanvas__new_5 (?p_cmdListener ?p_gameLayerManager ?p_highScoresFactoryInterface ?p_gameInitializationInterfaceFactoryInterface ?p_buffered)
+    (CombatGameCanvas__clinit)
+    (bind ?this (jnew ?*jcid_CombatGameCanvas* ?*jsize_CombatGameCanvas*))
+    (CombatGameCanvas__init_5 ?this ?p_cmdListener ?p_gameLayerManager ?p_highScoresFactoryInterface ?p_gameInitializationInterfaceFactoryInterface ?p_buffered)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction CombatGameCanvas__m_CombatGameCanvas_init_0 (?this)
+    (jm_init_1__hO (DestroyEventCircularStaticPool__s_getInstance_0) ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_addNormalPortion_2__hIS (ProgressCanvasFactory__s_getInstance_0) 50 (jr_str "Destroy Events"))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CombatGameCanvas__m_initApp_1__pO (?this ?p_abeClientInformation)
+    (bind ?l_abeClientInformation ?p_abeClientInformation)
+    (jm_CombatGameCanvas_init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (AllBinaryGameCanvas__m_initApp_1__hO ?this ?l_abeClientInformation)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CombatGameCanvas__m_initConfigurablePortion_1__pI (?this ?p_portion)
+    (bind ?l_portion ?p_portion)
+    (DestroyedLayerProcessor__s_init_0)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_addNormalPortion_2__hIS (ProgressCanvasFactory__s_getInstance_0) ?l_portion (jr_str "Basic Processors"))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_features (Features__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_gameFeatureFactory (GameFeatureFactory__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (if (and (<> (jm_isFeature_1__hU ?l_features (jgetf_DROPPED_ITEMS ?l_gameFeatureFactory)) 0) (<> (jm_isFeature_1__hU ?l_features (jgetf_DROPPED_ITEMS_FROM_DEATH ?l_gameFeatureFactory)) 0)) then
+        (CombatGameCanvas__sset_basicLayerProcessor (jr_newArray 2))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (jr_aset (CombatGameCanvas__sget_basicLayerProcessor) 0 (DestroyedLayerProcessor__s_getInstance_0))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (jr_aset (CombatGameCanvas__sget_basicLayerProcessor) 1 (DropLayerProcessor__s_getInstance_0))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    else
+        (CombatGameCanvas__sset_basicLayerProcessor (jr_newArray 1))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (jr_aset (CombatGameCanvas__sget_basicLayerProcessor) 0 (DestroyedLayerProcessor__s_getInstance_0))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (return 0)
+)
+(deffunction CombatGameCanvas__m_processPlayingGame_0 (?this)
+    (AllBinaryGameCanvas__m_processPlayingGame_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_index (jr_alen (CombatGameCanvas__sget_basicLayerProcessor)))
+    (bind ?jfirst_N84425 TRUE)
+    (while TRUE do
+        (bind ?jfirst_N84425 FALSE)
+        (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
+            (break)
+        )
+        (jm_process_1__hU (jr_aget (CombatGameCanvas__sget_basicLayerProcessor) ?l_index) (CombatGameCanvas__uget_gameLayerManager ?this))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CombatGameCanvas__m_cleanupGame_0 (?this)
+    (AllBinaryGameCanvas__m_cleanupGame_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_index (jr_alen (CombatGameCanvas__sget_basicLayerProcessor)))
+    (bind ?jfirst_N84620 TRUE)
+    (while TRUE do
+        (bind ?jfirst_N84620 FALSE)
+        (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
+            (break)
+        )
+        (jm_clear_0 (jm_getList_0 (jr_aget (CombatGameCanvas__sget_basicLayerProcessor) ?l_index)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_clear_0 (GroupLayerManagerListener__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_log_0 (GroupLayerManagerListener__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_removeAllListeners_0 (DestroyedEventHandler__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_cleanupManager_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CombatGameCanvas__m_cleanupManager_0 (?this)
+    (jm_cleanup_0 (CombatGameCanvas__uget_gameLayerManager ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

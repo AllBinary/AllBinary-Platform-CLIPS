@@ -1,0 +1,97 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.media.graphics.geography.pathfinding
+; jclass BasicGeographicMapExtractedPathCacheFactory extends BaseBasicArrayListCache
+; jfield BasicGeographicMapExtractedPathCacheFactory maxConcurrentPaths maxPaths
+(defglobal ?*BasicGeographicMapExtractedPathCacheFactory__sinit* = 0)
+(defglobal ?*BasicGeographicMapExtractedPathCacheFactory__sv_instance* = 0)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__sget_instance ()
+    (BasicGeographicMapExtractedPathCacheFactory__clinit)
+    (return ?*BasicGeographicMapExtractedPathCacheFactory__sv_instance*)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__sset_instance (?v)
+    (BasicGeographicMapExtractedPathCacheFactory__clinit)
+    (bind ?*BasicGeographicMapExtractedPathCacheFactory__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__clinit ()
+    (if (<> ?*BasicGeographicMapExtractedPathCacheFactory__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*BasicGeographicMapExtractedPathCacheFactory__sinit* 1)
+    (BaseBasicArrayListCache__clinit)
+    (bind ?*BasicGeographicMapExtractedPathCacheFactory__sv_instance* (BasicGeographicMapExtractedPathCacheFactory__new_0))
+    (return 0)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__initFields (?this)
+    (return 0)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0 ()
+    (BasicGeographicMapExtractedPathCacheFactory__clinit)
+    (return (BasicGeographicMapExtractedPathCacheFactory__sget_instance))
+    (return 0)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__init_0 (?this)
+    (BaseBasicArrayListCache__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (BasicGeographicMapExtractedPathCacheFactory__initFields ?this)
+    (return 0)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__new_0 ()
+    (BasicGeographicMapExtractedPathCacheFactory__clinit)
+    (bind ?this (jnew ?*jcid_BasicGeographicMapExtractedPathCacheFactory* ?*jsize_BasicGeographicMapExtractedPathCacheFactory*))
+    (BasicGeographicMapExtractedPathCacheFactory__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII (?this ?p_maxConcurrentPaths ?p_maxPaths)
+    (bind ?l_maxConcurrentPaths ?p_maxConcurrentPaths)
+    (bind ?l_maxPaths ?p_maxPaths)
+    (if (<> ?l_maxConcurrentPaths (BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths ?this)) then
+        (bind ?l_index ?l_maxConcurrentPaths)
+        (bind ?jfirst_N66590 TRUE)
+        (while TRUE do
+            (if (not ?jfirst_N66590) then
+                (bind ?l_index (ji (- ?l_index 1)))
+            )
+            (bind ?jfirst_N66590 FALSE)
+            (if (not (>= ?l_index (BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths ?this))) then
+                (break)
+            )
+            (jm_add_1__hO (BasicGeographicMapExtractedPathCacheFactory__uget_list ?this) (BasicArrayListS__new_1 ?l_maxPaths))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+        )
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (BasicGeographicMapExtractedPathCacheFactory__uset_maxConcurrentPaths ?this ?l_maxConcurrentPaths)
+    )
+    (BasicGeographicMapExtractedPathCacheFactory__uset_maxPaths ?this ?l_maxPaths)
+    (return 0)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__m_getPath_0 (?this)
+    (if (> (jm_size_0 (BasicGeographicMapExtractedPathCacheFactory__uget_list ?this)) 0) then
+        (return (jm_removeAt_1__hI (BasicGeographicMapExtractedPathCacheFactory__uget_list ?this) 0))
+    else
+        (return (BasicArrayListS__new_1 (BasicGeographicMapExtractedPathCacheFactory__uget_maxPaths ?this)))
+    )
+    (return 0)
+)
+(deffunction BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO (?this ?p_list)
+    (bind ?l_list ?p_list)
+    (jm_clear_0 ?l_list)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (jm_add_1__hO (BasicGeographicMapExtractedPathCacheFactory__uget_list ?this) ?l_list)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

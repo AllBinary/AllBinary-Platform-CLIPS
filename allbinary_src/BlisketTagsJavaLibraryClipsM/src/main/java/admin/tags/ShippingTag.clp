@@ -1,0 +1,154 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage admin.tags
+; jclass ShippingTag extends CustomTagSupport
+; jfield ShippingTag logUtil command storeName propertiesHashMap
+(defglobal ?*ShippingTag__sinit* = 0)
+(deffunction ShippingTag__clinit ()
+    (if (<> ?*ShippingTag__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ShippingTag__sinit* 1)
+    (CustomTagSupport__clinit)
+    (return 0)
+)
+(deffunction ShippingTag__initFields (?this)
+    (ShippingTag__uset_logUtil ?this (LogUtil__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction ShippingTag__init_0 (?this)
+    (CustomTagSupport__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ShippingTag__initFields ?this)
+    (return 0)
+)
+(deffunction ShippingTag__new_0 ()
+    (ShippingTag__clinit)
+    (bind ?this (jnew ?*jcid_ShippingTag* ?*jsize_ShippingTag*))
+    (ShippingTag__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ShippingTag__m_setCommand_1__pS (?this ?p_command)
+    (bind ?l_command ?p_command)
+    (ShippingTag__uset_command ?this ?l_command)
+    (return 0)
+)
+(deffunction ShippingTag__m_setStoreName_1__pS (?this ?p_value)
+    (bind ?l_value ?p_value)
+    (ShippingTag__uset_storeName ?this ?l_value)
+    (return 0)
+)
+(deffunction ShippingTag__m_setShippingType_0 (?this)
+    (while TRUE do
+        (bind ?l_anyType (jm_getInstance_2__hOU (ShippingHelperFactory__new_0) (ShippingTag__uget_propertiesHashMap ?this) (ShippingTag__uget_pageContext ?this)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_addressHelperClass (jr_classNameOf ?l_anyType))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_method (jm_getMethod_2__hSN ?l_addressHelperClass (jr_str "setShippingType") 0))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_result (jm_invoke_2__hON ?l_method ?l_anyType 0))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?l_result)
+        (break)
+    )
+    (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_LicensingException*)) then
+        (bind ?l_e ?*jexc*)
+        (bind ?*jexc* 0)
+        (jthrow ?l_e)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    else
+        (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+            (bind ?l_e ?*jexc*)
+            (bind ?*jexc* 0)
+            (bind ?l_error (jr_str "Failed to view Shipping Type"))
+            (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0))) 0) then
+                (jm_put_4__hSOSU (ShippingTag__uget_logUtil ?this) (jgetf_EXCEPTION (ShippingTag__uget_commonStrings ?this)) ?this (jr_str "setShippingType()") ?l_e)
+                (if (<> ?*jexc* 0) then
+                    (return 0)
+                )
+            )
+            (return ?l_error)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction ShippingTag__m_doStartTag_0 (?this)
+    (while TRUE do
+        (if (<> (ShippingTag__uget_command ?this) 0) then
+            (ShippingTag__uset_propertiesHashMap ?this (jm_createHashMap_0 (StdUtil__s_getInstance_0)))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (jm_put_2__hSS (ShippingTag__uget_propertiesHashMap ?this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (ShippingTag__uget_storeName ?this))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (if (= (jm_compareTo_1__hS (ShippingTag__uget_command ?this) (GLOBALS2__sget_SETSHIPPINGTYPE)) 0) then
+                (jm_setShippingType_0 ?this)
+                (if (<> ?*jexc* 0) then
+                    (break)
+                )
+            )
+        )
+        (return (ShippingTag__uget_SKIP_BODY ?this))
+        (break)
+    )
+    (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_LicensingException*)) then
+        (bind ?l_e ?*jexc*)
+        (bind ?*jexc* 0)
+        (AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU (ShippingTag__uget_pageContext ?this) ?l_e)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (return (ShippingTag__uget_SKIP_BODY ?this))
+    else
+        (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+            (bind ?l_e ?*jexc*)
+            (bind ?*jexc* 0)
+            (AbResponseHandler__s_sendJspTagRedirect_2__hUU (ShippingTag__uget_pageContext ?this) ?l_e)
+            (if (<> ?*jexc* 0) then
+                (return 0)
+            )
+            (return (ShippingTag__uget_SKIP_BODY ?this))
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

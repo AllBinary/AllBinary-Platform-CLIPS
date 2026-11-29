@@ -1,0 +1,152 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.input
+; jclass CompleteMotionGestureInputEventHandler extends BasicEventHandler
+; jfield CompleteMotionGestureInputEventHandler list
+(defglobal ?*CompleteMotionGestureInputEventHandler__sinit* = 0)
+(defglobal ?*CompleteMotionGestureInputEventHandler__sv_SINGLETON* = 0)
+(deffunction CompleteMotionGestureInputEventHandler__sget_SINGLETON ()
+    (CompleteMotionGestureInputEventHandler__clinit)
+    (return ?*CompleteMotionGestureInputEventHandler__sv_SINGLETON*)
+)
+(deffunction CompleteMotionGestureInputEventHandler__sset_SINGLETON (?v)
+    (CompleteMotionGestureInputEventHandler__clinit)
+    (bind ?*CompleteMotionGestureInputEventHandler__sv_SINGLETON* ?v)
+    (return ?v)
+)
+(deffunction CompleteMotionGestureInputEventHandler__clinit ()
+    (if (<> ?*CompleteMotionGestureInputEventHandler__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*CompleteMotionGestureInputEventHandler__sinit* 1)
+    (BasicEventHandler__clinit)
+    (bind ?*CompleteMotionGestureInputEventHandler__sv_SINGLETON* (CompleteMotionGestureInputEventHandler__new_0))
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__initFields (?this)
+    (CompleteMotionGestureInputEventHandler__uset_list ?this (BasicArrayListD__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__s_getInstance_0 ()
+    (CompleteMotionGestureInputEventHandler__clinit)
+    (return (CompleteMotionGestureInputEventHandler__sget_SINGLETON))
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__init_0 (?this)
+    (BasicEventHandler__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CompleteMotionGestureInputEventHandler__initFields ?this)
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__new_0 ()
+    (CompleteMotionGestureInputEventHandler__clinit)
+    (bind ?this (jnew ?*jcid_CompleteMotionGestureInputEventHandler* ?*jsize_CompleteMotionGestureInputEventHandler*))
+    (CompleteMotionGestureInputEventHandler__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction CompleteMotionGestureInputEventHandler__m_addListener_1__pO (?this ?p_completeMotionGestureInputEventListener)
+    (bind ?l_completeMotionGestureInputEventListener ?p_completeMotionGestureInputEventListener)
+    (if (= (jm_contains_1__hO (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_completeMotionGestureInputEventListener) 0) then
+        (jm_add_1__hO (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_completeMotionGestureInputEventListener)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__m_removeAllListeners_0 (?this)
+    (jm_clear_0 (CompleteMotionGestureInputEventHandler__uget_list ?this))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (BasicEventHandler__m_removeAllListeners_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
+    (bind ?l_eventListenerInterface ?p_eventListenerInterface)
+    (jm_remove_1__hO (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_eventListenerInterface)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
+    (bind ?l_eventObject ?p_eventObject)
+    (bind ?l_index (jm_size_0 (CompleteMotionGestureInputEventHandler__uget_list ?this)))
+    (bind ?jfirst_N67801 TRUE)
+    (while TRUE do
+        (bind ?jfirst_N67801 FALSE)
+        (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
+            (break)
+        )
+        (while TRUE do
+            (bind ?l_completeMotionGestureInputEventListener (jr_aget (jgetf_objectArray (CompleteMotionGestureInputEventHandler__uget_list ?this)) ?l_index))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (jm_onCompleteMotionGestureInputEvent_1__hO ?l_completeMotionGestureInputEventListener ?l_eventObject)
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (break)
+        )
+        (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+            (bind ?l_e ?*jexc*)
+            (bind ?*jexc* 0)
+            (jm_put_4__hSOSU (CompleteMotionGestureInputEventHandler__uget_logUtil ?this) (jgetf_EXCEPTION (CompleteMotionGestureInputEventHandler__uget_commonStrings ?this)) ?this (jgetf_FIRE_EVENT (EventStrings__s_getInstance_0)) ?l_e)
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+        )
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (BasicEventHandler__m_fireEvent_1__hO ?this ?l_eventObject)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CompleteMotionGestureInputEventHandler__m_process_2__pOO (?this ?p_eventObject ?p_eventListenerInterface)
+    (bind ?l_eventObject ?p_eventObject)
+    (bind ?l_eventListenerInterface ?p_eventListenerInterface)
+    (bind ?l_completeMotionGestureInputEventListenerInterface ?l_eventListenerInterface)
+    (jm_onCompleteMotionGestureInputEvent_1__hO ?l_completeMotionGestureInputEventListenerInterface ?l_eventObject)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

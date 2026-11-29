@@ -1,0 +1,61 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.input.automation.configuration
+; jclass InputAutomationConfigurationUtil extends Object
+(defglobal ?*InputAutomationConfigurationUtil__sinit* = 0)
+(deffunction InputAutomationConfigurationUtil__clinit ()
+    (if (<> ?*InputAutomationConfigurationUtil__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*InputAutomationConfigurationUtil__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction InputAutomationConfigurationUtil__initFields (?this)
+    (return 0)
+)
+(deffunction InputAutomationConfigurationUtil__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (InputAutomationConfigurationUtil__initFields ?this)
+    (return 0)
+)
+(deffunction InputAutomationConfigurationUtil__new_0 ()
+    (InputAutomationConfigurationUtil__clinit)
+    (bind ?this (jnew ?*jcid_InputAutomationConfigurationUtil* ?*jsize_InputAutomationConfigurationUtil*))
+    (InputAutomationConfigurationUtil__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction InputAutomationConfigurationUtil__s_getChangeEvent_1__pO (?p_inputAutomationModuleInterface)
+    (InputAutomationConfigurationUtil__clinit)
+    (bind ?l_inputAutomationModuleInterface ?p_inputAutomationModuleInterface)
+    (bind ?l_inputAutomationModuleConfiguration (InputAutomationModuleConfiguration__new_1 ?l_inputAutomationModuleInterface))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_inputAutomationConfigurationModuleChangeEvent (InputAutomationConfigurationModuleChangeEvent__new_1 ?l_inputAutomationModuleConfiguration))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?l_inputAutomationConfigurationModuleChangeEvent)
+    (return 0)
+)
+

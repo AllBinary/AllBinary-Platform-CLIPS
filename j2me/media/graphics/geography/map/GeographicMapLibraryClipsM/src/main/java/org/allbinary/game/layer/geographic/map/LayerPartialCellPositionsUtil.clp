@@ -1,0 +1,166 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.layer.geographic.map
+; jclass LayerPartialCellPositionsUtil extends Object
+(defglobal ?*LayerPartialCellPositionsUtil__sinit* = 0)
+(defglobal ?*LayerPartialCellPositionsUtil__sv_instance* = 0)
+(deffunction LayerPartialCellPositionsUtil__sget_instance ()
+    (LayerPartialCellPositionsUtil__clinit)
+    (return ?*LayerPartialCellPositionsUtil__sv_instance*)
+)
+(deffunction LayerPartialCellPositionsUtil__sset_instance (?v)
+    (LayerPartialCellPositionsUtil__clinit)
+    (bind ?*LayerPartialCellPositionsUtil__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction LayerPartialCellPositionsUtil__clinit ()
+    (if (<> ?*LayerPartialCellPositionsUtil__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*LayerPartialCellPositionsUtil__sinit* 1)
+    (Object__clinit)
+    (bind ?*LayerPartialCellPositionsUtil__sv_instance* (LayerPartialCellPositionsUtil__new_0))
+    (return 0)
+)
+(deffunction LayerPartialCellPositionsUtil__initFields (?this)
+    (return 0)
+)
+(deffunction LayerPartialCellPositionsUtil__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (LayerPartialCellPositionsUtil__initFields ?this))
+)
+(deffunction LayerPartialCellPositionsUtil__new_0 ()
+    (LayerPartialCellPositionsUtil__clinit)
+    (bind ?this (jnew ?*jcid_LayerPartialCellPositionsUtil* ?*jsize_LayerPartialCellPositionsUtil*))
+    (LayerPartialCellPositionsUtil__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction LayerPartialCellPositionsUtil__m_getAll_3__pOOO (?this ?p_geographicMapInterface ?p_layerInterface ?p_reusableList)
+    (bind ?l_geographicMapInterface ?p_geographicMapInterface)
+    (bind ?l_layerInterface ?p_layerInterface)
+    (bind ?l_reusableList ?p_reusableList)
+    (jm_clear_0 ?l_reusableList)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_topLeftGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (jm_getXP_0 ?l_layerInterface) (jm_getYP_0 ?l_layerInterface)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_topRightGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (ji (+ (jm_getXP_0 ?l_layerInterface) (jm_getWidth_0 ?l_layerInterface))) (jm_getYP_0 ?l_layerInterface)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_bottomLeftGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (jm_getXP_0 ?l_layerInterface) (ji (+ (jm_getYP_0 ?l_layerInterface) (jm_getHeight_0 ?l_layerInterface)))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_bottomRightGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (ji (+ (jm_getXP_0 ?l_layerInterface) (jm_getWidth_0 ?l_layerInterface))) (ji (+ (jm_getYP_0 ?l_layerInterface) (jm_getHeight_0 ?l_layerInterface)))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (if (<> ?l_topLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) then
+        (jm_add_1__hO ?l_reusableList ?l_topLeftGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (and (<> ?l_topRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (<> ?l_topLeftGeographicMapCellPosition ?l_topRightGeographicMapCellPosition)) then
+        (jm_add_1__hO ?l_reusableList ?l_topRightGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (and (<> ?l_bottomLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (and (<> ?l_bottomRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (return ?l_reusableList)
+    (return 0)
+)
+(deffunction LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO (?this ?p_geographicMapInterface ?p_layerInterface ?p_dx ?p_dy ?p_reusableList)
+    (bind ?l_geographicMapInterface ?p_geographicMapInterface)
+    (bind ?l_layerInterface ?p_layerInterface)
+    (bind ?l_dx ?p_dx)
+    (bind ?l_dy ?p_dy)
+    (bind ?l_reusableList ?p_reusableList)
+    (jm_clear_0 ?l_reusableList)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_topLeftGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (ji (+ (jm_getXP_0 ?l_layerInterface) ?l_dx)) (ji (+ (jm_getYP_0 ?l_layerInterface) ?l_dy))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_topRightGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (ji (+ (ji (+ (jm_getXP_0 ?l_layerInterface) (jm_getWidth_0 ?l_layerInterface))) ?l_dx)) (ji (+ (jm_getYP_0 ?l_layerInterface) ?l_dy))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_bottomLeftGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (ji (+ (jm_getXP_0 ?l_layerInterface) ?l_dx)) (ji (+ (ji (+ (jm_getYP_0 ?l_layerInterface) (jm_getHeight_0 ?l_layerInterface))) ?l_dy))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_bottomRightGeographicMapCellPosition (jm_getCellPositionAtXYNoThrow_2__hII ?l_geographicMapInterface (ji (+ (ji (+ (jm_getXP_0 ?l_layerInterface) (jm_getWidth_0 ?l_layerInterface))) ?l_dx)) (ji (+ (ji (+ (jm_getYP_0 ?l_layerInterface) (jm_getHeight_0 ?l_layerInterface))) ?l_dy))))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (if (<> ?l_topLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) then
+        (jm_add_1__hO ?l_reusableList ?l_topLeftGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (and (<> ?l_topRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (<> ?l_topLeftGeographicMapCellPosition ?l_topRightGeographicMapCellPosition)) then
+        (jm_add_1__hO ?l_reusableList ?l_topRightGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (and (<> ?l_bottomLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (if (and (<> ?l_bottomRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition)
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (return ?l_reusableList)
+    (return 0)
+)
+(deffunction LayerPartialCellPositionsUtil__s_getInstance_0 ()
+    (LayerPartialCellPositionsUtil__clinit)
+    (return (LayerPartialCellPositionsUtil__sget_instance))
+    (return 0)
+)
+

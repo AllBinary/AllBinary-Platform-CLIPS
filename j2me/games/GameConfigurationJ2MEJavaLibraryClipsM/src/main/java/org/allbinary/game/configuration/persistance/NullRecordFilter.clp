@@ -1,0 +1,62 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2025 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.configuration.persistance
+; jclass NullRecordFilter extends Object implements RecordFilter
+(defglobal ?*NullRecordFilter__sinit* = 0)
+(defglobal ?*NullRecordFilter__sv_NULL_RECORD_FILTER* = 0)
+(deffunction NullRecordFilter__sget_NULL_RECORD_FILTER ()
+    (NullRecordFilter__clinit)
+    (return ?*NullRecordFilter__sv_NULL_RECORD_FILTER*)
+)
+(deffunction NullRecordFilter__sset_NULL_RECORD_FILTER (?v)
+    (NullRecordFilter__clinit)
+    (bind ?*NullRecordFilter__sv_NULL_RECORD_FILTER* ?v)
+    (return ?v)
+)
+(deffunction NullRecordFilter__clinit ()
+    (if (<> ?*NullRecordFilter__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*NullRecordFilter__sinit* 1)
+    (Object__clinit)
+    (bind ?*NullRecordFilter__sv_NULL_RECORD_FILTER* (NullRecordFilter__new_0))
+    (return 0)
+)
+(deffunction NullRecordFilter__initFields (?this)
+    (return 0)
+)
+(deffunction NullRecordFilter__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (NullRecordFilter__initFields ?this))
+)
+(deffunction NullRecordFilter__new_0 ()
+    (NullRecordFilter__clinit)
+    (bind ?this (jnew ?*jcid_NullRecordFilter* ?*jsize_NullRecordFilter*))
+    (NullRecordFilter__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction NullRecordFilter__m_matches_1__pA (?this ?p_candidate)
+    (bind ?l_candidate ?p_candidate)
+    (return 1)
+    (return 0)
+)
+

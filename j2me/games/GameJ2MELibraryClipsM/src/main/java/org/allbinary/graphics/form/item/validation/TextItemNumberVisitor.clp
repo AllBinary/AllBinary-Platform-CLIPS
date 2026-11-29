@@ -1,0 +1,92 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.form.item.validation
+; jclass TextItemNumberVisitor extends Visitor
+; jfield TextItemNumberVisitor logUtil
+(defglobal ?*TextItemNumberVisitor__sinit* = 0)
+(deffunction TextItemNumberVisitor__clinit ()
+    (if (<> ?*TextItemNumberVisitor__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*TextItemNumberVisitor__sinit* 1)
+    (Visitor__clinit)
+    (return 0)
+)
+(deffunction TextItemNumberVisitor__initFields (?this)
+    (TextItemNumberVisitor__uset_logUtil ?this (LogUtil__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction TextItemNumberVisitor__init_0 (?this)
+    (Visitor__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (TextItemNumberVisitor__initFields ?this)
+    (return 0)
+)
+(deffunction TextItemNumberVisitor__new_0 ()
+    (TextItemNumberVisitor__clinit)
+    (bind ?this (jnew ?*jcid_TextItemNumberVisitor* ?*jsize_TextItemNumberVisitor*))
+    (TextItemNumberVisitor__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction TextItemNumberVisitor__m_visit_1__pO (?this ?p_anyType)
+    (bind ?l_anyType ?p_anyType)
+    (bind ?l_value ?l_anyType)
+    (if (< (jm_length_0 ?l_value) 2) then
+        (bind ?l_stringValidationUtil (StringValidationUtil__s_getInstance_0))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (if (<> (jm_isNumber_1__hS ?l_stringValidationUtil ?l_value) 0) then
+            (return (jgetf_TRUE (BooleanFactory__s_getInstance_0)))
+        else
+            (while TRUE do
+                (jm_fireError_1__hS (TextNotificationUtil__s_getInstance_0) (jr_str "Numbers Only"))
+                (if (<> ?*jexc* 0) then
+                    (break)
+                )
+                (break)
+            )
+            (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
+                (bind ?l_e ?*jexc*)
+                (bind ?*jexc* 0)
+                (bind ?l_commonStrings (CommonStrings__s_getInstance_0))
+                (if (<> ?*jexc* 0) then
+                    (return 0)
+                )
+                (jm_put_4__hSOSU (TextItemNumberVisitor__uget_logUtil ?this) (jgetf_EXCEPTION ?l_commonStrings) ?this (jgetf_VISIT ?l_commonStrings) ?l_e)
+                (if (<> ?*jexc* 0) then
+                    (return 0)
+                )
+            )
+            (if (<> ?*jexc* 0) then
+                (return 0)
+            )
+            (return (jgetf_FALSE (BooleanFactory__s_getInstance_0)))
+        )
+    else
+        (return (jgetf_FALSE (BooleanFactory__s_getInstance_0)))
+    )
+    (return 0)
+)
+

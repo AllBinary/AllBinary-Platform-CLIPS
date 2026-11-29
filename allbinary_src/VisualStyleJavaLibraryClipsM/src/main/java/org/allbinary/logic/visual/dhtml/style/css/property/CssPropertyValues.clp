@@ -1,0 +1,252 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.visual.dhtml.style.css.property
+; jclass CssPropertyValues extends Object implements DomNodeInterface
+; jfield CssPropertyValues logUtil propertyValueVector
+(defglobal ?*CssPropertyValues__sinit* = 0)
+(deffunction CssPropertyValues__clinit ()
+    (if (<> ?*CssPropertyValues__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*CssPropertyValues__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction CssPropertyValues__initFields (?this)
+    (CssPropertyValues__uset_logUtil ?this (LogUtil__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CssPropertyValues__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CssPropertyValues__initFields ?this)
+    (CssPropertyValues__uset_propertyValueVector ?this (BasicArrayListD__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CssPropertyValues__new_0 ()
+    (CssPropertyValues__clinit)
+    (bind ?this (jnew ?*jcid_CssPropertyValues* ?*jsize_CssPropertyValues*))
+    (CssPropertyValues__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction CssPropertyValues__init_1 (?this ?p_node)
+    (bind ?l_node ?p_node)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CssPropertyValues__initFields ?this)
+    (bind ?l_indexPropertyValueHashMap (jm_createHashMap_0 (StdUtil__s_getInstance_0)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (CssPropertyValues__uset_propertyValueVector ?this (BasicArrayListD__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_cssPropertyNodeVector (DomSearchHelper__s_getAllNodes_2__hSU (jgetf_NAME (CssPropertyValueData__s_getInstance_0)) (jm_getChildNodes_0 ?l_node)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_STYLE (LogConfigTypeFactory__s_getInstance_0))) 0) then
+        (jm_putF_3__hSOS (CssPropertyValues__uget_logUtil ?this) (jr_concat (jr_str "Number Of Properties: ") (jr_strOfLong (jm_size_0 ?l_cssPropertyNodeVector))) ?this (jr_str "CssProperties()"))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (bind ?l_size (jm_size_0 ?l_cssPropertyNodeVector))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_index 0)
+    (bind ?jfirst_N70629 TRUE)
+    (while TRUE do
+        (if (not ?jfirst_N70629) then
+            (bind ?l_index (ji (+ ?l_index 1)))
+        )
+        (bind ?jfirst_N70629 FALSE)
+        (if (not (< ?l_index ?l_size)) then
+            (break)
+        )
+        (bind ?l_cssPropertyValueNode (jm_get_1__hI ?l_cssPropertyNodeVector ?l_index))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_valueNode (DomSearchHelper__s_getNode_2__hSU (DomData__sget_VALUE) (jm_getChildNodes_0 ?l_cssPropertyValueNode)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_propertyValue (DomNodeHelper__s_getTextNodeValue_1__hO ?l_valueNode))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_STYLE (LogConfigTypeFactory__s_getInstance_0))) 0) then
+            (jm_putF_3__hSOS (CssPropertyValues__uget_logUtil ?this) (jr_concat (jr_str "Property Value: ") ?l_propertyValue) ?this (jr_str "CssProperties()"))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+        )
+        (bind ?l_indexNode (DomSearchHelper__s_getNode_2__hSU (DomData__sget_INDEX) (jm_getChildNodes_0 ?l_cssPropertyValueNode)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_indexValue (DomNodeHelper__s_getTextNodeValue_1__hO ?l_indexNode))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_put_2__hSS ?l_indexPropertyValueHashMap ?l_indexValue ?l_propertyValue)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_size2 (jm_size_0 (jm_keySet_0 ?l_indexPropertyValueHashMap)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_index 0)
+    (bind ?jfirst_N71238 TRUE)
+    (while TRUE do
+        (if (not ?jfirst_N71238) then
+            (bind ?l_index (ji (+ ?l_index 1)))
+        )
+        (bind ?jfirst_N71238 FALSE)
+        (if (not (< ?l_index ?l_size2)) then
+            (break)
+        )
+        (bind ?l_indexInt (Integer__new_1 ?l_index))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_propertyValue (jm_get_1__hS ?l_indexPropertyValueHashMap (jm_toString_0 ?l_indexInt)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_add_1__hS (CssPropertyValues__uget_propertyValueVector ?this) ?l_propertyValue)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction CssPropertyValues__new_1 (?p_node)
+    (CssPropertyValues__clinit)
+    (bind ?this (jnew ?*jcid_CssPropertyValues* ?*jsize_CssPropertyValues*))
+    (CssPropertyValues__init_1 ?this ?p_node)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction CssPropertyValues__m_toHashMap_0 (?this)
+    (bind ?l_commonSeps (CommonSeps__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_cssPropertyValueData (CssPropertyValueData__s_getInstance_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_hashMap (jm_createHashMap_0 (StdUtil__s_getInstance_0)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_stringBuffer (StringMaker__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_size (jm_size_0 (CssPropertyValues__uget_propertyValueVector ?this)))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (bind ?l_index 0)
+    (bind ?jfirst_N71776 TRUE)
+    (while TRUE do
+        (if (not ?jfirst_N71776) then
+            (bind ?l_index (ji (+ ?l_index 1)))
+        )
+        (bind ?jfirst_N71776 FALSE)
+        (if (not (< ?l_index ?l_size)) then
+            (break)
+        )
+        (bind ?l_value (jm_get_1__hI (CssPropertyValues__uget_propertyValueVector ?this) ?l_index))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_delete_2__hII ?l_stringBuffer 0 (jm_length_0 ?l_stringBuffer))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_append_1__hS ?l_stringBuffer (jgetf_NAME ?l_cssPropertyValueData))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_append_1__hS ?l_stringBuffer (jgetf_BRACKET_OPEN ?l_commonSeps))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_appendint_1__hI ?l_stringBuffer ?l_index)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_append_1__hS ?l_stringBuffer (jgetf_BRACKET_CLOSE ?l_commonSeps))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (jm_put_2__hSS ?l_hashMap (jm_toString_0 ?l_stringBuffer) ?l_value)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (bind ?l_index (ji (+ ?l_index 1)))
+    )
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?l_hashMap)
+    (return 0)
+)
+(deffunction CssPropertyValues__m_toXmlNode_1__pO (?this ?p_document)
+    (bind ?l_document ?p_document)
+    (if (<> (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))) 0) then
+        (bind ?l_hashMap (jm_toHashMap_0 ?this))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+        (jm_putF_3__hSOS (CssPropertyValues__uget_logUtil ?this) (jr_concat (jr_str "CssPropertyValues HashMap: ") (jm_toString_0 ?l_hashMap)) ?this (jr_str "toXmlNode()"))
+        (if (<> ?*jexc* 0) then
+            (return 0)
+        )
+    )
+    (return (ModDomHelper__s_createNameValueIndexNodes_4__hOUSO ?l_document (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jgetf_NAME (CssPropertyValueData__s_getInstance_0)) (CssPropertyValues__uget_propertyValueVector ?this)))
+    (return 0)
+)
+

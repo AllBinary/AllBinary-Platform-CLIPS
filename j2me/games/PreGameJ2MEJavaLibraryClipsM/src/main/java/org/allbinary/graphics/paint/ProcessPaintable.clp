@@ -1,0 +1,49 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.paint
+; jclass ProcessPaintable extends Paintable
+(defglobal ?*ProcessPaintable__sinit* = 0)
+(deffunction ProcessPaintable__clinit ()
+    (if (<> ?*ProcessPaintable__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ProcessPaintable__sinit* 1)
+    (Paintable__clinit)
+    (return 0)
+)
+(deffunction ProcessPaintable__initFields (?this)
+    (return 0)
+)
+(deffunction ProcessPaintable__init_0 (?this)
+    (Paintable__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (ProcessPaintable__initFields ?this))
+)
+(deffunction ProcessPaintable__new_0 ()
+    (ProcessPaintable__clinit)
+    (bind ?this (jnew ?*jcid_ProcessPaintable* ?*jsize_ProcessPaintable*))
+    (ProcessPaintable__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ProcessPaintable__m_process_0 (?this)
+    (return 0)
+)
+

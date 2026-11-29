@@ -1,0 +1,65 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.form
+; jclass ScreenInfo extends Object
+; jfield ScreenInfo SMALL_WIDTH SMALL_HEIGHT MEDIUM_WIDTH MEDIUM_HEIGHT
+(defglobal ?*ScreenInfo__sinit* = 0)
+(defglobal ?*ScreenInfo__sv_instance* = 0)
+(deffunction ScreenInfo__sget_instance ()
+    (ScreenInfo__clinit)
+    (return ?*ScreenInfo__sv_instance*)
+)
+(deffunction ScreenInfo__sset_instance (?v)
+    (ScreenInfo__clinit)
+    (bind ?*ScreenInfo__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction ScreenInfo__clinit ()
+    (if (<> ?*ScreenInfo__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*ScreenInfo__sinit* 1)
+    (Object__clinit)
+    (bind ?*ScreenInfo__sv_instance* (ScreenInfo__new_0))
+    (return 0)
+)
+(deffunction ScreenInfo__initFields (?this)
+    (ScreenInfo__uset_SMALL_WIDTH ?this 320)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ScreenInfo__uset_SMALL_HEIGHT ?this 240)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ScreenInfo__uset_MEDIUM_WIDTH ?this 800)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (ScreenInfo__uset_MEDIUM_HEIGHT ?this 600)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction ScreenInfo__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (ScreenInfo__initFields ?this))
+)
+(deffunction ScreenInfo__new_0 ()
+    (ScreenInfo__clinit)
+    (bind ?this (jnew ?*jcid_ScreenInfo* ?*jsize_ScreenInfo*))
+    (ScreenInfo__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction ScreenInfo__s_getInstance_0 ()
+    (ScreenInfo__clinit)
+    (return (ScreenInfo__sget_instance))
+    (return 0)
+)
+

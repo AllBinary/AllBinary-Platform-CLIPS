@@ -4443,12 +4443,12 @@
     )
     (if (and (>= ?l_dx 0) (< ?l_dy 0)) then
         (bind ?l_index 180)
-        (bind ?jfirst_N106116 TRUE)
+        (bind ?jfirst_N106635 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N106116) then
+            (if (not ?jfirst_N106635) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N106116 FALSE)
+            (bind ?jfirst_N106635 FALSE)
             (if (not (> ?l_index 90)) then
                 (break)
             )
@@ -4468,12 +4468,12 @@
     else
         (if (and (< ?l_dx 0) (<= ?l_dy 0)) then
             (bind ?l_index 270)
-            (bind ?jfirst_N105913 TRUE)
+            (bind ?jfirst_N106432 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N105913) then
+                (if (not ?jfirst_N106432) then
                     (bind ?l_index (ji (- ?l_index 1)))
                 )
-                (bind ?jfirst_N105913 FALSE)
+                (bind ?jfirst_N106432 FALSE)
                 (if (not (> ?l_index 180)) then
                     (break)
                 )
@@ -4487,12 +4487,12 @@
         else
             (if (and (< ?l_dx 0) (> ?l_dy 0)) then
                 (bind ?l_index (ji (- (jr_alen (NoDecimalTrigTable__uget_noDecimalTan ?this)) 1)))
-                (bind ?jfirst_N105570 TRUE)
+                (bind ?jfirst_N106089 TRUE)
                 (while TRUE do
-                    (if (not ?jfirst_N105570) then
+                    (if (not ?jfirst_N106089) then
                         (bind ?l_index (ji (- ?l_index 1)))
                     )
-                    (bind ?jfirst_N105570 FALSE)
+                    (bind ?jfirst_N106089 FALSE)
                     (if (not (> ?l_index 270)) then
                         (break)
                     )
@@ -4512,12 +4512,12 @@
             else
                 (if (and (>= ?l_dx 0) (>= ?l_dy 0)) then
                     (bind ?l_index 90)
-                    (bind ?jfirst_N105367 TRUE)
+                    (bind ?jfirst_N105886 TRUE)
                     (while TRUE do
-                        (if (not ?jfirst_N105367) then
+                        (if (not ?jfirst_N105886) then
                             (bind ?l_index (ji (- ?l_index 1)))
                         )
-                        (bind ?jfirst_N105367 FALSE)
+                        (bind ?jfirst_N105886 FALSE)
                         (if (not (> ?l_index 0)) then
                             (break)
                         )
@@ -4640,22 +4640,22 @@
     )
     (bind ?l_angle 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N107974 TRUE)
+    (bind ?jfirst_N108493 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N107974) then
+        (if (not ?jfirst_N108493) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N107974 FALSE)
+        (bind ?jfirst_N108493 FALSE)
         (if (not (< ?l_index (jr_alen ?l_dx))) then
             (break)
         )
         (bind ?l_index2 0)
-        (bind ?jfirst_N107982 TRUE)
+        (bind ?jfirst_N108501 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N107982) then
+            (if (not ?jfirst_N108501) then
                 (bind ?l_index2 (ji (+ ?l_index2 1)))
             )
-            (bind ?jfirst_N107982 FALSE)
+            (bind ?jfirst_N108501 FALSE)
             (if (not (< ?l_index2 (jr_alen ?l_dy))) then
                 (break)
             )

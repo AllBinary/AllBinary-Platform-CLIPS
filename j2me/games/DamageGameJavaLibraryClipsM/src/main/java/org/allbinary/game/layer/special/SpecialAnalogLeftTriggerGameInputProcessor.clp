@@ -1,0 +1,58 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.layer.special
+; jclass SpecialAnalogLeftTriggerGameInputProcessor extends SpecialGameInputProcessor
+(defglobal ?*SpecialAnalogLeftTriggerGameInputProcessor__sinit* = 0)
+(deffunction SpecialAnalogLeftTriggerGameInputProcessor__clinit ()
+    (if (<> ?*SpecialAnalogLeftTriggerGameInputProcessor__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*SpecialAnalogLeftTriggerGameInputProcessor__sinit* 1)
+    (SpecialGameInputProcessor__clinit)
+    (return 0)
+)
+(deffunction SpecialAnalogLeftTriggerGameInputProcessor__initFields (?this)
+    (return 0)
+)
+(deffunction SpecialAnalogLeftTriggerGameInputProcessor__init_1 (?this ?p_collidableDestroyableDamageableLayer)
+    (bind ?l_collidableDestroyableDamageableLayer ?p_collidableDestroyableDamageableLayer)
+    (SpecialGameInputProcessor__init_1 ?this ?l_collidableDestroyableDamageableLayer)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (SpecialAnalogLeftTriggerGameInputProcessor__initFields ?this)
+    (return 0)
+)
+(deffunction SpecialAnalogLeftTriggerGameInputProcessor__new_1 (?p_collidableDestroyableDamageableLayer)
+    (SpecialAnalogLeftTriggerGameInputProcessor__clinit)
+    (bind ?this (jnew ?*jcid_SpecialAnalogLeftTriggerGameInputProcessor* ?*jsize_SpecialAnalogLeftTriggerGameInputProcessor*))
+    (SpecialAnalogLeftTriggerGameInputProcessor__init_1 ?this ?p_collidableDestroyableDamageableLayer)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI (?this ?p_allbinaryLayerManager ?p_gameKeyEvent ?p_yAnalogValue)
+    (bind ?l_allbinaryLayerManager ?p_allbinaryLayerManager)
+    (bind ?l_gameKeyEvent ?p_gameKeyEvent)
+    (bind ?l_yAnalogValue ?p_yAnalogValue)
+    (jm_leftTrigger_3__hOOI (SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer ?this) ?l_allbinaryLayerManager ?l_gameKeyEvent ?l_yAnalogValue)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+

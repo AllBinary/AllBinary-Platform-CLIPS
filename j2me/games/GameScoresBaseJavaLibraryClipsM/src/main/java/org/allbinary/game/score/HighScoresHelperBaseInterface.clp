@@ -1,0 +1,29 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2022 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.score
+; jinterface HighScoresHelperBaseInterface extends HighScoresResultsListener
+; jabstract HighScoresHelperBaseInterface setSelectedHighScores_1
+; jabstract HighScoresHelperBaseInterface getHighScoresArray_0
+; jabstract HighScoresHelperBaseInterface getSelectedHighScores_0
+(defglobal ?*HighScoresHelperBaseInterface__sinit* = 0)
+(deffunction HighScoresHelperBaseInterface__clinit ()
+    (if (<> ?*HighScoresHelperBaseInterface__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*HighScoresHelperBaseInterface__sinit* 1)
+    (return 0)
+)
+

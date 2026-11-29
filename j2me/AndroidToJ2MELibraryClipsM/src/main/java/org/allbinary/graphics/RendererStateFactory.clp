@@ -1,0 +1,89 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2022 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics
+; jclass RendererStateFactory extends Object
+; jfield RendererStateFactory loaded surfaceChanged
+(defglobal ?*RendererStateFactory__sinit* = 0)
+(defglobal ?*RendererStateFactory__sv_instance* = 0)
+(deffunction RendererStateFactory__sget_instance ()
+    (RendererStateFactory__clinit)
+    (return ?*RendererStateFactory__sv_instance*)
+)
+(deffunction RendererStateFactory__sset_instance (?v)
+    (RendererStateFactory__clinit)
+    (bind ?*RendererStateFactory__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction RendererStateFactory__clinit ()
+    (if (<> ?*RendererStateFactory__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*RendererStateFactory__sinit* 1)
+    (Object__clinit)
+    (bind ?*RendererStateFactory__sv_instance* (RendererStateFactory__new_0))
+    (return 0)
+)
+(deffunction RendererStateFactory__initFields (?this)
+    (RendererStateFactory__uset_loaded ?this 0)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (RendererStateFactory__uset_surfaceChanged ?this 0)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction RendererStateFactory__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (RendererStateFactory__initFields ?this))
+)
+(deffunction RendererStateFactory__new_0 ()
+    (RendererStateFactory__clinit)
+    (bind ?this (jnew ?*jcid_RendererStateFactory* ?*jsize_RendererStateFactory*))
+    (RendererStateFactory__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction RendererStateFactory__s_getInstance_0 ()
+    (RendererStateFactory__clinit)
+    (return (RendererStateFactory__sget_instance))
+    (return 0)
+)
+(deffunction RendererStateFactory__m_setLoaded_1__pZ (?this ?p_loaded)
+    (bind ?l_loaded ?p_loaded)
+    (RendererStateFactory__uset_loaded ?this ?l_loaded)
+    (return 0)
+)
+(deffunction RendererStateFactory__m_isLoaded_0 (?this)
+    (return (RendererStateFactory__uget_loaded ?this))
+    (return 0)
+)
+(deffunction RendererStateFactory__m_setSurfaceChanged_1__pZ (?this ?p_initialized)
+    (bind ?l_initialized ?p_initialized)
+    (RendererStateFactory__uset_surfaceChanged ?this ?l_initialized)
+    (return 0)
+)
+(deffunction RendererStateFactory__m_isSurfaceChanged_0 (?this)
+    (return (RendererStateFactory__uget_surfaceChanged ?this))
+    (return 0)
+)
+

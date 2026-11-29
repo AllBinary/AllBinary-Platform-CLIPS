@@ -76,12 +76,12 @@
     (bind ?l_value ?p_value)
     (bind ?l_negativeValue ?p_negativeValue)
     (bind ?l_index (ji (- ?l_value 1)))
-    (bind ?jfirst_N66110 TRUE)
+    (bind ?jfirst_N66454 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66110) then
+        (if (not ?jfirst_N66454) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N66110 FALSE)
+        (bind ?jfirst_N66454 FALSE)
         (if (not (>= ?l_index (SmallLongFactory__uget_lastMin ?this))) then
             (break)
         )
@@ -94,12 +94,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- ?l_negativeValue 1)))
-    (bind ?jfirst_N66271 TRUE)
+    (bind ?jfirst_N66615 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66271) then
+        (if (not ?jfirst_N66615) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N66271 FALSE)
+        (bind ?jfirst_N66615 FALSE)
         (if (not (>= ?l_index (SmallLongFactory__uget_lastNegativeMin ?this))) then
             (break)
         )
@@ -124,12 +124,12 @@
     (if (= (jr_aget (SmallLongFactory__uget_INTEGER_ARRAY ?this) 0) 0) then
         (if (or (< (SmallLongFactory__uget_lastMin ?this) (SmallLongFactory__uget_POSITIVE_MAX ?this)) (< (SmallLongFactory__uget_lastNegativeMin ?this) (SmallLongFactory__uget_NEGATIVE_MAX ?this))) then
             (bind ?l_index (ji (- (SmallLongFactory__uget_POSITIVE_MAX ?this) 1)))
-            (bind ?jfirst_N66731 TRUE)
+            (bind ?jfirst_N67075 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N66731) then
+                (if (not ?jfirst_N67075) then
                     (bind ?l_index (ji (- ?l_index 1)))
                 )
-                (bind ?jfirst_N66731 FALSE)
+                (bind ?jfirst_N67075 FALSE)
                 (if (not (>= ?l_index (SmallLongFactory__uget_lastMin ?this))) then
                     (break)
                 )
@@ -142,12 +142,12 @@
                 (return 0)
             )
             (bind ?l_index (ji (- (SmallLongFactory__uget_NEGATIVE_MAX ?this) 1)))
-            (bind ?jfirst_N66895 TRUE)
+            (bind ?jfirst_N67239 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N66895) then
+                (if (not ?jfirst_N67239) then
                     (bind ?l_index (ji (- ?l_index 1)))
                 )
-                (bind ?jfirst_N66895 FALSE)
+                (bind ?jfirst_N67239 FALSE)
                 (if (not (>= ?l_index (SmallLongFactory__uget_lastNegativeMin ?this))) then
                     (break)
                 )

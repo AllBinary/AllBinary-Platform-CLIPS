@@ -84,12 +84,12 @@
     (bind ?l_numberAsChar ?p_numberAsChar)
     (bind ?l_size (jr_alen (PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N66384 TRUE)
+    (bind ?jfirst_N66717 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66384) then
+        (if (not ?jfirst_N66717) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N66384 FALSE)
+        (bind ?jfirst_N66717 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

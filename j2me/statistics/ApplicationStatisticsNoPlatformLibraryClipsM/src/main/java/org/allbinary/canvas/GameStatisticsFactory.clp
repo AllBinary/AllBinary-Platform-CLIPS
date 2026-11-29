@@ -1,0 +1,73 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.canvas
+; jclass GameStatisticsFactory extends BaseGameStatistics
+(defglobal ?*GameStatisticsFactory__sinit* = 0)
+(defglobal ?*GameStatisticsFactory__sv_instance* = 0)
+(deffunction GameStatisticsFactory__sget_instance ()
+    (GameStatisticsFactory__clinit)
+    (return ?*GameStatisticsFactory__sv_instance*)
+)
+(deffunction GameStatisticsFactory__sset_instance (?v)
+    (GameStatisticsFactory__clinit)
+    (bind ?*GameStatisticsFactory__sv_instance* ?v)
+    (return ?v)
+)
+(deffunction GameStatisticsFactory__clinit ()
+    (if (<> ?*GameStatisticsFactory__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*GameStatisticsFactory__sinit* 1)
+    (BaseGameStatistics__clinit)
+    (bind ?*GameStatisticsFactory__sv_instance* (GameStatisticsFactory__new_0))
+    (return 0)
+)
+(deffunction GameStatisticsFactory__initFields (?this)
+    (return 0)
+)
+(deffunction GameStatisticsFactory__init_0 (?this)
+    (BaseGameStatistics__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (GameStatisticsFactory__initFields ?this))
+)
+(deffunction GameStatisticsFactory__new_0 ()
+    (GameStatisticsFactory__clinit)
+    (bind ?this (jnew ?*jcid_GameStatisticsFactory* ?*jsize_GameStatisticsFactory*))
+    (GameStatisticsFactory__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction GameStatisticsFactory__s_getInstance_0 ()
+    (GameStatisticsFactory__clinit)
+    (return (GameStatisticsFactory__sget_instance))
+    (return 0)
+)
+(deffunction GameStatisticsFactory__m_add_1__pS (?this ?p_string)
+    (bind ?l_string ?p_string)
+    (return 0)
+)
+(deffunction GameStatisticsFactory__m_toString_0 (?this)
+    (jthrow (RuntimeException__new_0))
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+
