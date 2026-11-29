@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMClips</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMClips</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryClipsM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryClipsM</module>
+
+        <module>../../../physics/MovementJavaLibraryClipsM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryClipsM</module>
+        <module>../../games/PickupGameJavaLibraryClipsM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryClipsM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryClipsM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryClipsM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryClipsM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryClipsM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryClipsM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryClipsM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryClipsM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryClipsM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryClipsM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryClipsM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryClipsM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryClipsM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryClipsM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryClipsM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryClipsM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryClipsM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryClipsM</module>
+        <module>../../games/CollisionLibraryClipsM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryClipsM</module>
+
+        <module>../../games/PickupLayerJavaLibraryClipsM</module>
+
+        <module>../../games/DamageGameJavaLibraryClipsM</module>
+        <module>../../games/DropJavaLibraryClipsM</module>
+        <module>../../games/WeaponLayerJavaLibraryClipsM</module>
+
+        <module>../../games/CombatGameJavaLibraryClipsM</module>
+        <module>../../games/LifeJavaLibraryClipsM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryClipsM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryClipsM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryClipsM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryClipsM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryClipsM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryClipsM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryClipsM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryClipsM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackClipsP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workclips/j2me/games/strategy/rts/RTSGameJavaLibraryClipsP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryClipsP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryClipsM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryClipsM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryClipsM</module>
+
+        <module>../../input/TrackingEventJavaLibraryClipsM</module>
+        <module>../../../game/behavior/BehaviorLibraryClipsP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryClipsP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryClipsM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryClipsM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryClipsM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryClipsM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

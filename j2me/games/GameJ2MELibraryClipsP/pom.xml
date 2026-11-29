@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMClips</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMClips</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryClipsM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryClipsM</module>
+        <!--
+        <module>../../../../working_thirdpartyclips/security/BouncyCastleDESJavaLibraryClipsM</module>
+        <module>../../../../working_thirdpartyclips/communication/XmlRpc/XmlRpcJavaLibraryClipsM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryClipsM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryClipsM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryClipsM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryClipsM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryClipsM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryClipsM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryClipsM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryClipsM</module>
+
+        <module>../../DebugJavaLibraryClipsM</module>             
+        <module>../../ResourceLibraryClipsM</module>
+        <module>../../ResourceJ2MEJavaLibraryClipsM</module>
+        <!--<module>../../AndroidResourceLibraryClipsM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryClipsM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryClipsM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryClipsM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryClipsM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryClipsM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryClipsM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryClipsM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryClipsM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryClipsM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryClipsM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryClipsM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryClipsM</module>
+
+        <module>../../games/GameInputLibraryClipsM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryClipsM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryClipsM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryClipsM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryClipsM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryClipsM</module>   
+        <module>../../games/GameConfigurationJavaLibraryClipsM</module>
+
+        <module>../../games/GameIntermissionLibraryClipsM</module>
+
+        <module>../../GroupLibraryClipsM</module>
+
+        <module>../../input/NoSensorJavaLibraryClipsM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryClipsM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryClipsM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryClipsM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryClipsM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryClipsM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryClipsM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryClipsM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryClipsM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryClipsM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryClipsM</module>
+        <module>../../input/MotionGestureJavaLibraryClipsM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryClipsM</module>
+
+        <module>../../games/GameInputPersistanceLibraryClipsM</module>
+        <module>../../games/GameInputNoPersistanceLibraryClipsM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryClipsM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryClipsM</module>
+        <module>../../input/NoGyroSensorJavaLibraryClipsM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryClipsM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryClipsM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryClipsM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryClipsM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryClipsM</module>
+        <module>../../media/sound/SoundJ2MELibraryClipsM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryClipsM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryClipsM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryClipsM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryClipsM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryClipsM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryClipsM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryClipsM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryClipsM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryClipsM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryClipsM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryClipsM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryClipsM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryClipsM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryClipsM</module>
+        <module>../../games/GameResourceJavaLibraryClipsM</module>
+        <module>../../games/GameSoundsJavaLibraryClipsM</module>
+
+        <module>../../input/TouchInputLibraryClipsP</module>
+
+        <module>../../media/MediaDataClipsM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryClipsM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryClipsM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryClipsM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryClipsM</module>
+
+        <module>../../FullScreenNoneJavaLibraryClipsM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryClipsM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryClipsM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryClipsM</module>
+
+        <module>../../lib/TrigJ2MELibraryClipsM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryClipsM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryClipsM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryClipsM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryClipsM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryClipsM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryClipsM</module>
+
+        <module>../GameNotificationJavaLibraryClipsM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryClipsM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryClipsM</module>
+        <module>../SWTJavaLibraryClipsM</module>
+        <module>../GameJ2MELibraryClipsM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOClipsM</module>
+        -->
+    
+    </modules>
+
+</project>
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPClips</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPClips</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryClipsP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryClipsM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryClipsM</module>        
+
+        <module>../data/DataTableInterfacesClipsM</module>
+        
+        <module>../QueueJavaLibraryClipsM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryClipsM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryClipsM</module>
+
+        <module>../JavaUtilLibraryClipsM</module>
+        <module>../NullInitInfoJavaLibraryClipsM</module>        
+        <module>../InitInfoJavaLibraryClipsM</module>
+        <module>../PreLoaderHttpJavaLibraryClipsM</module>
+        
+        <module>../TagsBaseJavaLibraryClipsM</module>
+        <module>../CustomLoaderJavaLibraryClipsM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryClipsM</module>
+        <module>../logic/data/file/FileJavaLibraryClipsM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryClipsM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryClipsM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryClipsM</module>
+
+        <module>../VisualStyleJavaLibraryClipsM</module>
+
+        <module>../ConfigurationJavaLibraryClipsM</module>
+
+        <module>../VisualTransformBaseJavaLibraryClipsM</module>
+
+        <module>../CategoryBaseJavaLibraryClipsM</module>
+        <module>../CategoryJavaLibraryClipsM</module>
+
+        <module>../UserJavaLibraryClipsM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryClipsM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryClipsM</module>
+        <module>../PaymentGatewayJavaLibraryClipsM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryClipsM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryClipsM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryClipsM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryClipsM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryClipsM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryClipsM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryClipsM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryClipsM</module>
+        <module>../data/EntityVisualTransformJavaLibraryClipsM</module>
+        <module>../data/EntityUserJavaLibraryClipsM</module>
+        <module>../data/EntityWorkflowJavaLibraryClipsM</module>
+
+        <module>../SMTPConfigurationJavaLibraryClipsM</module>
+        <module>../SMTPBaseJavaLibraryClipsM</module>
+
+        <module>../VisualTransformJavaLibraryClipsM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryClipsM</module>
+        <module>../GatewayJavaLibraryClipsM</module>
+        
+        <module>../WorkflowBaseJavaLibraryClipsM</module>
+        <module>../WorkflowJavaLibraryClipsM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryClipsM</module>
+        <module>../BlisketPreVOJavaLibraryClipsM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryClipsM</module>
+
+        <module>../UserCommerceJavaLibraryClipsM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryClipsM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryClipsM</module>
+        <module>../BlisketBaseJavaLibraryClipsM</module>
+
+        <module>../logging/LoggingGAEAllClipsM</module>
+        <module>../BlisketJavaLibraryClipsM</module>
+        
+    </modules>
+
+</project>
+

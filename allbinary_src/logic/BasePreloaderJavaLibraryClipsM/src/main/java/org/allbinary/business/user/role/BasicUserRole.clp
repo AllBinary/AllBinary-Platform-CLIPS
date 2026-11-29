@@ -1,0 +1,107 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.business.user.role
+; jclass BasicUserRole extends Object implements Serializable
+; jfield BasicUserRole m_int_RoleId role displayValue sessionTimeout sessionInactivityTimeout
+(defglobal ?*BasicUserRole__sinit* = 0)
+(deffunction BasicUserRole__clinit ()
+    (if (<> ?*BasicUserRole__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*BasicUserRole__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction BasicUserRole__initFields (?this)
+    (return 0)
+)
+(deffunction BasicUserRole__init_4 (?this ?p_aRole ?p_a_int_RoleId ?p_aSessionTimeout ?p_aSessionInactivityTimeout)
+    (bind ?l_aRole ?p_aRole)
+    (bind ?l_a_int_RoleId ?p_a_int_RoleId)
+    (bind ?l_aSessionTimeout ?p_aSessionTimeout)
+    (bind ?l_aSessionInactivityTimeout ?p_aSessionInactivityTimeout)
+    (BasicUserRole__init_5 ?this ?l_aRole ?l_aRole ?l_a_int_RoleId ?l_aSessionTimeout ?l_aSessionInactivityTimeout)
+    (return 0)
+)
+(deffunction BasicUserRole__new_4 (?p_aRole ?p_a_int_RoleId ?p_aSessionTimeout ?p_aSessionInactivityTimeout)
+    (BasicUserRole__clinit)
+    (bind ?this (jnew ?*jcid_BasicUserRole* ?*jsize_BasicUserRole*))
+    (BasicUserRole__init_4 ?this ?p_aRole ?p_a_int_RoleId ?p_aSessionTimeout ?p_aSessionInactivityTimeout)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction BasicUserRole__init_5 (?this ?p_aRole ?p_aDisplayValue ?p_a_int_RoleId ?p_aSessionTimeout ?p_aSessionInactivityTimeout)
+    (bind ?l_aRole ?p_aRole)
+    (bind ?l_aDisplayValue ?p_aDisplayValue)
+    (bind ?l_a_int_RoleId ?p_a_int_RoleId)
+    (bind ?l_aSessionTimeout ?p_aSessionTimeout)
+    (bind ?l_aSessionInactivityTimeout ?p_aSessionInactivityTimeout)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (BasicUserRole__initFields ?this)
+    (BasicUserRole__uset_m_int_RoleId ?this ?l_a_int_RoleId)
+    (BasicUserRole__uset_role ?this ?l_aRole)
+    (BasicUserRole__uset_displayValue ?this ?l_aDisplayValue)
+    (BasicUserRole__uset_sessionTimeout ?this ?l_aSessionTimeout)
+    (BasicUserRole__uset_sessionInactivityTimeout ?this ?l_aSessionInactivityTimeout)
+    (jm_add_1__hO (jgetf_roleVector (BasicUserRoles__s_getInstance_0)) ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return 0)
+)
+(deffunction BasicUserRole__new_5 (?p_aRole ?p_aDisplayValue ?p_a_int_RoleId ?p_aSessionTimeout ?p_aSessionInactivityTimeout)
+    (BasicUserRole__clinit)
+    (bind ?this (jnew ?*jcid_BasicUserRole* ?*jsize_BasicUserRole*))
+    (BasicUserRole__init_5 ?this ?p_aRole ?p_aDisplayValue ?p_a_int_RoleId ?p_aSessionTimeout ?p_aSessionInactivityTimeout)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction BasicUserRole__m_getRoleId_0 (?this)
+    (return (BasicUserRole__uget_m_int_RoleId ?this))
+    (return 0)
+)
+(deffunction BasicUserRole__m_getRole_0 (?this)
+    (return (BasicUserRole__uget_role ?this))
+    (return 0)
+)
+(deffunction BasicUserRole__m_getSessionTimeout_0 (?this)
+    (return (BasicUserRole__uget_sessionTimeout ?this))
+    (return 0)
+)
+(deffunction BasicUserRole__m_getSessionInactivityTimeout_0 (?this)
+    (return (BasicUserRole__uget_sessionInactivityTimeout ?this))
+    (return 0)
+)
+(deffunction BasicUserRole__m_equals_1__pO (?this ?p_basicUserRole)
+    (bind ?l_basicUserRole ?p_basicUserRole)
+    (if (= (jm_getRoleId_0 ?this) (jm_getRoleId_0 ?l_basicUserRole)) then
+        (return 1)
+    )
+    (return 0)
+    (return 0)
+)
+(deffunction BasicUserRole__m_toString_0 (?this)
+    (return (jm_getRole_0 ?this))
+    (return 0)
+)
+

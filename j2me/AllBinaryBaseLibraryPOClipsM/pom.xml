@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMClips</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMClips</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryClipsM</module>
+        <module>../TempBaseJavaLibraryClipsM</module>
+        
+        <module>../../allbinary_src/LogClipsM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcClipsM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryClipsM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryClipsM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryClipsM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryClipsM</module>
+
+        <module>../ExceptionHTMLJavaLibraryClipsM</module>
+        <module>../J2MEExceptionLibraryClipsM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryClipsM</module>
+        <module>../J2MEUtilJavaLibraryClipsM</module>
+        <module>../J2MEColorJavaLibraryClipsM</module>
+        <module>../EventJ2MELibraryClipsM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryClipsM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryClipsM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryClipsM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryClipsM</module>-->
+        <module>../logging/LoggingNoneClipsM</module>
+        <module>../logging/LoggingJ2MEAllClipsM</module>
+        <module>../logging/LoggingJ2MEExceptionClipsM</module>
+        <!--<module>../logging/LoggingAndroidAllClipsM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionClipsM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryClipsM</module>
+        
+        <module>../lib/BaseMathLibraryClipsM</module>
+        <module>../lib/BasicMathLibraryClipsM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryClipsM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryClipsM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryClipsM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryClipsM</module>
+        <module>../time/TimeJavaLibraryClipsM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryClipsM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryClipsM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryClipsM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryClipsM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryClipsM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOClipsM</module>
+
+        <module>../lib/TrigBaseLibraryClipsM</module>
+
+    </modules>
+
+</project>
+

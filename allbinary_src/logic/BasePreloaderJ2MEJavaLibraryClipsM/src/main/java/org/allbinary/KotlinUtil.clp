@@ -1,0 +1,42 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary
+; jclass KotlinUtil extends Object
+(defglobal ?*KotlinUtil__sinit* = 0)
+(deffunction KotlinUtil__clinit ()
+    (if (<> ?*KotlinUtil__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*KotlinUtil__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction KotlinUtil__initFields (?this)
+    (return 0)
+)
+(deffunction KotlinUtil__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (KotlinUtil__initFields ?this))
+)
+(deffunction KotlinUtil__new_0 ()
+    (KotlinUtil__clinit)
+    (bind ?this (jnew ?*jcid_KotlinUtil* ?*jsize_KotlinUtil*))
+    (KotlinUtil__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction KotlinUtil__s_isKotlin_0 ()
+    (KotlinUtil__clinit)
+    (return 0)
+    (return 0)
+)
+(deffunction KotlinUtil__s_getShortName_0 ()
+    (KotlinUtil__clinit)
+    (return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+    (return 0)
+)
+
