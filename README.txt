@@ -1,4 +1,4 @@
-                             AllBinary Platform CLIPS
+                             AllBinary Platform C Language Integrated Production System (CLIPS)
 
 What is it?
 
