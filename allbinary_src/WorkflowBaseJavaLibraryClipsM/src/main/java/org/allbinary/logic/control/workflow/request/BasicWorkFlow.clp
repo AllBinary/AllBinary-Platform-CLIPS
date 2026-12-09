@@ -50,7 +50,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_workFlowNode (jm_createElement_1__hU (BasicWorkFlow__uget_workFlowDoc ?this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))))
+    (bind ?l_workFlowNode (jm_createElement_1__hS (BasicWorkFlow__uget_workFlowDoc ?this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -229,7 +229,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_node (jm_createElement_1__hU ?l_document (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))))
+        (bind ?l_node (jm_createElement_1__hS ?l_document (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))))
         (if (<> ?*jexc* 0) then
             (break)
         )

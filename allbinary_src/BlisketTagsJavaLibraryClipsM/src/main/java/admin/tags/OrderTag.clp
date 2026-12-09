@@ -160,7 +160,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_put_2__hUS (OrderTag__uget_propertiesHashMap ?this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (OrderTag__uget_storeName ?this))
+            (jm_put_2__hSS (OrderTag__uget_propertiesHashMap ?this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (OrderTag__uget_storeName ?this))
             (if (<> ?*jexc* 0) then
                 (break)
             )

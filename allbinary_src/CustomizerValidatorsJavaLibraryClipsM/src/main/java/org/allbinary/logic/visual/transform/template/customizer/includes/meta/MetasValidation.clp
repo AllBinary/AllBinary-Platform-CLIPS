@@ -166,7 +166,7 @@
 )
 (deffunction MetasValidation__m_toXmlNode_1__pO (?this ?p_document)
     (bind ?l_document ?p_document)
-    (bind ?l_node (jm_createElement_1__hU ?l_document (jgetf_NAME (HtmlMetasData__s_getInstance_0))))
+    (bind ?l_node (jm_createElement_1__hS ?l_document (jgetf_NAME (HtmlMetasData__s_getInstance_0))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

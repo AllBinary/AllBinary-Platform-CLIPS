@@ -58,7 +58,7 @@
         (return 0)
     )
     (if (= (jm_getStoreName_0 ?this) 0) then
-        (jm_setStoreName_1__hO ?this (jm_get_1__hU ?l_propertiesHashMap (jgetf_NAME (StoreFrontData__s_getInstance_0))))
+        (jm_setStoreName_1__hO ?this (jm_get_1__hS ?l_propertiesHashMap (jgetf_NAME (StoreFrontData__s_getInstance_0))))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -135,7 +135,7 @@
 )
 (deffunction WeblisketSession__m_setStoreName_1__pS (?this ?p_value)
     (bind ?l_value ?p_value)
-    (jm_setAttribute_2__hUS (WeblisketSession__uget_session ?this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) ?l_value)
+    (jm_setAttribute_2__hSS (WeblisketSession__uget_session ?this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) ?l_value)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -170,7 +170,7 @@
     (return 0)
 )
 (deffunction WeblisketSession__m_getStoreName_0 (?this)
-    (return (jm_getAttribute_1__hU (WeblisketSession__uget_session ?this) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
+    (return (jm_getAttribute_1__hS (WeblisketSession__uget_session ?this) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
     (return 0)
 )
 (deffunction WeblisketSession__m_getRole_0 (?this)

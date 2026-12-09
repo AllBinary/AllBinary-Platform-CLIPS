@@ -57,12 +57,12 @@
         (return 0)
     )
     (bind ?l_i 0)
-    (bind ?jfirst_N66171 TRUE)
+    (bind ?jfirst_N66157 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66171) then
+        (if (not ?jfirst_N66157) then
             (bind ?l_i (ji (+ ?l_i 1)))
         )
-        (bind ?jfirst_N66171 FALSE)
+        (bind ?jfirst_N66157 FALSE)
         (if (not (< ?l_i (jr_alen ?l_pixelBuffer))) then
             (break)
         )
@@ -107,12 +107,12 @@
     (bind ?l_minY ?l_height)
     (bind ?l_maxY 0)
     (bind ?l_i 0)
-    (bind ?jfirst_N66781 TRUE)
+    (bind ?jfirst_N66767 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66781) then
+        (if (not ?jfirst_N66767) then
             (bind ?l_i (ji (+ ?l_i 1)))
         )
-        (bind ?jfirst_N66781 FALSE)
+        (bind ?jfirst_N66767 FALSE)
         (if (not (< ?l_i ?l_numPoints)) then
             (break)
         )
@@ -151,23 +151,23 @@
         (return 0)
     )
     (bind ?l_scanY ?l_minY)
-    (bind ?jfirst_N67299 TRUE)
+    (bind ?jfirst_N67285 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67299) then
+        (if (not ?jfirst_N67285) then
             (bind ?l_scanY (ji (+ ?l_scanY 1)))
         )
-        (bind ?jfirst_N67299 FALSE)
+        (bind ?jfirst_N67285 FALSE)
         (if (not (<= ?l_scanY ?l_maxY)) then
             (break)
         )
         (bind ?l_intersectCount 0)
         (bind ?l_i 0)
-        (bind ?jfirst_N67334 TRUE)
+        (bind ?jfirst_N67320 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N67334) then
+            (if (not ?jfirst_N67320) then
                 (bind ?l_i (ji (+ ?l_i 1)))
             )
-            (bind ?jfirst_N67334 FALSE)
+            (bind ?jfirst_N67320 FALSE)
             (if (not (< ?l_i ?l_numPoints)) then
                 (break)
             )
@@ -196,22 +196,22 @@
             (break)
         )
         (bind ?l_i 0)
-        (bind ?jfirst_N67936 TRUE)
+        (bind ?jfirst_N67922 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N67936) then
+            (if (not ?jfirst_N67922) then
                 (bind ?l_i (ji (+ ?l_i 1)))
             )
-            (bind ?jfirst_N67936 FALSE)
+            (bind ?jfirst_N67922 FALSE)
             (if (not (< ?l_i (ji (- ?l_intersectCount 1)))) then
                 (break)
             )
             (bind ?l_j (ji (+ ?l_i 1)))
-            (bind ?jfirst_N67944 TRUE)
+            (bind ?jfirst_N67930 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N67944) then
+                (if (not ?jfirst_N67930) then
                     (bind ?l_j (ji (+ ?l_j 1)))
                 )
-                (bind ?jfirst_N67944 FALSE)
+                (bind ?jfirst_N67930 FALSE)
                 (if (not (< ?l_j ?l_intersectCount)) then
                     (break)
                 )
@@ -238,12 +238,12 @@
             (break)
         )
         (bind ?l_i 0)
-        (bind ?jfirst_N68295 TRUE)
+        (bind ?jfirst_N68281 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N68295) then
+            (if (not ?jfirst_N68281) then
                 (bind ?l_i (ji (+ ?l_i 2)))
             )
-            (bind ?jfirst_N68295 FALSE)
+            (bind ?jfirst_N68281 FALSE)
             (if (not (< ?l_i ?l_intersectCount)) then
                 (break)
             )
@@ -266,12 +266,12 @@
             )
             (bind ?l_rowOffset (ji (* ?l_scanY ?l_width)))
             (bind ?l_pixelX ?l_startX)
-            (bind ?jfirst_N68580 TRUE)
+            (bind ?jfirst_N68566 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N68580) then
+                (if (not ?jfirst_N68566) then
                     (bind ?l_pixelX (ji (+ ?l_pixelX 1)))
                 )
-                (bind ?jfirst_N68580 FALSE)
+                (bind ?jfirst_N68566 FALSE)
                 (if (not (<= ?l_pixelX ?l_endX)) then
                     (break)
                 )

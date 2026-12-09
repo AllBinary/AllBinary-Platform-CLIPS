@@ -615,7 +615,7 @@
     (return 0)
 )
 (deffunction TransformInfoObjectConfig__m_getInputOutputTypeFile_0 (?this)
-    (bind ?l_node (DomSearchHelper__s_getNode_2__hUU (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 ?this))))
+    (bind ?l_node (DomSearchHelper__s_getNode_2__hSU (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

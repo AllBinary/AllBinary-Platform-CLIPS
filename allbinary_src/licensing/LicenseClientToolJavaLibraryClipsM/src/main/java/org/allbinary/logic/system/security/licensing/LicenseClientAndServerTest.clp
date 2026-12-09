@@ -48,12 +48,12 @@
         (return 0)
     )
     (bind ?l_index 1)
-    (bind ?jfirst_N69582 TRUE)
+    (bind ?jfirst_N69568 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69582) then
+        (if (not ?jfirst_N69568) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69582 FALSE)
+        (bind ?jfirst_N69568 FALSE)
         (if (not (< ?l_index (jr_alen ?l_options))) then
             (break)
         )
@@ -118,12 +118,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N70331 TRUE)
+        (bind ?jfirst_N70317 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70331) then
+            (if (not ?jfirst_N70317) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N70331 FALSE)
+            (bind ?jfirst_N70317 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

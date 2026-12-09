@@ -1049,12 +1049,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N92153 TRUE)
+        (bind ?jfirst_N92139 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N92153) then
+            (if (not ?jfirst_N92139) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N92153 FALSE)
+            (bind ?jfirst_N92139 FALSE)
             (if (not (< ?l_index (jr_alen ?l_files))) then
                 (break)
             )
@@ -1244,12 +1244,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N94496 TRUE)
+    (bind ?jfirst_N94482 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N94496) then
+        (if (not ?jfirst_N94482) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N94496 FALSE)
+        (bind ?jfirst_N94482 FALSE)
         (if (not (< ?l_index ?l_numberOfTabs)) then
             (break)
         )

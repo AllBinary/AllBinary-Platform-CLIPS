@@ -64,7 +64,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (HtmlLengthInput__u_addAttribute_2__hSI ?this (HtmlLengthInput__uget_MAXLENGTH ?this) (jr_alen ?this))
+    (HtmlLengthInput__u_addAttribute_2__hSI ?this (HtmlLengthInput__uget_MAXLENGTH ?this) (HtmlLengthInput__uget_length ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

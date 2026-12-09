@@ -164,12 +164,12 @@
         )
         (bind ?l_size (jr_alen ?l_objectArray))
         (bind ?l_index 0)
-        (bind ?jfirst_N70533 TRUE)
+        (bind ?jfirst_N70519 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70533) then
+            (if (not ?jfirst_N70519) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N70533 FALSE)
+            (bind ?jfirst_N70519 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -232,12 +232,12 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N71428 TRUE)
+        (bind ?jfirst_N71414 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71428) then
+            (if (not ?jfirst_N71414) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71428 FALSE)
+            (bind ?jfirst_N71414 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -318,12 +318,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N72520 TRUE)
+    (bind ?jfirst_N72506 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72520) then
+        (if (not ?jfirst_N72506) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72520 FALSE)
+        (bind ?jfirst_N72506 FALSE)
         (if (not (<= ?l_index (SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS ?this))) then
             (break)
         )
@@ -494,12 +494,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N75150 TRUE)
+    (bind ?jfirst_N75136 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75150) then
+        (if (not ?jfirst_N75136) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75150 FALSE)
+        (bind ?jfirst_N75136 FALSE)
         (if (not (< ?l_index (jm_size_0 ?l_pointVector))) then
             (break)
         )
@@ -532,12 +532,12 @@
     )
     (bind ?l_size (jr_alen ?l_points))
     (bind ?l_index 0)
-    (bind ?jfirst_N75709 TRUE)
+    (bind ?jfirst_N75695 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75709) then
+        (if (not ?jfirst_N75695) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75709 FALSE)
+        (bind ?jfirst_N75695 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -546,12 +546,12 @@
             (break)
         )
         (bind ?l_index2 0)
-        (bind ?jfirst_N75775 TRUE)
+        (bind ?jfirst_N75761 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N75775) then
+            (if (not ?jfirst_N75761) then
                 (bind ?l_index2 (ji (+ ?l_index2 1)))
             )
-            (bind ?jfirst_N75775 FALSE)
+            (bind ?jfirst_N75761 FALSE)
             (if (not (< ?l_index2 ?l_size2)) then
                 (break)
             )

@@ -55,12 +55,12 @@
         (return 0)
     )
     (bind ?l_index 1)
-    (bind ?jfirst_N68804 TRUE)
+    (bind ?jfirst_N68790 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68804) then
+        (if (not ?jfirst_N68790) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N68804 FALSE)
+        (bind ?jfirst_N68790 FALSE)
         (if (not (< ?l_index (jr_alen ?l_options))) then
             (break)
         )

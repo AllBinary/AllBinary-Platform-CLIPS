@@ -246,7 +246,7 @@
             (return 0)
         )
     )
-    (return (ModDomHelper__s_createNameValueIndexNodes_4__hOUSO ?l_document (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jgetf_NAME (CssPropertyValueData__s_getInstance_0)) (CssPropertyValues__uget_propertyValueVector ?this)))
+    (return (ModDomHelper__s_createNameValueIndexNodes_4__hOSSO ?l_document (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jgetf_NAME (CssPropertyValueData__s_getInstance_0)) (CssPropertyValues__uget_propertyValueVector ?this)))
     (return 0)
 )
 

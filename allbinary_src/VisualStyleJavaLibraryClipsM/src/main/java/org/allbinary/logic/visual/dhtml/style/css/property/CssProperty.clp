@@ -76,7 +76,7 @@
             (return 0)
         )
     )
-    (bind ?l_propertyValuesNode (DomSearchHelper__s_getNode_2__hUU (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jm_getChildNodes_0 ?l_node)))
+    (bind ?l_propertyValuesNode (DomSearchHelper__s_getNode_2__hSU (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jm_getChildNodes_0 ?l_node)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

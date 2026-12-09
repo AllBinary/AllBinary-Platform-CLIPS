@@ -79,7 +79,7 @@
     (bind ?l_keyCode ?p_keyCode)
     (bind ?l_deviceId ?p_deviceId)
     (while TRUE do
-        (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_deviceId)) ?this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings ?this)))
+        (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_deviceId)) ?this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings ?this)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -120,7 +120,7 @@
             (break)
         )
         (if (<> (jm_isEnter_1__hO (FormInputProcessor__uget_platformKeyFactory ?this) ?l_input) 0) then
-            (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_deviceId)) ?this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings ?this)))
+            (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory ?this))) ?l_deviceId)) ?this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings ?this)))
             (if (<> ?*jexc* 0) then
                 (break)
             )

@@ -56,10 +56,10 @@
     (return 0)
 )
 (deffunction TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0 (?this)
-    (bind ?jiterable_N67060 (jr_arrayOf (create$ 0 1 2 3 4 5)))
-    (bind ?jiterator_N67060 (jm_iterator_0 ?jiterable_N67060))
-    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67060) 0)) do
-        (bind ?l_h (jm_next_0 ?jiterator_N67060))
+    (bind ?jiterable_N67050 (jr_arrayOf (create$ 0 1 2 3 4 5)))
+    (bind ?jiterator_N67050 (jm_iterator_0 ?jiterable_N67050))
+    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67050) 0)) do
+        (bind ?l_h (jm_next_0 ?jiterator_N67050))
         (bind ?l_util (TestableTimeTypeUtil__new_1 ?l_h))
         (if (<> ?*jexc* 0) then
             (break)
@@ -75,10 +75,10 @@
     (return 0)
 )
 (deffunction TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0 (?this)
-    (bind ?jiterable_N67282 (jr_arrayOf (create$ 19 20 21 22 23)))
-    (bind ?jiterator_N67282 (jm_iterator_0 ?jiterable_N67282))
-    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67282) 0)) do
-        (bind ?l_h (jm_next_0 ?jiterator_N67282))
+    (bind ?jiterable_N67272 (jr_arrayOf (create$ 19 20 21 22 23)))
+    (bind ?jiterator_N67272 (jm_iterator_0 ?jiterable_N67272))
+    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67272) 0)) do
+        (bind ?l_h (jm_next_0 ?jiterator_N67272))
         (bind ?l_util (TestableTimeTypeUtil__new_1 ?l_h))
         (if (<> ?*jexc* 0) then
             (break)
@@ -94,10 +94,10 @@
     (return 0)
 )
 (deffunction TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 (?this)
-    (bind ?jiterable_N67500 (jr_arrayOf (create$ 6 18)))
-    (bind ?jiterator_N67500 (jm_iterator_0 ?jiterable_N67500))
-    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67500) 0)) do
-        (bind ?l_h (jm_next_0 ?jiterator_N67500))
+    (bind ?jiterable_N67490 (jr_arrayOf (create$ 6 18)))
+    (bind ?jiterator_N67490 (jm_iterator_0 ?jiterable_N67490))
+    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67490) 0)) do
+        (bind ?l_h (jm_next_0 ?jiterator_N67490))
         (bind ?l_util (TestableTimeTypeUtil__new_1 ?l_h))
         (if (<> ?*jexc* 0) then
             (break)
@@ -136,10 +136,10 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?jiterable_N67988 (jr_arrayOf (create$ 0 6 12 18 23)))
-    (bind ?jiterator_N67988 (jm_iterator_0 ?jiterable_N67988))
-    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67988) 0)) do
-        (bind ?l_h (jm_next_0 ?jiterator_N67988))
+    (bind ?jiterable_N67978 (jr_arrayOf (create$ 0 6 12 18 23)))
+    (bind ?jiterator_N67978 (jm_iterator_0 ?jiterable_N67978))
+    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N67978) 0)) do
+        (bind ?l_h (jm_next_0 ?jiterator_N67978))
         (bind ?l_millis (TimeTypeTest__s_millisForHourLocal_1__hI ?l_h))
         (if (<> ?*jexc* 0) then
             (break)
@@ -159,10 +159,10 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?jiterable_N68264 (jr_arrayOf (create$ 0 1 2 3 4 5 19 20 21 22 23)))
-    (bind ?jiterator_N68264 (jm_iterator_0 ?jiterable_N68264))
-    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N68264) 0)) do
-        (bind ?l_h (jm_next_0 ?jiterator_N68264))
+    (bind ?jiterable_N68254 (jr_arrayOf (create$ 0 1 2 3 4 5 19 20 21 22 23)))
+    (bind ?jiterator_N68254 (jm_iterator_0 ?jiterable_N68254))
+    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N68254) 0)) do
+        (bind ?l_h (jm_next_0 ?jiterator_N68254))
         (bind ?l_millis (TimeTypeTest__s_millisForHourLocal_1__hI ?l_h))
         (if (<> ?*jexc* 0) then
             (break)
@@ -175,10 +175,10 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?jiterable_N68480 (jr_arrayOf (create$ 6 7 12 18)))
-    (bind ?jiterator_N68480 (jm_iterator_0 ?jiterable_N68480))
-    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N68480) 0)) do
-        (bind ?l_h (jm_next_0 ?jiterator_N68480))
+    (bind ?jiterable_N68470 (jr_arrayOf (create$ 6 7 12 18)))
+    (bind ?jiterator_N68470 (jm_iterator_0 ?jiterable_N68470))
+    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N68470) 0)) do
+        (bind ?l_h (jm_next_0 ?jiterator_N68470))
         (bind ?l_millis (TimeTypeTest__s_millisForHourLocal_1__hI ?l_h))
         (if (<> ?*jexc* 0) then
             (break)
@@ -221,10 +221,10 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?jiterable_N69052 (jr_arrayOf (create$ 6 18)))
-    (bind ?jiterator_N69052 (jm_iterator_0 ?jiterable_N69052))
-    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N69052) 0)) do
-        (bind ?l_h (jm_next_0 ?jiterator_N69052))
+    (bind ?jiterable_N69042 (jr_arrayOf (create$ 6 18)))
+    (bind ?jiterator_N69042 (jm_iterator_0 ?jiterable_N69042))
+    (while (and (= ?*jexc* 0) (<> (jm_hasNext_0 ?jiterator_N69042) 0)) do
+        (bind ?l_h (jm_next_0 ?jiterator_N69042))
         (bind ?l_millis (TimeTypeTest__s_millisForHourLocal_1__hI ?l_h))
         (if (<> ?*jexc* 0) then
             (break)

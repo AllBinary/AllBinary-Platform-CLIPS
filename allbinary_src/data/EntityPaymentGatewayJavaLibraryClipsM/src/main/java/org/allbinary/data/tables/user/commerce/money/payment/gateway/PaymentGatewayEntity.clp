@@ -490,7 +490,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hU ?l_stringBuffer (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    (jm_append_1__hS ?l_stringBuffer (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

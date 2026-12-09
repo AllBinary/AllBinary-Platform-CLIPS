@@ -84,7 +84,7 @@
     (if (or (or (= ?l_type 0) (= (jm_compareTo_1__hS ?l_type (jgetf_RESPONSE (InputOutputTypeData__s_getInstance_0))) 0)) (<> (jm_isChild_0 ?l_transformInfoInterface) 0)) then
         (return (BasicGenerator__new_0))
     else
-        (if (= (jm_compareTo_1__hU ?l_type (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) 0) then
+        (if (= (jm_compareTo_1__hS ?l_type (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) 0) then
             (return (StoreFileGenerator__new_1 ?l_transformInfoInterface))
         else
             (jthrow (Exception__new_1 (jr_str "No Such TransformInfoObjectConfigGenerator Type")))

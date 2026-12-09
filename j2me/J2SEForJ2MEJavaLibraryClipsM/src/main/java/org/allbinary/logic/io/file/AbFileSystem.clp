@@ -134,14 +134,14 @@
             (return 0)
         )
     )
-    (bind ?jsave_N70595 ?*jexc*)
+    (bind ?jsave_N70581 ?*jexc*)
     (bind ?*jexc* 0)
     (jm_close_1__hO ?this ?l_closeable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N70595)
+        (bind ?*jexc* ?jsave_N70581)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
