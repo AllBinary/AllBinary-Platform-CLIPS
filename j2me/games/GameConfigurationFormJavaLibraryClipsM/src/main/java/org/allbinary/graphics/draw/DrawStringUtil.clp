@@ -155,7 +155,7 @@
                         (bind ?l_currentLength ?l_linePortion)
                     )
                 )
-                (jm_drawCenterString_6__hOSIIII ?this ?l_graphics ?l_string ?l_offset ?l_currentLength ?l_x (ji (+ ?l_y (ji (* (ji (+ ?l_index (progn (bind ?jtmp1 ?l_extraLines) (bind ?l_extraLines (ji (+ ?l_extraLines 1))) ?jtmp1))) ?l_charHeight)))))
+                (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int ?this ?l_graphics ?l_string ?l_offset ?l_currentLength ?l_x (ji (+ ?l_y (ji (* (ji (+ ?l_index (progn (bind ?jtmp1 ?l_extraLines) (bind ?l_extraLines (ji (+ ?l_extraLines 1))) ?jtmp1))) ?l_charHeight)))))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )

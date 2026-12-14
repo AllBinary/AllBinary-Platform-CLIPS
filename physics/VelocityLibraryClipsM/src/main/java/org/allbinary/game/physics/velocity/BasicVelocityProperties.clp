@@ -100,15 +100,15 @@
     (bind ?l_magnitudeBasicDecimal ?p_magnitudeBasicDecimal)
     (bind ?l_direction ?p_direction)
     (bind ?l_otherDirection ?p_otherDirection)
-    (bind ?l_angle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
+    (bind ?l_angle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_otherAngle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
+    (bind ?l_otherAngle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setVelocityWithBigDecimal_3__hOOO ?this ?l_magnitudeBasicDecimal ?l_angle ?l_otherAngle)
+    (jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle ?this ?l_magnitudeBasicDecimal ?l_angle ?l_otherAngle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -118,15 +118,15 @@
     (bind ?l_magnitude ?p_magnitude)
     (bind ?l_direction ?p_direction)
     (bind ?l_otherDirection ?p_otherDirection)
-    (bind ?l_angle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
+    (bind ?l_angle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_otherAngle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
+    (bind ?l_otherAngle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setVelocity_3__hLOO ?this ?l_magnitude ?l_angle ?l_otherAngle)
+    (jm_setVelocity_3__hLOO__xlong_Angle_Angle ?this ?l_magnitude ?l_angle ?l_otherAngle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -136,15 +136,15 @@
     (bind ?l_magnitudeBasicDecimal ?p_magnitudeBasicDecimal)
     (bind ?l_direction ?p_direction)
     (bind ?l_otherDirection ?p_otherDirection)
-    (bind ?l_angle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
+    (bind ?l_angle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_otherAngle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
+    (bind ?l_otherAngle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addVelocityWithBigDecimal_3__hOOO ?this ?l_magnitudeBasicDecimal ?l_angle ?l_otherAngle)
+    (jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle ?this ?l_magnitudeBasicDecimal ?l_angle ?l_otherAngle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -154,15 +154,15 @@
     (bind ?l_magnitude ?p_magnitude)
     (bind ?l_direction ?p_direction)
     (bind ?l_otherDirection ?p_otherDirection)
-    (bind ?l_angle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
+    (bind ?l_angle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_direction))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_otherAngle (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
+    (bind ?l_otherAngle (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil ?this) ?l_otherDirection))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addVelocity_3__hLOO ?this ?l_magnitude ?l_angle ?l_otherAngle)
+    (jm_addVelocity_3__hLOO__xlong_Angle_Angle ?this ?l_magnitude ?l_angle ?l_otherAngle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -176,7 +176,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setVelocity_3__hLOO ?this ?l_magnitude ?l_angle ?l_otherAngle)
+    (jm_setVelocity_3__hLOO__xlong_Angle_Angle ?this ?l_magnitude ?l_angle ?l_otherAngle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -190,7 +190,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addVelocity_3__hLOO ?this ?l_magnitude ?l_angle ?l_otherAngle)
+    (jm_addVelocity_3__hLOO__xlong_Angle_Angle ?this ?l_magnitude ?l_angle ?l_otherAngle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

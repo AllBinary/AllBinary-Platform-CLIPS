@@ -59,7 +59,7 @@
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_paint_1__hO (jr_aget (PaintableComposite__uget_paintableArray ?this) ?l_index) ?l_graphics)
+        (jm_paint_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray ?this) ?l_index) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -81,7 +81,7 @@
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_paintThreed_1__hO (jr_aget (PaintableComposite__uget_paintableArray ?this) ?l_index) ?l_graphics)
+        (jm_paintThreed_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray ?this) ?l_index) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )

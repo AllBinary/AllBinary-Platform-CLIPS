@@ -130,12 +130,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N79276 TRUE)
+    (bind ?jfirst_N79412 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N79276) then
+        (if (not ?jfirst_N79412) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N79276 FALSE)
+        (bind ?jfirst_N79412 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -210,7 +210,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO (PacePatrolAI__uget_trackingList ?this) ?l_trackingEvent)
+    (jm_add_1__hO__xTrackingEvent (PacePatrolAI__uget_trackingList ?this) ?l_trackingEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

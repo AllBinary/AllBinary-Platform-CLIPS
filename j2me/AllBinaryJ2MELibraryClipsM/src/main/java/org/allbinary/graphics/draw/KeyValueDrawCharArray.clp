@@ -73,7 +73,7 @@
 (deffunction KeyValueDrawCharArray__m_paint_2__pOI (?this ?p_graphics ?p_y)
     (bind ?l_graphics ?p_graphics)
     (bind ?l_y ?p_y)
-    (jm_process_1__hO (KeyValueDrawCharArray__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (KeyValueDrawCharArray__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

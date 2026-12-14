@@ -69,7 +69,7 @@
     (bind ?l_geographicMapInterface ?p_geographicMapInterface)
     (bind ?l_pathFindingInfo ?p_pathFindingInfo)
     (bind ?l_totalPaths ?p_totalPaths)
-    (bind ?l_geographicMapCellPositionBasicArrayList (jm_create_3__hOOI ?this ?l_geographicMapInterface ?l_pathFindingInfo ?l_totalPaths))
+    (bind ?l_geographicMapCellPositionBasicArrayList (jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int ?this ?l_geographicMapInterface ?l_pathFindingInfo ?l_totalPaths))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -103,7 +103,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_geographicMapCellPositionBasicArrayList (jm_searchTotalPath_3__hOOI ?l_geographicPathFinderInterface ?l_startPathFindingNodeList ?l_endPathFindingNodeList ?l_totalPaths))
+    (bind ?l_geographicMapCellPositionBasicArrayList (jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int ?l_geographicPathFinderInterface ?l_startPathFindingNodeList ?l_endPathFindingNodeList ?l_totalPaths))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -127,7 +127,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_geographicMapCellPositionBasicArrayList (jm_searchTotalPathN_4__hOOIO ?l_geographicPathFinderInterface ?l_startPathFindingNodeList ?l_endPathFindingNodeList ?l_totalPaths ?l_multipassState))
+    (bind ?l_geographicMapCellPositionBasicArrayList (jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState ?l_geographicPathFinderInterface ?l_startPathFindingNodeList ?l_endPathFindingNodeList ?l_totalPaths ?l_multipassState))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -52,7 +52,7 @@
 )
 (deffunction InputPersistance__m_loadAll_1__pO (?this ?p_abeClientInformation)
     (bind ?l_abeClientInformation ?p_abeClientInformation)
-    (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO ?this ?l_abeClientInformation) 1))
+    (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation) 1))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -87,7 +87,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_add_1__hO (InputPersistance__uget_valueList ?this) ?l_hashtable)
+        (jm_add_1__hO__xABHashtable (InputPersistance__uget_valueList ?this) ?l_hashtable)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -108,29 +108,29 @@
 (deffunction InputPersistance__m_save_2__pOO (?this ?p_abeClientInformation ?p_hashtable)
     (bind ?l_abeClientInformation ?p_abeClientInformation)
     (bind ?l_hashtable ?p_hashtable)
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_NOT_SAVING (InputPersistance__uget_persistanceStrings ?this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_hashtable))) ?this (jgetf_SAVE (InputPersistance__uget_commonStrings ?this)))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_NOT_SAVING (InputPersistance__uget_persistanceStrings ?this))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) ?l_hashtable))) ?this (jgetf_SAVE (InputPersistance__uget_commonStrings ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO ?this ?l_abeClientInformation) 1))
+    (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation) 1))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_gameActionInput 0)
     (bind ?l_list 0)
     (bind ?l_input 0)
-    (bind ?l_inputObjectArray (jm_getKeysAsArray_1__hO (InputPersistance__uget_hashtableUtil ?this) ?l_hashtable))
+    (bind ?l_inputObjectArray (jm_getKeysAsArray_1__hO__xABHashtable (InputPersistance__uget_hashtableUtil ?this) ?l_hashtable))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_size (jr_alen ?l_inputObjectArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N71295 TRUE)
+    (bind ?jfirst_N71338 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71295) then
+        (if (not ?jfirst_N71338) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71295 FALSE)
+        (bind ?jfirst_N71338 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -143,12 +143,12 @@
             (break)
         )
         (bind ?l_index2 0)
-        (bind ?jfirst_N71420 TRUE)
+        (bind ?jfirst_N71463 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71420) then
+            (if (not ?jfirst_N71463) then
                 (bind ?l_index2 (ji (+ ?l_index2 1)))
             )
-            (bind ?jfirst_N71420 FALSE)
+            (bind ?jfirst_N71463 FALSE)
             (if (not (< ?l_index2 (jm_size_0 ?l_list))) then
                 (break)
             )

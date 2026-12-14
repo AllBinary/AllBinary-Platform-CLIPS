@@ -128,7 +128,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_newPoints (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (VectorRotationGenerator__uget_vectorAnimationUtil ?this) ?l_pointsBasicArrayList (jm_size_0 ?l_pointBasicArrayList)))
+        (bind ?l_newPoints (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (VectorRotationGenerator__uget_vectorAnimationUtil ?this) ?l_pointsBasicArrayList (jm_size_0 ?l_pointBasicArrayList)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -170,7 +170,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_rotateToAngle_1__hO ?l_graphicsPipe ?l_angle)
+    (jm_rotateToAngle_1__hO__xAngle ?l_graphicsPipe ?l_angle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

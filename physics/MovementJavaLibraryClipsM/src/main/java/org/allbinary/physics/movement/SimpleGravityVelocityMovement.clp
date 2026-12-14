@@ -56,7 +56,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicConstantVelocityMovement__m_process_1__hO ?this ?l_layer)
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer ?this ?l_layer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

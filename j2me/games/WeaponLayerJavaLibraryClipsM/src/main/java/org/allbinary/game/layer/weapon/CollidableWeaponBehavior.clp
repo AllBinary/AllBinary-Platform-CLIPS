@@ -86,7 +86,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setOwnerLayerInterface_1__hO (CollidableWeaponBehavior__uget_collisionHelper ?this) ?l_sourceLayerInterface)
+    (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer (CollidableWeaponBehavior__uget_collisionHelper ?this) ?l_sourceLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -95,9 +95,9 @@
 (deffunction CollidableWeaponBehavior__m_isCollision_2__pOO (?this ?p_ownerLayer ?p_collisionLayer)
     (bind ?l_ownerLayer ?p_ownerLayer)
     (bind ?l_collisionLayer ?p_collisionLayer)
-    (if (<> (jm_isCollidable_1__hO (CollidableWeaponBehavior__uget_collisionHelper ?this) ?l_collisionLayer) 0) then
+    (if (<> (jm_isCollidable_1__hO__xCollidableCompositeLayer (CollidableWeaponBehavior__uget_collisionHelper ?this) ?l_collisionLayer) 0) then
         (if (<> (jr_aget (jm_getGroupInterface_0 ?l_ownerLayer) 0) (jr_aget (jm_getGroupInterface_0 ?l_collisionLayer) 0)) then
-            (return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO ?this ?l_ownerLayer ?l_collisionLayer))
+            (return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ?this ?l_ownerLayer ?l_collisionLayer))
         )
     )
     (return 0)
@@ -106,7 +106,7 @@
 (deffunction CollidableWeaponBehavior__m_collide_2__pOO (?this ?p_ownerLayer ?p_collisionLayer)
     (bind ?l_ownerLayer ?p_ownerLayer)
     (bind ?l_collisionLayer ?p_collisionLayer)
-    (CollidableDestroyableDamageableBehavior__m_collide_2__hOO ?this ?l_ownerLayer ?l_collisionLayer)
+    (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ?this ?l_ownerLayer ?l_collisionLayer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -116,10 +116,10 @@
 (deffunction CollidableWeaponBehavior__m_isCollisionInterface_2__pOO (?this ?p_ownerLayer ?p_collidableInterfaceCompositeInterface)
     (bind ?l_ownerLayer ?p_ownerLayer)
     (bind ?l_collidableInterfaceCompositeInterface ?p_collidableInterfaceCompositeInterface)
-    (if (<> (jm_isCollidable_1__hO (CollidableWeaponBehavior__uget_collisionHelper ?this) ?l_collidableInterfaceCompositeInterface) 0) then
+    (if (<> (jm_isCollidable_1__hO__xCollidableCompositeLayer (CollidableWeaponBehavior__uget_collisionHelper ?this) ?l_collidableInterfaceCompositeInterface) 0) then
         (bind ?l_layerInterface ?l_collidableInterfaceCompositeInterface)
         (if (<> (jr_aget (jm_getGroupInterface_0 ?l_ownerLayer) 0) (jr_aget (jm_getGroupInterface_0 ?l_layerInterface) 0)) then
-            (if (<> (jm_isCollision_2__hOO (CollidableWeaponBehavior__uget_layerCollisionUtil ?this) ?l_ownerLayer ?l_layerInterface) 0) then
+            (if (<> (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer (CollidableWeaponBehavior__uget_layerCollisionUtil ?this) ?l_ownerLayer ?l_layerInterface) 0) then
                 (return 1)
             )
         )
@@ -132,7 +132,7 @@
     (bind ?l_collidableInterfaceCompositeInterface ?p_collidableInterfaceCompositeInterface)
     (bind ?l_ownerDamageableInterface ?l_ownerLayer)
     (bind ?l_damageableInterface ?l_collidableInterfaceCompositeInterface)
-    (jm_process_2__hOO (CollidableWeaponBehavior__uget_damageUtil ?this) ?l_ownerDamageableInterface ?l_damageableInterface)
+    (jm_process_2__hOO__xDamageableInterface_DamageableInterface (CollidableWeaponBehavior__uget_damageUtil ?this) ?l_ownerDamageableInterface ?l_damageableInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

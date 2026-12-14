@@ -83,11 +83,11 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_add_1__hO ?l_list ?l_UP)
+            (jm_add_1__hO__xTouchButton ?l_list ?l_UP)
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_add_1__hO ?l_list ?l_DOWN)
+            (jm_add_1__hO__xTouchButton ?l_list ?l_DOWN)
             (if (<> ?*jexc* 0) then
                 (break)
             )

@@ -133,7 +133,7 @@
 )
 (deffunction CollidableDestroyableDamageableLayer__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (CollidableCompositeLayer__m_paint_1__hO ?this ?l_graphics)
+    (CollidableCompositeLayer__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -320,7 +320,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (CollidableCompositeLayer__m_toStringAppend_1__hO ?this ?l_stringBuffer)
+    (CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker ?this ?l_stringBuffer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -334,12 +334,12 @@
     )
     (bind ?l_size (jr_alen ?l_groupInterfaceArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N81261 TRUE)
+    (bind ?jfirst_N82082 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N81261) then
+        (if (not ?jfirst_N82082) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N81261 FALSE)
+        (bind ?jfirst_N82082 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -424,7 +424,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_toStringAppend_1__hO ?this ?l_stringBuffer)
+    (jm_toStringAppend_1__hO__xStringMaker ?this ?l_stringBuffer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

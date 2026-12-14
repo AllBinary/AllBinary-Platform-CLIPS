@@ -77,7 +77,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (AllBinaryGameCanvas__m_initApp_1__hO ?this ?l_abeClientInformation)
+    (AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -132,9 +132,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CombatGameCanvas__sget_basicLayerProcessor)))
-    (bind ?jfirst_N84425 TRUE)
+    (bind ?jfirst_N84503 TRUE)
     (while TRUE do
-        (bind ?jfirst_N84425 FALSE)
+        (bind ?jfirst_N84503 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -154,9 +154,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CombatGameCanvas__sget_basicLayerProcessor)))
-    (bind ?jfirst_N84620 TRUE)
+    (bind ?jfirst_N84698 TRUE)
     (while TRUE do
-        (bind ?jfirst_N84620 FALSE)
+        (bind ?jfirst_N84698 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

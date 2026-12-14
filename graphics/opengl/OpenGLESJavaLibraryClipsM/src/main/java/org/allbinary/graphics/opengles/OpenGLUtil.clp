@@ -123,11 +123,11 @@
     (bind ?l_gl ?p_gl)
     (bind ?l_loadTextures ?p_loadTextures)
     (while TRUE do
-        (jm_load_1__hO ?l_loadTextures ?l_gl)
+        (jm_load_1__hO__xGL10 ?l_loadTextures ?l_gl)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_logError_1__hO (OpenGLLogUtil__s_getInstance_0) ?l_gl)
+        (jm_logError_1__hO__xGL10 (OpenGLLogUtil__s_getInstance_0) ?l_gl)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -164,11 +164,11 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_update_1__hO ?l_progressCanvas ?l_graphics)
+    (jm_update_1__hO__xOpenGLESGraphics ?l_progressCanvas ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_update_1__hO (OpenGLImageCacheFactory__s_getInstance_0) ?l_gl)
+    (jm_update_1__hO__xGL10 (OpenGLImageCacheFactory__s_getInstance_0) ?l_gl)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -176,7 +176,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_set_1__hO ?this ?l_gl)
+    (jm_set_1__hO__xGL10 ?this ?l_gl)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -184,12 +184,12 @@
 )
 (deffunction OpenGLUtil__m_addImage_1__pO (?this ?p_image)
     (bind ?l_image ?p_image)
-    (bind ?l_encapsulateImage (jm_encapsulate_1__hO (OpenGLUtil__uget_preResourceImageUtil ?this) ?l_image))
+    (bind ?l_encapsulateImage (jm_encapsulate_1__hO__xImage (OpenGLUtil__uget_preResourceImageUtil ?this) ?l_image))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (<> ?l_encapsulateImage ?l_image) then
-        (jm_add_1__hO (OpenGLUtil__uget_list ?this) ?l_encapsulateImage)
+        (jm_add_1__hO__xImage (OpenGLUtil__uget_list ?this) ?l_encapsulateImage)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -207,8 +207,8 @@
 )
 (deffunction OpenGLUtil__m_addRunnable_1__pO (?this ?p_runnable)
     (bind ?l_runnable ?p_runnable)
-    (if (= (jm_contains_1__hO (OpenGLUtil__uget_runnableList ?this) ?l_runnable) 0) then
-        (jm_add_1__hO (OpenGLUtil__uget_runnableList ?this) ?l_runnable)
+    (if (= (jm_contains_1__hO__xRunnable (OpenGLUtil__uget_runnableList ?this) ?l_runnable) 0) then
+        (jm_add_1__hO__xRunnable (OpenGLUtil__uget_runnableList ?this) ?l_runnable)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -226,12 +226,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N88818 TRUE)
+    (bind ?jfirst_N88931 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N88818) then
+        (if (not ?jfirst_N88931) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N88818 FALSE)
+        (bind ?jfirst_N88931 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -261,12 +261,12 @@
     )
     (bind ?l_image 0)
     (bind ?l_index2 0)
-    (bind ?jfirst_N89117 TRUE)
+    (bind ?jfirst_N89230 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N89117) then
+        (if (not ?jfirst_N89230) then
             (bind ?l_index2 (ji (+ ?l_index2 1)))
         )
-        (bind ?jfirst_N89117 FALSE)
+        (bind ?jfirst_N89230 FALSE)
         (if (not (< ?l_index2 ?l_size)) then
             (break)
         )
@@ -274,7 +274,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_set_1__hO ?l_image ?l_gl)
+        (jm_set_1__hO__xGL10 ?l_image ?l_gl)
         (if (<> ?*jexc* 0) then
             (break)
         )

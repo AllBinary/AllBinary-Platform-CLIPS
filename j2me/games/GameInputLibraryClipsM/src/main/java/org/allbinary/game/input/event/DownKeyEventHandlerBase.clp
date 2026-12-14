@@ -73,8 +73,8 @@
 )
 (deffunction DownKeyEventHandlerBase__m_addListener_1__pO (?this ?p_playerGameInput)
     (bind ?l_playerGameInput ?p_playerGameInput)
-    (if (= (jm_contains_1__hO (DownKeyEventHandlerBase__uget_list ?this) ?l_playerGameInput) 0) then
-        (jm_add_1__hO (DownKeyEventHandlerBase__uget_list ?this) ?l_playerGameInput)
+    (if (= (jm_contains_1__hO__xPlayerGameInput (DownKeyEventHandlerBase__uget_list ?this) ?l_playerGameInput) 0) then
+        (jm_add_1__hO__xPlayerGameInput (DownKeyEventHandlerBase__uget_list ?this) ?l_playerGameInput)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -94,11 +94,11 @@
 )
 (deffunction DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (DownKeyEventHandlerBase__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (DownKeyEventHandlerBase__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -106,11 +106,11 @@
 )
 (deffunction DownKeyEventHandlerBase__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (DownKeyEventHandlerBase__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (DownKeyEventHandlerBase__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -130,7 +130,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onDownKey_1__hO ?l_playerGameInput ?l_eventObject)
+            (jm_onDownKey_1__hO__xInteger ?l_playerGameInput ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -159,7 +159,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_processI_2__hOO ?this ?l_eventObject ?l_eventListenerInterface)
+            (jm_processI_2__hOO__xInteger_EventListenerInterface ?this ?l_eventObject ?l_eventListenerInterface)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -201,7 +201,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onDownKeyEvent_1__hO ?l_playerGameInput ?l_eventObject)
+            (jm_onDownKeyEvent_1__hO__xGameKeyEvent ?l_playerGameInput ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -230,7 +230,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_processEvent_2__hOO ?this ?l_eventObject ?l_eventListenerInterface)
+            (jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface ?this ?l_eventObject ?l_eventListenerInterface)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -258,7 +258,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_downKeyEventListenerInterface ?l_eventListenerInterface)
-    (jm_onDownKey_1__hO ?l_downKeyEventListenerInterface ?l_eventObject)
+    (jm_onDownKey_1__hO__xInteger ?l_downKeyEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -268,7 +268,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_downKeyEventListenerInterface ?l_eventListenerInterface)
-    (jm_onDownKeyEvent_1__hO ?l_downKeyEventListenerInterface ?l_eventObject)
+    (jm_onDownKeyEvent_1__hO__xGameKeyEvent ?l_downKeyEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

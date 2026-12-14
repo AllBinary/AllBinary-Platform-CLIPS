@@ -123,7 +123,7 @@
 )
 (deffunction SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO (?this ?p_rtsLayer)
     (bind ?l_rtsLayer ?p_rtsLayer)
-    (if (<> (jm_contains_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_rtsLayer) 0) then
+    (if (<> (jm_contains_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_rtsLayer) 0) then
         (return 1)
     else
         (return 0)
@@ -133,12 +133,12 @@
 (deffunction SelectedRTSLayersPlayerGameInput__m_upgrade_0 (?this)
     (bind ?l_anyChanged 0)
     (bind ?l_index (ji (- (jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this)) 1)))
-    (bind ?jfirst_N90781 TRUE)
+    (bind ?jfirst_N90874 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N90781) then
+        (if (not ?jfirst_N90874) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N90781 FALSE)
+        (bind ?jfirst_N90874 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -207,9 +207,9 @@
 (deffunction SelectedRTSLayersPlayerGameInput__m_downgrade_0 (?this)
     (bind ?l_anyChanged 0)
     (bind ?l_index (jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this)))
-    (bind ?jfirst_N91596 TRUE)
+    (bind ?jfirst_N91689 TRUE)
     (while TRUE do
-        (bind ?jfirst_N91596 FALSE)
+        (bind ?jfirst_N91689 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -296,12 +296,12 @@
         )
         (bind ?l_key 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N92598 TRUE)
+        (bind ?jfirst_N92691 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N92598) then
+            (if (not ?jfirst_N92691) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N92598 FALSE)
+            (bind ?jfirst_N92691 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -367,8 +367,8 @@
             (return 0)
         )
     else
-        (if (= (jm_contains_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_selectedLayer) 0) then
-            (jm_add_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_selectedLayer)
+        (if (= (jm_contains_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_selectedLayer) 0) then
+            (jm_add_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_selectedLayer)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -401,7 +401,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_visit_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface ?this) ?l_selectedLayer)
+    (jm_visit_1__hO__xCollidableDestroyableDamageableLayer (SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface ?this) ?l_selectedLayer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -426,7 +426,7 @@
         )
     )
     (if (<> ?l_selectedLayer (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) then
-        (jm_add_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_selectedLayer)
+        (jm_add_1__hO__xCollidableDestroyableDamageableLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this) ?l_selectedLayer)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -460,12 +460,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ?this)) 1)))
-    (bind ?jfirst_N94374 TRUE)
+    (bind ?jfirst_N94467 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N94374) then
+        (if (not ?jfirst_N94467) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N94374 FALSE)
+        (bind ?jfirst_N94467 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -501,12 +501,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ?this)) 1)))
-    (bind ?jfirst_N94746 TRUE)
+    (bind ?jfirst_N94839 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N94746) then
+        (if (not ?jfirst_N94839) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N94746 FALSE)
+        (bind ?jfirst_N94839 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -530,12 +530,12 @@
 )
 (deffunction SelectedRTSLayersPlayerGameInput__m_deselectAll_0 (?this)
     (bind ?l_index (ji (- (jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ?this)) 1)))
-    (bind ?jfirst_N94977 TRUE)
+    (bind ?jfirst_N95070 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N94977) then
+        (if (not ?jfirst_N95070) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N94977 FALSE)
+        (bind ?jfirst_N95070 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

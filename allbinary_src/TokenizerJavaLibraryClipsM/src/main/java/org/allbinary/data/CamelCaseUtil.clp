@@ -83,7 +83,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_getTokensFromString_2__hSO ?l_tokenizer ?l_string ?l_list)
+    (jm_getTokensFromString_2__hSO__xString_BasicArrayList ?l_tokenizer ?l_string ?l_list)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -93,12 +93,12 @@
     )
     (bind ?l_word 0)
     (bind ?l_i 0)
-    (bind ?jfirst_N68086 TRUE)
+    (bind ?jfirst_N69269 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68086) then
+        (if (not ?jfirst_N69269) then
             (bind ?l_i (ji (+ ?l_i 1)))
         )
-        (bind ?jfirst_N68086 FALSE)
+        (bind ?jfirst_N69269 FALSE)
         (if (not (< ?l_i ?l_size)) then
             (break)
         )

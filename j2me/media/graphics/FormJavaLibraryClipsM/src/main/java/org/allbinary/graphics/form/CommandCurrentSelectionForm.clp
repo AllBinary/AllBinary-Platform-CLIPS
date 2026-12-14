@@ -73,7 +73,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO ?this ?l_graphics)
+    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -85,9 +85,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CommandCurrentSelectionForm__uget_selectedAnimationArray ?this)))
-    (bind ?jfirst_N75324 TRUE)
+    (bind ?jfirst_N75437 TRUE)
     (while TRUE do
-        (bind ?jfirst_N75324 FALSE)
+        (bind ?jfirst_N75437 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -100,9 +100,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CommandCurrentSelectionForm__uget_unSelectedAnimationArray ?this)))
-    (bind ?jfirst_N75438 TRUE)
+    (bind ?jfirst_N75551 TRUE)
     (while TRUE do
-        (bind ?jfirst_N75438 FALSE)
+        (bind ?jfirst_N75551 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -119,9 +119,9 @@
 (deffunction CommandCurrentSelectionForm__m_addAll_1__pA (?this ?p_items)
     (bind ?l_items ?p_items)
     (bind ?l_index (jr_alen ?l_items))
-    (bind ?jfirst_N75577 TRUE)
+    (bind ?jfirst_N75690 TRUE)
     (while TRUE do
-        (bind ?jfirst_N75577 FALSE)
+        (bind ?jfirst_N75690 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -185,13 +185,13 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_items ?p_items)
     (bind ?l_index (jr_alen ?l_items))
-    (bind ?jfirst_N76762 TRUE)
+    (bind ?jfirst_N76875 TRUE)
     (while TRUE do
-        (bind ?jfirst_N76762 FALSE)
+        (bind ?jfirst_N76875 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_preMeasurement_1__hO (jr_aget ?l_items ?l_index) ?l_graphics)
+        (jm_preMeasurement_1__hO__xGraphics (jr_aget ?l_items ?l_index) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -247,7 +247,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_setBasicColorP_1__hO ?l_rectangleAdjustedAnimation ?l_selectedButtonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor ?l_rectangleAdjustedAnimation ?l_selectedButtonColor)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -272,7 +272,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_setBasicColorP_1__hO ?l_rectangleAdjustedAnimation ?l_selectedButtonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor ?l_rectangleAdjustedAnimation ?l_selectedButtonColor)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -299,7 +299,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_setBasicColorP_1__hO ?l_rectangleAdjustedAnimation ?l_buttonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor ?l_rectangleAdjustedAnimation ?l_buttonColor)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -324,7 +324,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_setBasicColorP_1__hO ?l_rectangleAdjustedAnimation ?l_buttonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor ?l_rectangleAdjustedAnimation ?l_buttonColor)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -345,11 +345,11 @@
 )
 (deffunction CommandCurrentSelectionForm__m_append_1__pO (?this ?p_item)
     (bind ?l_item ?p_item)
-    (bind ?l_result (ScrollCurrentSelectionForm__m_append_1__hO ?this ?l_item))
+    (bind ?l_result (ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem ?this ?l_item))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addAt_2__hIO ?this ?l_result ?l_item)
+    (jm_addAt_2__hIO__xint_ABCustomItem ?this ?l_result ?l_item)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -378,7 +378,7 @@
 (deffunction CommandCurrentSelectionForm__m_insert_2__pIO (?this ?p_itemNum ?p_item)
     (bind ?l_itemNum ?p_itemNum)
     (bind ?l_item ?p_item)
-    (ScrollCurrentSelectionForm__m_insert_2__hIO ?this ?l_itemNum ?l_item)
+    (ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem ?this ?l_itemNum ?l_item)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -387,7 +387,7 @@
 (deffunction CommandCurrentSelectionForm__m_set_2__pIO (?this ?p_itemNum ?p_item)
     (bind ?l_itemNum ?p_itemNum)
     (bind ?l_item ?p_item)
-    (ScrollCurrentSelectionForm__m_set_2__hIO ?this ?l_itemNum ?l_item)
+    (ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem ?this ?l_itemNum ?l_item)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -395,11 +395,11 @@
 )
 (deffunction CommandCurrentSelectionForm__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (CommandCurrentSelectionForm__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (CommandCurrentSelectionForm__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (ScrollCurrentSelectionForm__m_paint_1__hO ?this ?l_graphics)
+    (ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -411,11 +411,11 @@
     (bind ?l_item ?p_item)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII ?this ?l_graphics ?l_index ?l_item ?l_x ?l_y))
+    (return (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ?this ?l_graphics ?l_index ?l_item ?l_x ?l_y))
     (return 0)
 )
 (deffunction CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (?this ?p_graphics ?p_index ?p_item ?p_x ?p_y)
@@ -424,11 +424,11 @@
     (bind ?l_item ?p_item)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII ?this ?l_graphics ?l_index ?l_item ?l_x ?l_y))
+    (return (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ?this ?l_graphics ?l_index ?l_item ?l_x ?l_y))
     (return 0)
 )
 

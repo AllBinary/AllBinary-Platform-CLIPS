@@ -56,7 +56,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (bind ?l_cellType (jm_getCellTypeAt_1__hO (jr_aget ?l_geographicMapInterfaceArray ?l_index) ?l_geographicMapCellPosition))
+        (bind ?l_cellType (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (jr_aget ?l_geographicMapInterfaceArray ?l_index) ?l_geographicMapCellPosition))
         (if (<> ?*jexc* 0) then
             (break)
         )

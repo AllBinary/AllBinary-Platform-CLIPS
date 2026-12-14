@@ -89,7 +89,7 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (ImageArrayRotationAnimation__m_paintXY_3__hOII ?this ?l_graphics (ji (+ ?l_x (AdjustedImageArrayRotationAnimation__uget_dx ?this))) (ji (+ ?l_y (AdjustedImageArrayRotationAnimation__uget_dy ?this))))
+    (ImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int ?this ?l_graphics (ji (+ ?l_x (AdjustedImageArrayRotationAnimation__uget_dx ?this))) (ji (+ ?l_y (AdjustedImageArrayRotationAnimation__uget_dy ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

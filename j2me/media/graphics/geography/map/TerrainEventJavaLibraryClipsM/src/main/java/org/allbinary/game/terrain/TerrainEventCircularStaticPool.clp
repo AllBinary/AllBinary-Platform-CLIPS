@@ -65,7 +65,7 @@
     (return 0)
 )
 (deffunction TerrainEventCircularStaticPool__m_init_0 (?this)
-    (jm_initAllBinaryEventCircularPool_1__hO (TerrainEventCircularStaticPool__uget_EVENT_POOL ?this) (TerrainEventFactory__new_0))
+    (jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory (TerrainEventCircularStaticPool__uget_EVENT_POOL ?this) (TerrainEventFactory__new_0))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -77,7 +77,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setBasicTerrainInfoForCircularStaticPool_1__hO ?l_trackingEvent ?l_basicTerrainInfo)
+    (jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo ?l_trackingEvent ?l_basicTerrainInfo)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

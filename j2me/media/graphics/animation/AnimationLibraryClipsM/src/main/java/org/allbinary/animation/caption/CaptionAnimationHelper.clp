@@ -86,7 +86,7 @@
 (deffunction CaptionAnimationHelper__m_update_2__pSO (?this ?p_message ?p_basicColor)
     (bind ?l_message ?p_message)
     (bind ?l_basicColor ?p_basicColor)
-    (jm_setBasicColorP_1__hO (CaptionAnimationHelper__uget_textAnimation ?this) ?l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (CaptionAnimationHelper__uget_textAnimation ?this) ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -105,7 +105,7 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (jm_paintXY_3__hOII (CaptionAnimationHelper__uget_animation ?this) ?l_graphics ?l_x ?l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (CaptionAnimationHelper__uget_animation ?this) ?l_graphics ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

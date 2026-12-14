@@ -67,8 +67,8 @@
 )
 (deffunction GeographicMapEventHandler__m_addListener_1__pO (?this ?p_gameLayer)
     (bind ?l_gameLayer ?p_gameLayer)
-    (if (= (jm_contains_1__hO (GeographicMapEventHandler__uget_list ?this) ?l_gameLayer) 0) then
-        (jm_add_1__hO (GeographicMapEventHandler__uget_list ?this) ?l_gameLayer)
+    (if (= (jm_contains_1__hO__xAllBinaryGameLayer (GeographicMapEventHandler__uget_list ?this) ?l_gameLayer) 0) then
+        (jm_add_1__hO__xAllBinaryGameLayer (GeographicMapEventHandler__uget_list ?this) ?l_gameLayer)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -88,11 +88,11 @@
 )
 (deffunction GeographicMapEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (GeographicMapEventHandler__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (GeographicMapEventHandler__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -100,9 +100,9 @@
 )
 (deffunction GeographicMapEventHandler__m_fireEvent_0 (?this)
     (bind ?l_index (jm_size_0 (GeographicMapEventHandler__uget_list ?this)))
-    (bind ?jfirst_N69961 TRUE)
+    (bind ?jfirst_N69976 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69961 FALSE)
+        (bind ?jfirst_N69976 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

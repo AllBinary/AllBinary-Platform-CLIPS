@@ -53,11 +53,11 @@
 )
 (deffunction VectorRotationAnimation__m_setFrameByDirection_1__pO (?this ?p_direction)
     (bind ?l_direction ?p_direction)
-    (bind ?l_angle (jm_getFrameAngle_1__hO (VectorRotationAnimation__uget_directionUtil ?this) ?l_direction))
+    (bind ?l_angle (jm_getFrameAngle_1__hO__xDirection (VectorRotationAnimation__uget_directionUtil ?this) ?l_direction))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_adjustFrameToAngle_1__hO ?this ?l_angle)
+    (jm_adjustFrameToAngle_1__hO__xAngle ?this ?l_angle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -65,7 +65,7 @@
 )
 (deffunction VectorRotationAnimation__m_setFrameToAngle_1__pO (?this ?p_angle)
     (bind ?l_angle ?p_angle)
-    (jm_adjustFrameToAngle_1__hO ?this ?l_angle)
+    (jm_adjustFrameToAngle_1__hO__xAngle ?this ?l_angle)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

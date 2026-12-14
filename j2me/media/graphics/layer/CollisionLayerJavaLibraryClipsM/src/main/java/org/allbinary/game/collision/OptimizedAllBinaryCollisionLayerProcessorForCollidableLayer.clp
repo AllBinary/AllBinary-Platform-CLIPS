@@ -53,7 +53,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (<> (jm_isCollidable_1__hO ?l_collidableBase ?l_collidableInterfaceCompositeInterface) 0) then
+    (if (<> (jm_isCollidable_1__hO__xCollidableCompositeLayer ?l_collidableBase ?l_collidableInterfaceCompositeInterface) 0) then
         (bind ?l_layerManager (jm_getLayerManager_0 ?this))
         (if (<> ?*jexc* 0) then
             (return 0)
@@ -65,12 +65,12 @@
         (bind ?l_collidableInterfaceCompositeInterface2 0)
         (bind ?l_collidableBase2 0)
         (bind ?l_index (ji (+ ?l_startIndex 1)))
-        (bind ?jfirst_N70569 TRUE)
+        (bind ?jfirst_N70584 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70569) then
+            (if (not ?jfirst_N70584) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N70569 FALSE)
+            (bind ?jfirst_N70584 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -82,12 +82,12 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (if (and (<> (jm_isCollidable_1__hO ?l_collidableBase2 ?l_collidableInterfaceCompositeInterface) 0) (<> (jm_isCollision_2__hOO ?l_collidableBase ?l_collidableInterfaceCompositeInterface ?l_collidableInterfaceCompositeInterface2) 0)) then
-                (jm_collide_2__hOO ?l_collidableBase ?l_collidableInterfaceCompositeInterface ?l_collidableInterfaceCompositeInterface2)
+            (if (and (<> (jm_isCollidable_1__hO__xCollidableCompositeLayer ?l_collidableBase2 ?l_collidableInterfaceCompositeInterface) 0) (<> (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ?l_collidableBase ?l_collidableInterfaceCompositeInterface ?l_collidableInterfaceCompositeInterface2) 0)) then
+                (jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ?l_collidableBase ?l_collidableInterfaceCompositeInterface ?l_collidableInterfaceCompositeInterface2)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_collide_2__hOO ?l_collidableBase2 ?l_collidableInterfaceCompositeInterface2 ?l_collidableInterfaceCompositeInterface)
+                (jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ?l_collidableBase2 ?l_collidableInterfaceCompositeInterface2 ?l_collidableInterfaceCompositeInterface)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )

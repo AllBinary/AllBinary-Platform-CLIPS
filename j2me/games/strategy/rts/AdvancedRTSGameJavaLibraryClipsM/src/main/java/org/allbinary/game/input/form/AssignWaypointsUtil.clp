@@ -81,12 +81,12 @@
             (break)
         )
         (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-        (bind ?jfirst_N79143 TRUE)
+        (bind ?jfirst_N79158 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N79143) then
+            (if (not ?jfirst_N79158) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N79143 FALSE)
+            (bind ?jfirst_N79158 FALSE)
             (if (not (>= ?l_index 0)) then
                 (break)
             )
@@ -94,7 +94,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_setRtsLayer_1__hO (AssignWaypointsUtil__uget_WAYPOINT_EVENT ?this) ?l_ownedWaypointLayer)
+            (jm_setRtsLayer_1__hO__xRTSLayer (AssignWaypointsUtil__uget_WAYPOINT_EVENT ?this) ?l_ownedWaypointLayer)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -111,7 +111,7 @@
             (break)
         )
         (if (<> ?l_waypointLayer (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER)) then
-            (jm_setRtsLayer_1__hO (AssignWaypointsUtil__uget_WAYPOINT_EVENT ?this) ?l_waypointLayer)
+            (jm_setRtsLayer_1__hO__xPathFindingLayerInterface (AssignWaypointsUtil__uget_WAYPOINT_EVENT ?this) ?l_waypointLayer)
             (if (<> ?*jexc* 0) then
                 (break)
             )

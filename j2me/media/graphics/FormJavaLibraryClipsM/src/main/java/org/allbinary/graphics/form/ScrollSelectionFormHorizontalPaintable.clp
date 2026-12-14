@@ -53,7 +53,7 @@
     (bind ?l_item ?p_item)
     (bind ?l_dx ?p_dx)
     (bind ?l_dy ?p_dy)
-    (return (jm_paintItemHorizontal_5__hOIOII (ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm ?this) ?l_graphics ?l_index ?l_item ?l_dx ?l_dy))
+    (return (jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int (ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm ?this) ?l_graphics ?l_index ?l_item ?l_dx ?l_dy))
     (return 0)
 )
 

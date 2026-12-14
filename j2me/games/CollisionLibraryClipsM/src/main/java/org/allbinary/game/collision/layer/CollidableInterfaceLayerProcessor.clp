@@ -49,7 +49,7 @@
     (bind ?l_layerInterface ?p_layerInterface)
     (bind ?l_index ?p_index)
     (bind ?l_collidableInterfaceCompositeInterface ?l_layerInterface)
-    (if (<> (jm_isCollidable_1__hO (jm_getCollidableInferface_0 ?l_collidableInterfaceCompositeInterface) ?l_collidableInterfaceCompositeInterface) 0) then
+    (if (<> (jm_isCollidable_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 ?l_collidableInterfaceCompositeInterface) ?l_collidableInterfaceCompositeInterface) 0) then
         (jm_process_3__hUOI (AllBinaryCollisionManager__s_getInstance_0) (jm_getLayerManager_0 ?this) ?l_collidableInterfaceCompositeInterface ?l_index)
         (if (<> ?*jexc* 0) then
             (return 0)

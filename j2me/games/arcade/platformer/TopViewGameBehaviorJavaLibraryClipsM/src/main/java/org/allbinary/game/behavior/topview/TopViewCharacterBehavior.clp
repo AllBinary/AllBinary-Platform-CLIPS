@@ -65,12 +65,12 @@
     (bind ?l_size (jr_alen ?l_geographicMapInterfaceArray))
     (bind ?l_basicTopViewGeographicMapCellTypeFactory 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N70375 TRUE)
+    (bind ?jfirst_N70390 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70375) then
+        (if (not ?jfirst_N70390) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70375 FALSE)
+        (bind ?jfirst_N70390 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

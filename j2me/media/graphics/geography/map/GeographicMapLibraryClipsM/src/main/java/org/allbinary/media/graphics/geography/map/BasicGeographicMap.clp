@@ -167,7 +167,7 @@
         (if (not (< ?l_index 4)) then
             (break)
         )
-        (if (= ?l_newGeographicMapCellPosition (jm_getCellPositionNoThrow_2__hIO ?this ?l_index ?l_oldGeographicMapCellPosition)) then
+        (if (= ?l_newGeographicMapCellPosition (jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition ?this ?l_index ?l_oldGeographicMapCellPosition)) then
             (return 1)
         )
     )
@@ -381,7 +381,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (jm_getCellTypeAt_1__hO ?this ?l_cellPosition))
+    (return (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ?this ?l_cellPosition))
     (return 0)
 )
 (deffunction BasicGeographicMap__m_getGeographicMapCellPositionFactory_0 (?this)
@@ -422,7 +422,7 @@
 )
 (deffunction BasicGeographicMap__m_getCellTypeAt_1__pO (?this ?p_cellPosition)
     (bind ?l_cellPosition ?p_cellPosition)
-    (return (SimpleGeographicMap__m_getCellTypeAt_1__hO ?this ?l_cellPosition))
+    (return (SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition ?this ?l_cellPosition))
     (return 0)
 )
 (deffunction BasicGeographicMap__m_getForegroundBasicColor_0 (?this)

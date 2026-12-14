@@ -63,12 +63,12 @@
         (bind ?l_currentRTSLayer 0)
         (bind ?l_unitLayer 0)
         (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-        (bind ?jfirst_N78922 TRUE)
+        (bind ?jfirst_N78937 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N78922) then
+            (if (not ?jfirst_N78937) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N78922 FALSE)
+            (bind ?jfirst_N78937 FALSE)
             (if (not (>= ?l_index 0)) then
                 (break)
             )
@@ -78,11 +78,11 @@
             )
             (if (= (jm_getType_0 ?l_currentRTSLayer) (UnitLayer__s_getStaticType_0)) then
                 (bind ?l_unitLayer ?l_currentRTSLayer)
-                (jm_setParentLayer_1__hO ?l_unitLayer ?l_rtsGameLayer)
+                (jm_setParentLayer_1__hO__xAdvancedRTSGameLayer ?l_unitLayer ?l_rtsGameLayer)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_set_2__hOO ?l_assignWaypointsUtil ?l_unitLayer ?l_rtsGameLayer)
+                (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer ?l_assignWaypointsUtil ?l_unitLayer ?l_rtsGameLayer)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )

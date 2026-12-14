@@ -198,7 +198,7 @@
     )
     (StartCanvas__uset_overlayPaintable ?this ?l_overlayPaintable)
     (StartCanvas__uset_highScoresFactoryInterface ?this ?l_highScoresFactoryInterface)
-    (jm_setDefaultPaintableInterface_1__hO ?this ?l_paintable)
+    (jm_setDefaultPaintableInterface_1__hO__xPaintable ?this ?l_paintable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -257,7 +257,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_init_2__hOO ?l_scrollSelectionForm ?l_rectangle ?l_formType)
+            (jm_init_2__hOO__xRectangle_FormType ?l_scrollSelectionForm ?l_rectangle ?l_formType)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -310,7 +310,7 @@
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (if (and (> (jm_size_0 ?l_list) 0) (= (jm_isPurchased_1__hO ?l_inApplicationPurchaseFactory (jm_get_1__hI ?l_list 0)) 0)) then
+            (if (and (> (jm_size_0 ?l_list) 0) (= (jm_isPurchased_1__hO__xLockableFeature ?l_inApplicationPurchaseFactory (jm_get_1__hI ?l_list 0)) 0)) then
                 (jm_add_1__hU ?l_commandList (jgetf_BUY_COMMAND ?l_gameCommandsFactory))
                 (if (<> ?*jexc* 0) then
                     (return 0)
@@ -380,16 +380,16 @@
     )
     (bind ?l_size (jr_alen ?l_commandArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N100178 TRUE)
+    (bind ?jfirst_N100746 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N100178) then
+        (if (not ?jfirst_N100746) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N100178 FALSE)
+        (bind ?jfirst_N100746 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (jm_addCommand_1__hO ?this (jr_aget ?l_commandArray ?l_index))
+        (jm_addCommand_1__hO__xCommand ?this (jr_aget ?l_commandArray ?l_index))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -401,7 +401,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setCommandListener_1__hO ?this ?l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener ?this ?l_cmdListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -528,7 +528,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0) ?l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0) ?l_gameKeyEvent)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -566,7 +566,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_fireEvent_1__hO (UpGameKeyEventHandler__s_getInstance_0) ?l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (UpGameKeyEventHandler__s_getInstance_0) ?l_gameKeyEvent)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -659,27 +659,27 @@
 )
 (deffunction StartCanvas__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (StartCanvas__uget_paintableInterface ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_paintableInterface ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paintXY_3__hOII (StartCanvas__uget_paintedSpecialAnimationInterface ?this) ?l_graphics 0 0)
+    (jm_paintXY_3__hOII__xGraphics_int_int (StartCanvas__uget_paintedSpecialAnimationInterface ?this) ?l_graphics 0 0)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (StartCanvas__uget_highScoresPaintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_highScoresPaintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (jm_getBasicGameDemoPaintable_0 ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (jm_getBasicGameDemoPaintable_0 ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (StartCanvas__uget_overlayPaintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_overlayPaintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (StartCanvas__uget_progressPaintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_progressPaintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -687,11 +687,11 @@
 )
 (deffunction StartCanvas__m_paintThreed_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paintThreed_1__hO (StartCanvas__uget_paintableInterface ?this) ?l_graphics)
+    (jm_paintThreed_1__hO__xGraphics (StartCanvas__uget_paintableInterface ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paintThreedXYZ_4__hOIII (StartCanvas__uget_paintedSpecialAnimationInterface ?this) ?l_graphics 0 0 0)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (StartCanvas__uget_paintedSpecialAnimationInterface ?this) ?l_graphics 0 0 0)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -720,7 +720,7 @@
                 (if (= ?l_highScores (NullHighScoresSingletonFactory__s_getInstance_0)) then
                     (bind ?l_newState 0)
                 else
-                    (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 ?this) ?l_highScores)
+                    (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 ?this) ?l_highScores)
                     (if (<> ?*jexc* 0) then
                         (return 0)
                     )

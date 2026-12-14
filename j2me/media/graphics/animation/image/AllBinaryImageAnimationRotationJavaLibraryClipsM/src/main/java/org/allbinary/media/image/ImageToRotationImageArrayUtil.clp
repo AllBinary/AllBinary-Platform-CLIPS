@@ -78,16 +78,16 @@
         (return 0)
     )
     (bind ?l_index 1)
-    (bind ?jfirst_N70815 TRUE)
+    (bind ?jfirst_N70842 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70815) then
+        (if (not ?jfirst_N70842) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70815 FALSE)
+        (bind ?jfirst_N70842 FALSE)
         (if (not (< ?l_index ?l_totalFrames)) then
             (break)
         )
-        (jr_aset ?l_imageArray ?l_index (jm_createRotatedImage_2__hOI ?l_imageRotationUtil ?l_image (ji (* ?l_index ?l_angleIncrement))))
+        (jr_aset ?l_imageArray ?l_index (jm_createRotatedImage_2__hOI__xImage_int ?l_imageRotationUtil ?l_image (ji (* ?l_index ?l_angleIncrement))))
         (if (<> ?*jexc* 0) then
             (break)
         )

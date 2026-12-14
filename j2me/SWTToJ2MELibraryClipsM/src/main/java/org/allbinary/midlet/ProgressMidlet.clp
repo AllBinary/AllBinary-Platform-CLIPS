@@ -76,7 +76,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_runTask_1__hO ?l_primaryThreadPool ?l_runnable)
+        (jm_runTask_1__hO__xRunnable ?l_primaryThreadPool ?l_runnable)
         (if (<> ?*jexc* 0) then
             (break)
         )

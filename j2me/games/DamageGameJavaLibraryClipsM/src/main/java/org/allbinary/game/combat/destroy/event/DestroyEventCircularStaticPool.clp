@@ -67,7 +67,7 @@
 )
 (deffunction DestroyEventCircularStaticPool__m_init_1__pO (?this ?p_combatGameCanvas)
     (bind ?l_combatGameCanvas ?p_combatGameCanvas)
-    (jm_initAllBinaryEventCircularPool_1__hO (DestroyEventCircularStaticPool__uget_EVENT_POOL ?this) (DestroyEventFactory__new_1 ?l_combatGameCanvas))
+    (jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory (DestroyEventCircularStaticPool__uget_EVENT_POOL ?this) (DestroyEventFactory__new_1 ?l_combatGameCanvas))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -79,7 +79,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setLayerInterfaceForCircularStaticPool_1__hO ?l_destroyedEvent ?l_layerInterface)
+    (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer ?l_destroyedEvent ?l_layerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -87,7 +87,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_printStackTrace_1__hO ?l_e ?l_printStream)
+        (jm_printStackTrace_1__hO__xPrintStream ?l_e ?l_printStream)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

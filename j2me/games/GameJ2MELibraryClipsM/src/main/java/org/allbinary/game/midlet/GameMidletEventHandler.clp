@@ -64,7 +64,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_gameMidletEventListener ?l_eventListenerInterface)
-    (jm_onGameEnd_1__hO ?l_gameMidletEventListener ?l_eventObject)
+    (jm_onGameEnd_1__hO__xAllBinaryEventObject ?l_gameMidletEventListener ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

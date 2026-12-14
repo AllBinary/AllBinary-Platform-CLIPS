@@ -48,7 +48,7 @@
 (deffunction Special1GameInputProcessor__m_processEvent_2__pOO (?this ?p_allbinaryLayerManager ?p_gameKeyEvent)
     (bind ?l_allbinaryLayerManager ?p_allbinaryLayerManager)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (jm_special1_2__hOO (Special1GameInputProcessor__uget_collidableDestroyableDamageableLayer ?this) ?l_allbinaryLayerManager ?l_gameKeyEvent)
+    (jm_special1_2__hOO__xAllBinaryLayerManager_GameKeyEvent (Special1GameInputProcessor__uget_collidableDestroyableDamageableLayer ?this) ?l_allbinaryLayerManager ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

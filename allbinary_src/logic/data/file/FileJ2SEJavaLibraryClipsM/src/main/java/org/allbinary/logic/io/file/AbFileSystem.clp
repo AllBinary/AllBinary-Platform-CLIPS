@@ -136,7 +136,7 @@
     )
     (bind ?jsave_N70261 ?*jexc*)
     (bind ?*jexc* 0)
-    (jm_close_1__hO ?this ?l_closeable)
+    (jm_close_1__hO__xAny ?this ?l_closeable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

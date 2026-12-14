@@ -50,7 +50,7 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (jm_paintVectors_3__hOII ?this ?l_graphics ?l_x ?l_y)
+    (jm_paintVectors_3__hOII__xGraphics_int_int ?this ?l_graphics ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

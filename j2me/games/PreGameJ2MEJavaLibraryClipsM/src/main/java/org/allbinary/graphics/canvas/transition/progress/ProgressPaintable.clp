@@ -49,7 +49,7 @@
 )
 (deffunction ProgressPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint2_1__hO (ProgressPaintable__uget_progressCanvas ?this) ?l_graphics)
+    (jm_paint2_1__hO__xGraphics (ProgressPaintable__uget_progressCanvas ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -67,7 +67,7 @@
 (deffunction FileFactory__m_getInstance_2__pOS (?this ?p_file ?p_childFilePath)
     (bind ?l_file ?p_file)
     (bind ?l_childFilePath ?p_childFilePath)
-    (return (AbFile__s_createAbFileWithChild_2__hOS ?l_file ?l_childFilePath))
+    (return (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ?l_file ?l_childFilePath))
     (return 0)
 )
 (deffunction FileFactory__m_isFile_1__pS (?this ?p_path)

@@ -73,7 +73,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_virtualKeyboardEventListenerInterface ?l_eventListenerInterface)
-    (jm_onVirtualKeyboardEvent_1__hO ?l_virtualKeyboardEventListenerInterface ?l_eventObject)
+    (jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent ?l_virtualKeyboardEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

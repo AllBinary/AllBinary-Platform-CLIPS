@@ -49,7 +49,7 @@
     (bind ?l_allbinaryLayerManager ?p_allbinaryLayerManager)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
     (bind ?l_yAnalogValue ?p_yAnalogValue)
-    (jm_rightTrigger_3__hOOI (SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer ?this) ?l_allbinaryLayerManager ?l_gameKeyEvent ?l_yAnalogValue)
+    (jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int (SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer ?this) ?l_allbinaryLayerManager ?l_gameKeyEvent ?l_yAnalogValue)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

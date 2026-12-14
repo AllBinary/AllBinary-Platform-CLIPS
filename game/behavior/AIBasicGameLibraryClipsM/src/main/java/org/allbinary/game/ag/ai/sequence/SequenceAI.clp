@@ -61,7 +61,7 @@
 )
 (deffunction SequenceAI__m_processAI_1__pO (?this ?p_allBinaryLayerManager)
     (bind ?l_allBinaryLayerManager ?p_allBinaryLayerManager)
-    (jm_processAI_1__hO (jr_aget (jm_getArtificialIntelligenceInterface_0 ?this) (SequenceAI__uget_index ?this)) ?l_allBinaryLayerManager)
+    (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (jm_getArtificialIntelligenceInterface_0 ?this) (SequenceAI__uget_index ?this)) ?l_allBinaryLayerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

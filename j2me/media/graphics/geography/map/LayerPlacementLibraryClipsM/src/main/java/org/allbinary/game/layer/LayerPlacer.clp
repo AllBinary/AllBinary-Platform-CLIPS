@@ -61,12 +61,12 @@
     )
     (bind ?l_layerPlacementInterface 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N70008 TRUE)
+    (bind ?jfirst_N70066 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70008) then
+        (if (not ?jfirst_N70066) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70008 FALSE)
+        (bind ?jfirst_N70066 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -74,7 +74,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_process_1__hO ?this ?l_layerPlacementInterface)
+        (jm_process_1__hO__xLayerPlacementInterface ?this ?l_layerPlacementInterface)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -86,7 +86,7 @@
 )
 (deffunction LayerPlacer__m_process_1__pO (?this ?p_layerPlacementInterface)
     (bind ?l_layerPlacementInterface ?p_layerPlacementInterface)
-    (bind ?l_relativePoint (jm_getPoint_1__hO ?this ?l_layerPlacementInterface))
+    (bind ?l_relativePoint (jm_getPoint_1__hO__xLayerPlacementInterface ?this ?l_layerPlacementInterface))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -108,12 +108,12 @@
     (bind ?l_y 0)
     (bind ?l_z 0)
     (bind ?l_layerInterface 0)
-    (while (<> (jm_hasMoreElements_1__hO (LayerPlacer__uget_enumerationUtil ?this) ?l_enumeration) 0) do
-        (bind ?l_point (jm_nextElement_1__hO (LayerPlacer__uget_enumerationUtil ?this) ?l_enumeration))
+    (while (<> (jm_hasMoreElements_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil ?this) ?l_enumeration) 0) do
+        (bind ?l_point (jm_nextElement_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil ?this) ?l_enumeration))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_layerHashtable (jm_get_1__hO ?l_hashtable ?l_point))
+        (bind ?l_layerHashtable (jm_get_1__hO__xGPoint ?l_hashtable ?l_point))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -129,11 +129,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_layerInterface (jm_getNexInstance_4__hOIII ?l_layerInterfaceFactory ?l_layerHashtable ?l_x ?l_y ?l_z))
+        (bind ?l_layerInterface (jm_getNexInstance_4__hOIII__xABHashtable_int_int_int ?l_layerInterfaceFactory ?l_layerHashtable ?l_x ?l_y ?l_z))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_visit_1__hO (LayerPlacer__uget_layerInterfaceVisitor ?this) ?l_layerInterface)
+        (jm_visit_1__hO__xAllBinaryLayer (LayerPlacer__uget_layerInterfaceVisitor ?this) ?l_layerInterface)
         (if (<> ?*jexc* 0) then
             (break)
         )

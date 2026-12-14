@@ -115,7 +115,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO ?this ?l_basicColor)
+    (jm_add_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

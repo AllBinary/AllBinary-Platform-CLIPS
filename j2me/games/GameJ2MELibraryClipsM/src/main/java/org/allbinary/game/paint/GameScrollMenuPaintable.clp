@@ -37,7 +37,7 @@
         (return 0)
     )
     (GameScrollMenuPaintable__initFields ?this)
-    (jm_setColor_1__hO ?this ?l_basicColor)
+    (jm_setColor_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -82,23 +82,23 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setBasicColorP_1__hO (jm_getOwnershipPaintableInterface_0 ?l_mainGameDemoStatePaintable) ?l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (jm_getOwnershipPaintableInterface_0 ?l_mainGameDemoStatePaintable) ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setButtonBasicColor_1__hO ?l_scrollSelectionForm ?l_basicColor)
+    (jm_setButtonBasicColor_1__hO__xBasicColor ?l_scrollSelectionForm ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_item 0)
     (bind ?l_stringComponent 0)
     (bind ?l_index (ji (- (jm_size_0 ?l_scrollSelectionForm) 1)))
-    (bind ?jfirst_N74560 TRUE)
+    (bind ?jfirst_N74595 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74560) then
+        (if (not ?jfirst_N74595) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N74560 FALSE)
+        (bind ?jfirst_N74595 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -111,7 +111,7 @@
             (break)
         )
         (if (<> ?l_stringComponent 0) then
-            (jm_setForegroundBasicColor_1__hO ?l_stringComponent ?l_basicColor)
+            (jm_setForegroundBasicColor_1__hO__xBasicColor ?l_stringComponent ?l_basicColor)
             (if (<> ?*jexc* 0) then
                 (break)
             )

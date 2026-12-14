@@ -67,8 +67,8 @@
 )
 (deffunction AnalogControllerConfigurationEventHandler__m_addListener_1__pO (?this ?p_analogControllerConfigurationEventListenerInterface)
     (bind ?l_analogControllerConfigurationEventListenerInterface ?p_analogControllerConfigurationEventListenerInterface)
-    (if (= (jm_contains_1__hO (AnalogControllerConfigurationEventHandler__uget_list ?this) ?l_analogControllerConfigurationEventListenerInterface) 0) then
-        (jm_add_1__hO (AnalogControllerConfigurationEventHandler__uget_list ?this) ?l_analogControllerConfigurationEventListenerInterface)
+    (if (= (jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list ?this) ?l_analogControllerConfigurationEventListenerInterface) 0) then
+        (jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list ?this) ?l_analogControllerConfigurationEventListenerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -88,11 +88,11 @@
 )
 (deffunction AnalogControllerConfigurationEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (AnalogControllerConfigurationEventHandler__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -112,7 +112,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onAnalogControllerConfigurationEvent_1__hO ?l_playerGameInput ?l_eventObject)
+            (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent ?l_playerGameInput ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -133,7 +133,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_fireEvent_1__hO ?this ?l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ?this ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -143,7 +143,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_analogControllerConfigurationEventListenerInterface ?l_eventListenerInterface)
-    (jm_onAnalogControllerConfigurationEvent_1__hO ?l_analogControllerConfigurationEventListenerInterface ?l_eventObject)
+    (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent ?l_analogControllerConfigurationEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

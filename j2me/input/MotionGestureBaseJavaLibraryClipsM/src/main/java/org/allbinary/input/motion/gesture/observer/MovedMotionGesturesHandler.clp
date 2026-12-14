@@ -64,7 +64,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_baseMotionGestureEventListener ?l_eventListenerInterface)
-    (jm_onMotionGestureEvent_1__hO ?l_baseMotionGestureEventListener ?l_eventObject)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?l_baseMotionGestureEventListener ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

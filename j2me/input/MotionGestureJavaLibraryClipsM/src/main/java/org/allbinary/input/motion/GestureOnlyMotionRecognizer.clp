@@ -89,7 +89,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_processPressedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+    (jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -112,7 +112,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_processReleasedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+    (jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -135,7 +135,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_processDraggedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+    (jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

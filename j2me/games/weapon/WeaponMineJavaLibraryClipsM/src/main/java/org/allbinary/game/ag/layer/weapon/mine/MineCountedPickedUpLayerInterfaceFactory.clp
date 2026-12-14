@@ -90,11 +90,11 @@
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
     (bind ?l_z ?p_z)
-    (bind ?l_sourceLayerInterface (jm_get_1__hO ?l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ?this) 0)))
+    (bind ?l_sourceLayerInterface (jm_get_1__hO__xAny ?l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ?this) 0)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_angle (jm_get_1__hO ?l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ?this) 1)))
+    (bind ?l_angle (jm_get_1__hO__xAny ?l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ?this) 1)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

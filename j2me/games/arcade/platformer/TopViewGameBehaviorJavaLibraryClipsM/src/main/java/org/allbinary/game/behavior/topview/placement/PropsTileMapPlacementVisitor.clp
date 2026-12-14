@@ -70,22 +70,22 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N70340 TRUE)
+    (bind ?jfirst_N70367 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70340) then
+        (if (not ?jfirst_N70367) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70340 FALSE)
+        (bind ?jfirst_N70367 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
         (bind ?l_index2 0)
-        (bind ?jfirst_N70348 TRUE)
+        (bind ?jfirst_N70375 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70348) then
+            (if (not ?jfirst_N70375) then
                 (bind ?l_index2 (ji (+ ?l_index2 1)))
             )
-            (bind ?jfirst_N70348 FALSE)
+            (bind ?jfirst_N70375 FALSE)
             (if (not (< ?l_index2 ?l_size2)) then
                 (break)
             )
@@ -209,12 +209,12 @@
     (bind ?l_countY 0)
     (bind ?l_index3 (ji (- ?l_index 1)))
     (bind ?l_index4 (ji (- ?l_index2 1)))
-    (bind ?jfirst_N71962 TRUE)
+    (bind ?jfirst_N71989 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71962) then
+        (if (not ?jfirst_N71989) then
             (bind ?l_index4 (ji (- ?l_index4 1)))
         )
-        (bind ?jfirst_N71962 FALSE)
+        (bind ?jfirst_N71989 FALSE)
         (if (not (> ?l_index4 0)) then
             (break)
         )
@@ -225,22 +225,22 @@
         (if (or (<> (jr_aget (jr_aget ?l_mapArray ?l_index3) ?l_index4) 14) (<> (jr_aget (jr_aget ?l_mapData ?l_index3) ?l_index4) 0)) then
             (if (and (> ?l_countX 10) (> ?l_countY 10)) then
                 (bind ?l_index5 (ji (+ ?l_index3 1)))
-                (bind ?jfirst_N72182 TRUE)
+                (bind ?jfirst_N72209 TRUE)
                 (while TRUE do
-                    (if (not ?jfirst_N72182) then
+                    (if (not ?jfirst_N72209) then
                         (bind ?l_index5 (ji (+ ?l_index5 1)))
                     )
-                    (bind ?jfirst_N72182 FALSE)
+                    (bind ?jfirst_N72209 FALSE)
                     (if (not (< ?l_index5 (ji (- ?l_index 1)))) then
                         (break)
                     )
                     (bind ?l_index6 (ji (+ ?l_index4 1)))
-                    (bind ?jfirst_N72190 TRUE)
+                    (bind ?jfirst_N72217 TRUE)
                     (while TRUE do
-                        (if (not ?jfirst_N72190) then
+                        (if (not ?jfirst_N72217) then
                             (bind ?l_index6 (ji (+ ?l_index6 1)))
                         )
-                        (bind ?jfirst_N72190 FALSE)
+                        (bind ?jfirst_N72217 FALSE)
                         (if (not (< ?l_index6 (ji (- ?l_index2 1)))) then
                             (break)
                         )

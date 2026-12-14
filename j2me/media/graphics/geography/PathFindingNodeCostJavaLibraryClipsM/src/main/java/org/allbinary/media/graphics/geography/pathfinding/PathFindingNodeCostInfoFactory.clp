@@ -56,7 +56,7 @@
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
     (bind ?l_costFromStart ?p_costFromStart)
     (bind ?l_costToEnd ?p_costToEnd)
-    (jm_getInstance_4__hOOLL ?this ?l_goingToGeographicMapCellPosition ?l_geographicMapCellPosition ?l_costFromStart ?l_costToEnd)
+    (jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long ?this ?l_goingToGeographicMapCellPosition ?l_geographicMapCellPosition ?l_costFromStart ?l_costToEnd)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -67,7 +67,7 @@
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
     (bind ?l_costFromStart ?p_costFromStart)
     (bind ?l_costToEnd ?p_costToEnd)
-    (bind ?l_pathFindingNodeCostInfo (jm_getInstance_2__hOO ?this ?l_goingToGeographicMapCellPosition ?l_geographicMapCellPosition))
+    (bind ?l_pathFindingNodeCostInfo (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ?this ?l_goingToGeographicMapCellPosition ?l_geographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -111,7 +111,7 @@
     (bind ?l_geographicMapInterface ?p_geographicMapInterface)
     (bind ?l_comingFromGeographicMapCellPosition ?p_comingFromGeographicMapCellPosition)
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
-    (return (jgetf_totalCostP (jm_getInstance_2__hOO ?this ?l_comingFromGeographicMapCellPosition ?l_geographicMapCellPosition)))
+    (return (jgetf_totalCostP (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ?this ?l_comingFromGeographicMapCellPosition ?l_geographicMapCellPosition)))
     (return 0)
 )
 

@@ -62,18 +62,18 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (ABCustomImageItem__m_paintXY_3__hOII ?this ?l_graphics ?l_x ?l_y)
+    (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int ?this ?l_graphics ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_index (jr_alen (LayerInterfaceFactoryImageItem__uget_animationArray ?this)))
-    (bind ?jfirst_N75991 TRUE)
+    (bind ?jfirst_N76026 TRUE)
     (while TRUE do
-        (bind ?jfirst_N75991 FALSE)
+        (bind ?jfirst_N76026 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_paintXY_3__hOII (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
         (if (<> ?*jexc* 0) then
             (break)
         )

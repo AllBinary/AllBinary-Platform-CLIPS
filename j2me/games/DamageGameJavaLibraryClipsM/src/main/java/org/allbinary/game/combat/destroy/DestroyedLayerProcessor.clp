@@ -89,12 +89,12 @@
     (bind ?l_destroyedEvent 0)
     (bind ?l_layerInterface 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N74046 TRUE)
+    (bind ?jfirst_N74061 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74046) then
+        (if (not ?jfirst_N74061) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74046 FALSE)
+        (bind ?jfirst_N74061 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -104,15 +104,15 @@
         )
         (if (<> ?l_layerInterfaceCanBeNull 0) then
             (bind ?l_layerInterface ?l_layerInterfaceCanBeNull)
-            (jm_remove_1__hO ?l_allBinaryLayerManager ?l_layerInterface)
+            (jm_remove_1__hO__xAllBinaryLayer ?l_allBinaryLayerManager ?l_layerInterface)
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_destroyedEvent (jm_getInstanceForLayer_1__hO ?l_destroyEventCircularStaticPool ?l_layerInterface))
+            (bind ?l_destroyedEvent (jm_getInstanceForLayer_1__hO__xAllBinaryLayer ?l_destroyEventCircularStaticPool ?l_layerInterface))
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_fireEvent_1__hO ?l_destroyedEventHandler ?l_destroyedEvent)
+            (jm_fireEvent_1__hO__xDestroyedEvent ?l_destroyedEventHandler ?l_destroyedEvent)
             (if (<> ?*jexc* 0) then
                 (break)
             )

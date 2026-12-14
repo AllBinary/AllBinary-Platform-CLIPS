@@ -77,14 +77,14 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setWaypointBehavior_1__hO ?this (WaypointBehaviorBase__new_0))
+    (jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase ?this (WaypointBehaviorBase__new_0))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (AdvancedRTSGameLayer__uset_shakeListener ?this (jgetf_shakeListener ?l_advancedRTSProperties))
     (AdvancedRTSGameLayer__uset_vibration ?this (jgetf_vibration ?l_advancedRTSProperties))
     (AdvancedRTSGameLayer__uset_duration ?this (jgetf_duration ?l_advancedRTSProperties))
-    (jm_setParentLayer_1__hO ?this ?l_parentLayer)
+    (jm_setParentLayer_1__hO__xPathFindingLayerInterface ?this ?l_parentLayer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -101,7 +101,7 @@
 )
 (deffunction AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (?this ?p_geographicMapInterface)
     (bind ?l_geographicMapInterface ?p_geographicMapInterface)
-    (RTSLayer__m_updateWaypointBehavior_1__hO ?this ?l_geographicMapInterface)
+    (RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap ?this ?l_geographicMapInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -129,11 +129,11 @@
 )
 (deffunction AdvancedRTSGameLayer__m_construct_1__pO (?this ?p_rtsPlayerLayerInterface)
     (bind ?l_rtsPlayerLayerInterface ?p_rtsPlayerLayerInterface)
-    (RTSLayer__m_construct_1__hO ?this ?l_rtsPlayerLayerInterface)
+    (RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface ?this ?l_rtsPlayerLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_initVisibility_1__hO ?this ?l_rtsPlayerLayerInterface)
+    (jm_initVisibility_1__hO__xRTSPlayerLayerInterface ?this ?l_rtsPlayerLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -223,7 +223,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_buildingDirection (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (GeographicMapDirectionUtil__s_getInstance_0) ?l_geographicMapCellPosition ?l_cellPosition))
+    (bind ?l_buildingDirection (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (GeographicMapDirectionUtil__s_getInstance_0) ?l_geographicMapCellPosition ?l_cellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -377,7 +377,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_update_1__hO (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase ?this) ?l_geographicMapInterface)
+    (jm_update_1__hO__xBasicGeographicMap (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase ?this) ?l_geographicMapInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

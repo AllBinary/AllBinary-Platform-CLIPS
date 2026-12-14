@@ -48,7 +48,7 @@
 (deffunction MultitouchReleaseHelper__m_release_2__pOI (?this ?p_touchButtonInput ?p_deviceId)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
     (bind ?l_deviceId ?p_deviceId)
-    (bind ?l_cancelTouchButtonInput (jm_getCancel_1__hO (CancelTouchButtonInputFactory__s_getInstance_0) ?l_touchButtonInput))
+    (bind ?l_cancelTouchButtonInput (jm_getCancel_1__hO__xTouchButtonInput (CancelTouchButtonInputFactory__s_getInstance_0) ?l_touchButtonInput))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -73,11 +73,11 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_gameKeyEvent)
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_deviceId) ?l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_deviceId) ?l_gameKeyEvent)
             (if (<> ?*jexc* 0) then
                 (break)
             )

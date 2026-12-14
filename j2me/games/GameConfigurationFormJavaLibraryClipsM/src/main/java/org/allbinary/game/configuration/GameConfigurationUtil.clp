@@ -87,7 +87,7 @@
 (deffunction GameConfigurationUtil__m_change_2__pOO (?this ?p_gameOptionsForm ?p_gauge)
     (bind ?l_gameOptionsForm ?p_gameOptionsForm)
     (bind ?l_gauge ?p_gauge)
-    (jm_update_1__hO ?this ?l_gauge)
+    (jm_update_1__hO__xGameConfigurationGauge ?this ?l_gauge)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -99,7 +99,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_updateChallange_2__hOO ?this ?l_gameOptionsForm ?l_gameConfiguration)
+    (jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration ?this ?l_gameOptionsForm ?l_gameConfiguration)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -155,7 +155,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setValue_1__hO ?l_gameConfiguration ?l_value)
+    (jm_setValue_1__hO__xInteger ?l_gameConfiguration ?l_value)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -242,12 +242,12 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N79827 TRUE)
+        (bind ?jfirst_N81035 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N79827) then
+            (if (not ?jfirst_N81035) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N79827 FALSE)
+            (bind ?jfirst_N81035 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

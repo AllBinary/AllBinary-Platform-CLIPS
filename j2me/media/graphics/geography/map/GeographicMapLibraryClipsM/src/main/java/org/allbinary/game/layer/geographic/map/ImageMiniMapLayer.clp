@@ -76,7 +76,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paintDots_1__hO ?this ?l_graphics)
+    (jm_paintDots_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -73,7 +73,7 @@
 )
 (deffunction ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO (?this ?p_hashtable)
     (bind ?l_hashtable ?p_hashtable)
-    (bind ?l_typeInteger (jm_get_1__hO ?l_hashtable (BasicAI__sget_ID)))
+    (bind ?l_typeInteger (jm_get_1__hO__xAny ?l_hashtable (BasicAI__sget_ID)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -90,7 +90,7 @@
 )
 (deffunction ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO (?this ?p_artificialIntelligenceInterfaceFactoryInterface)
     (bind ?l_artificialIntelligenceInterfaceFactoryInterface ?p_artificialIntelligenceInterfaceFactoryInterface)
-    (jm_add_1__hO (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list ?this) ?l_artificialIntelligenceInterfaceFactoryInterface)
+    (jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list ?this) ?l_artificialIntelligenceInterfaceFactoryInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

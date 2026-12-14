@@ -63,11 +63,11 @@
 )
 (deffunction GameInput__m_add_1__pO (?this ?p_gameKeyEvent)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (if (and (<> (GameInput__uget_isRemoveDuplicateKeyPresses ?this) 0) (<> (jm_contains_1__hO (GameInput__uget_gameKeyEventList ?this) ?l_gameKeyEvent) 0)) then
+    (if (and (<> (GameInput__uget_isRemoveDuplicateKeyPresses ?this) 0) (<> (jm_contains_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList ?this) ?l_gameKeyEvent) 0)) then
         (return 0)
     )
     (if (<> ?l_gameKeyEvent 0) then
-        (jm_add_1__hO (GameInput__uget_gameKeyEventList ?this) ?l_gameKeyEvent)
+        (jm_add_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList ?this) ?l_gameKeyEvent)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -81,7 +81,7 @@
 )
 (deffunction GameInput__m_addForRemoval_1__pO (?this ?p_gameKeyEvent)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (jm_add_1__hO (GameInput__uget_removalGameKeyEventList ?this) ?l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList ?this) ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -89,7 +89,7 @@
 )
 (deffunction GameInput__m_isForRemoval_1__pO (?this ?p_gameKeyEvent)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (return (jm_contains_1__hO (GameInput__uget_removalGameKeyEventList ?this) ?l_gameKeyEvent))
+    (return (jm_contains_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList ?this) ?l_gameKeyEvent))
     (return 0)
 )
 (deffunction GameInput__m_clear_0 (?this)

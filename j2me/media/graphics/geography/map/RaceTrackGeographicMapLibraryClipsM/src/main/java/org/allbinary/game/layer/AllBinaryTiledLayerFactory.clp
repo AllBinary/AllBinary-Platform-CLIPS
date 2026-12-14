@@ -47,7 +47,7 @@
     (bind ?l_raceTrackInfo ?p_raceTrackInfo)
     (bind ?l_raceTrackData ?p_raceTrackData)
     (bind ?l_allbinaryTiledLayer 0)
-    (bind ?l_tiledLayer (jm_getInstance_1__hO (TiledLayerFactory__new_0) ?l_raceTrackData))
+    (bind ?l_tiledLayer (jm_getInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0) ?l_raceTrackData))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -68,7 +68,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_tiledLayer (jm_getMiniInstance_1__hO (TiledLayerFactory__new_0) ?l_raceTrackData))
+    (bind ?l_tiledLayer (jm_getMiniInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0) ?l_raceTrackData))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

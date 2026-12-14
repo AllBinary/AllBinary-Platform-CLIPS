@@ -96,12 +96,12 @@
     (bind ?l_increment (jidiv ?l_reducedWidth (ji (- (StraightMultiProjectileWeaponPart__uget_total ?this) 1))))
     (bind ?l_next (ji (- 0 ?l_halfWidth)))
     (bind ?l_index 0)
-    (bind ?jfirst_N74354 TRUE)
+    (bind ?jfirst_N74369 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74354) then
+        (if (not ?jfirst_N74369) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74354 FALSE)
+        (bind ?jfirst_N74369 FALSE)
         (if (not (< ?l_index (StraightMultiProjectileWeaponPart__uget_total ?this))) then
             (break)
         )
@@ -115,7 +115,7 @@
             (break)
         )
         (bind ?l_beamY (ji (- 0 (ji (jldiv ?l_cosine (jgetf_SCALE (StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable ?this)))))))
-        (bind ?l_weaponLayer (jm_getInstanceWeaponLayer_8__hOIIIIIOO (StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool ?this) ?l_sourceLayerInterface (ji (+ ?l_x ?l_beamX)) (ji (+ ?l_y ?l_beamY)) 0 ?l_angle ?l_otherAngle ?l_weaponProperties ?l_scoreableInterface))
+        (bind ?l_weaponLayer (jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface (StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool ?this) ?l_sourceLayerInterface (ji (+ ?l_x ?l_beamX)) (ji (+ ?l_y ?l_beamY)) 0 ?l_angle ?l_otherAngle ?l_weaponProperties ?l_scoreableInterface))
         (if (<> ?*jexc* 0) then
             (break)
         )

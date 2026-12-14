@@ -63,7 +63,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_techEventListenerInterface ?l_eventListenerInterface)
-    (jm_onTechEvent_1__hO ?l_techEventListenerInterface ?l_eventObject)
+    (jm_onTechEvent_1__hO__xAllBinaryEventObject ?l_techEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

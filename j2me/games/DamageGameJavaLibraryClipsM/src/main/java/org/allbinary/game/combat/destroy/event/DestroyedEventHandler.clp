@@ -67,8 +67,8 @@
 )
 (deffunction DestroyedEventHandler__m_addListener_1__pO (?this ?p_collidableDestroyableDamageableLayer)
     (bind ?l_collidableDestroyableDamageableLayer ?p_collidableDestroyableDamageableLayer)
-    (if (= (jm_contains_1__hO (DestroyedEventHandler__uget_list ?this) ?l_collidableDestroyableDamageableLayer) 0) then
-        (jm_add_1__hO (DestroyedEventHandler__uget_list ?this) ?l_collidableDestroyableDamageableLayer)
+    (if (= (jm_contains_1__hO__xCollidableDestroyableDamageableLayer (DestroyedEventHandler__uget_list ?this) ?l_collidableDestroyableDamageableLayer) 0) then
+        (jm_add_1__hO__xCollidableDestroyableDamageableLayer (DestroyedEventHandler__uget_list ?this) ?l_collidableDestroyableDamageableLayer)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -88,11 +88,11 @@
 )
 (deffunction DestroyedEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (DestroyedEventHandler__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (DestroyedEventHandler__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -101,9 +101,9 @@
 (deffunction DestroyedEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (DestroyedEventHandler__uget_list ?this)))
-    (bind ?jfirst_N74330 TRUE)
+    (bind ?jfirst_N74345 TRUE)
     (while TRUE do
-        (bind ?jfirst_N74330 FALSE)
+        (bind ?jfirst_N74345 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -112,7 +112,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onDestroyed_1__hO ?l_collidableDestroyableDamageableLayer ?l_eventObject)
+            (jm_onDestroyed_1__hO__xDestroyedEvent ?l_collidableDestroyableDamageableLayer ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -133,7 +133,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_fireEvent_1__hO ?this ?l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ?this ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -143,7 +143,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_destroyedEventListenerInterface ?l_eventListenerInterface)
-    (jm_onDestroyed_1__hO ?l_destroyedEventListenerInterface ?l_eventObject)
+    (jm_onDestroyed_1__hO__xDestroyedEvent ?l_destroyedEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

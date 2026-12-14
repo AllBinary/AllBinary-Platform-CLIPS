@@ -57,7 +57,7 @@
     (if (> ?l_size 0) then
         (return (jm_removeAt_1__hI (BasicArrayListResetablePool__uget_buffers ?this) (ji (- ?l_size 1))))
     else
-        (return (jm_getInstance_1__hO (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface ?this) ?l_key))
+        (return (jm_getInstance_1__hO__xAny (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface ?this) ?l_key))
     )
     (return 0)
 )

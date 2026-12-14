@@ -65,7 +65,7 @@
 )
 (deffunction PathFindingThreadPool__m_runTaskWithPriority_1__pO (?this ?p_task)
     (bind ?l_task ?p_task)
-    (ThreadPool__m_runTaskWithPriority_1__hO ?this ?l_task)
+    (ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable ?this ?l_task)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -73,7 +73,7 @@
 )
 (deffunction PathFindingThreadPool__m_runTask_1__pO (?this ?p_task)
     (bind ?l_task ?p_task)
-    (ThreadPool__m_runTask_1__hO ?this ?l_task)
+    (ThreadPool__m_runTask_1__hO__xRunnable ?this ?l_task)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

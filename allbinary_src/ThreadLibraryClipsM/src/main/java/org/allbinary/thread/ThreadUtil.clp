@@ -79,7 +79,7 @@
 )
 (deffunction ThreadUtil__m_join_1__pO (?this ?p_thread)
     (bind ?l_thread ?p_thread)
-    (if (<> (jm_isRunning_1__hO (ThreadUtil__s_getInstance_0) ?l_thread) 0) then
+    (if (<> (jm_isRunning_1__hO__xThread (ThreadUtil__s_getInstance_0) ?l_thread) 0) then
         (jm_putF_3__hSOS (ThreadUtil__uget_logUtil ?this) (jr_str "Waiting for Thread To Join/End") ?this (ThreadUtil__uget_JOIN ?this))
         (if (<> ?*jexc* 0) then
             (return 0)

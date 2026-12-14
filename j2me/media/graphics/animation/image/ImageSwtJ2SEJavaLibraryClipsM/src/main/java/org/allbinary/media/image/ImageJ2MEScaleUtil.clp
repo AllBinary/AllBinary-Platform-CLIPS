@@ -69,9 +69,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen ?l_images))
-    (bind ?jfirst_N71406 TRUE)
+    (bind ?jfirst_N71433 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71406 FALSE)
+        (bind ?jfirst_N71433 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -90,7 +90,7 @@
     (bind ?l_image ?p_image)
     (bind ?l_width ?p_width)
     (bind ?l_height ?p_height)
-    (bind ?l_scaledImage (jm_createImageWH_4__hOIIZ (ImageCopyUtil__s_getInstance_0) ?l_image ?l_width ?l_height 1))
+    (bind ?l_scaledImage (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (ImageCopyUtil__s_getInstance_0) ?l_image ?l_width ?l_height 1))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

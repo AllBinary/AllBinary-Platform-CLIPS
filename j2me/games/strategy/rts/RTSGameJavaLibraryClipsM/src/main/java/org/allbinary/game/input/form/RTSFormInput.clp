@@ -61,12 +61,12 @@
     (RTSFormInput__initFields ?this)
     (bind ?l_size (jr_alen (RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N83598 TRUE)
+    (bind ?jfirst_N84405 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83598) then
+        (if (not ?jfirst_N84405) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N83598 FALSE)
+        (bind ?jfirst_N84405 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -109,7 +109,7 @@
     (bind ?l_rtsPlayerLayerInterface ?p_rtsPlayerLayerInterface)
     (bind ?l_layerManager ?p_layerManager)
     (bind ?l_point ?p_point)
-    (bind ?l_index (jm_getIndexAt_2__hOO ?this ?l_rtsPlayerLayerInterface ?l_point))
+    (bind ?l_index (jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint ?this ?l_rtsPlayerLayerInterface ?l_point))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -127,7 +127,7 @@
     (if (= ?l_item 0) then
         (return 0)
     )
-    (jm_processGameSpecific_5__hOOOOI ?this ?l_associatedRtsLayer ?l_rtsPlayerLayerInterface ?l_layerManager ?l_item ?l_index)
+    (jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ?this ?l_associatedRtsLayer ?l_rtsPlayerLayerInterface ?l_layerManager ?l_item ?l_index)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -135,7 +135,7 @@
 )
 (deffunction RTSFormInput__m_process_1__pO (?this ?p_layerManager)
     (bind ?l_layerManager ?p_layerManager)
-    (jm_setAllBinaryGameLayerManager_1__hO ?this ?l_layerManager)
+    (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ?this ?l_layerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -154,7 +154,7 @@
     (bind ?l_rtsPlayerLayerInterface ?p_rtsPlayerLayerInterface)
     (bind ?l_layerManager ?p_layerManager)
     (bind ?l_point ?p_point)
-    (bind ?l_index (jm_getIndexAt_2__hOO ?this ?l_rtsPlayerLayerInterface ?l_point))
+    (bind ?l_index (jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint ?this ?l_rtsPlayerLayerInterface ?l_point))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -172,7 +172,7 @@
     (if (= ?l_item 0) then
         (return 0)
     )
-    (jm_processStickyGameSpecific_5__hOOOOI ?this ?l_associatedRtsLayer ?l_rtsPlayerLayerInterface ?l_layerManager ?l_item ?l_index)
+    (jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ?this ?l_associatedRtsLayer ?l_rtsPlayerLayerInterface ?l_layerManager ?l_item ?l_index)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -190,7 +190,7 @@
 (deffunction RTSFormInput__m_getItemAt_2__pOO (?this ?p_rtsPlayerLayerInterface ?p_point)
     (bind ?l_rtsPlayerLayerInterface ?p_rtsPlayerLayerInterface)
     (bind ?l_point ?p_point)
-    (jm_putF_3__hSOS (RTSFormInput__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Point: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_point))) ?this (jr_str "getItemAt"))
+    (jm_putF_3__hSOS (RTSFormInput__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Point: ")) (jm_toString_1__hO__xGPoint (StringUtil__s_getInstance_0) ?l_point))) ?this (jr_str "getItemAt"))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -198,13 +198,13 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (jm_getSelectedItem_1__hO ?l_scrollSelectionForm ?l_point))
+    (return (jm_getSelectedItem_1__hO__xGPoint ?l_scrollSelectionForm ?l_point))
     (return 0)
 )
 (deffunction RTSFormInput__m_getIndexAt_2__pOO (?this ?p_rtsPlayerLayerInterface ?p_point)
     (bind ?l_rtsPlayerLayerInterface ?p_rtsPlayerLayerInterface)
     (bind ?l_point ?p_point)
-    (jm_putF_3__hSOS (RTSFormInput__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Point: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_point))) ?this (jr_str "getItemAt"))
+    (jm_putF_3__hSOS (RTSFormInput__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Point: ")) (jm_toString_1__hO__xGPoint (StringUtil__s_getInstance_0) ?l_point))) ?this (jr_str "getItemAt"))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -212,7 +212,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (jm_getSelectedIndexForPoint_1__hO ?l_scrollSelectionForm ?l_point))
+    (return (jm_getSelectedIndexForPoint_1__hO__xGPoint ?l_scrollSelectionForm ?l_point))
     (return 0)
 )
 (deffunction RTSFormInput__m_getInstance_3__pOOO (?this ?p_layerManager ?p_aItem ?p_geographicMapCellPosition)

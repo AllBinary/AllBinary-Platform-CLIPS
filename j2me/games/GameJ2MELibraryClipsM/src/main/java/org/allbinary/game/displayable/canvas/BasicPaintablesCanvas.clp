@@ -56,7 +56,7 @@
 )
 (deffunction BasicPaintablesCanvas__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (BasicPaintablesCanvas__uget_colorFillPaintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (BasicPaintablesCanvas__uget_colorFillPaintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -65,16 +65,16 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (BasicPaintablesCanvas__uget_paintableArray ?this)) 1)))
-    (bind ?jfirst_N78999 TRUE)
+    (bind ?jfirst_N79104 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N78999) then
+        (if (not ?jfirst_N79104) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N78999 FALSE)
+        (bind ?jfirst_N79104 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_paint_1__hO (jr_aget (BasicPaintablesCanvas__uget_paintableArray ?this) ?l_index) ?l_graphics)
+        (jm_paint_1__hO__xGraphics (jr_aget (BasicPaintablesCanvas__uget_paintableArray ?this) ?l_index) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -82,7 +82,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (GameCommandCanvas__m_paint_1__hO ?this ?l_graphics)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

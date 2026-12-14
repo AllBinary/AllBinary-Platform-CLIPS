@@ -63,7 +63,7 @@
     )
     (while TRUE do
         (while TRUE do
-            (Security__s_addProvider_1__hO (BouncyCastleProvider__new_0))
+            (Security__s_addProvider_1__hO__xBouncyCastleProvider (BouncyCastleProvider__new_0))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -92,7 +92,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_secretKey (jm_generateSecret_1__hO ?l_keyFactory ?l_keySpec))
+        (bind ?l_secretKey (jm_generateSecret_1__hO__xKeySpec ?l_keyFactory ?l_keySpec))
         (if (<> ?*jexc* 0) then
             (break)
         )

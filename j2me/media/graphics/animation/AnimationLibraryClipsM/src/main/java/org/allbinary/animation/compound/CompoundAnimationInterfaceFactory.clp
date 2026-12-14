@@ -104,7 +104,7 @@
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (jm_setInitialScale_1__hO (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP ?this) ?l_index) ?l_scaleProperties)
+        (jm_setInitialScale_1__hO__xScaleProperties (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP ?this) ?l_index) ?l_scaleProperties)
         (if (<> ?*jexc* 0) then
             (break)
         )

@@ -81,7 +81,7 @@
             (return 0)
         )
         (if (= ?l_hasSolidBlock 0) then
-            (jm_process_2__hOI (GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ?this) ?l_velocityProperties (jgetf_GAME_GRAVITY_VELOCITY (GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ?this)))
+            (jm_process_2__hOI__xVelocityProperties_int (GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ?this) ?l_velocityProperties (jgetf_GAME_GRAVITY_VELOCITY (GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ?this)))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )

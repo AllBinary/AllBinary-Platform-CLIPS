@@ -96,7 +96,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_key (GameKeyEventUtil__s_getKey_1__hO ?l_anyType))
+        (bind ?l_key (GameKeyEventUtil__s_getKey_1__hO__xAny ?l_anyType))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -124,7 +124,7 @@
                         (if (<> ?*jexc* 0) then
                             (break)
                         )
-                        (jm_processThread_1__hO (ThreadObjectUtil__s_getInstance_0) (MapSelectionGameInputProcessor__uget_abRunnable ?this))
+                        (jm_processThread_1__hO__xABRunnable (ThreadObjectUtil__s_getInstance_0) (MapSelectionGameInputProcessor__uget_abRunnable ?this))
                         (if (<> ?*jexc* 0) then
                             (break)
                         )
@@ -163,7 +163,7 @@
     (return (MapSelectionGameInputProcessor__uget_playerGameInput ?this))
     (return 0)
 )
-; jclass MapSelectionRunnable extends Processor
+; jclass MapSelectionRunnable extends ABRunnable
 ; jfield MapSelectionRunnable jouter inputProcessor
 ; jouter MapSelectionRunnable MapSelectionGameInputProcessor
 (defglobal ?*MapSelectionRunnable__sinit* = 0)
@@ -172,32 +172,33 @@
         (return 0)
     )
     (bind ?*MapSelectionRunnable__sinit* 1)
-    (Processor__clinit)
+    (ABRunnable__clinit)
     (return 0)
 )
 (deffunction MapSelectionRunnable__initFields (?this)
     (return 0)
 )
-(deffunction MapSelectionGameInputProcessor__init_1 (?this ?p_inputProcessor)
+(deffunction MapSelectionRunnable__init_2 (?this ?p_jouter ?p_inputProcessor)
+    (MapSelectionRunnable__uset_jouter ?this ?p_jouter)
     (bind ?l_inputProcessor ?p_inputProcessor)
-    (Processor__init_0 ?this)
+    (ABRunnable__init_0 ?this)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (MapSelectionGameInputProcessor__initFields ?this)
-    (MapSelectionGameInputProcessor__uset_inputProcessor ?this ?l_inputProcessor)
+    (MapSelectionRunnable__initFields ?this)
+    (MapSelectionRunnable__uset_inputProcessor ?this ?l_inputProcessor)
     (return 0)
 )
-(deffunction MapSelectionGameInputProcessor__new_1 (?p_inputProcessor)
-    (MapSelectionGameInputProcessor__clinit)
-    (bind ?this (jnew ?*jcid_MapSelectionGameInputProcessor* ?*jsize_MapSelectionGameInputProcessor*))
-    (MapSelectionGameInputProcessor__init_1 ?this ?p_inputProcessor)
+(deffunction MapSelectionRunnable__new_2 (?p_jouter ?p_inputProcessor)
+    (MapSelectionRunnable__clinit)
+    (bind ?this (jnew ?*jcid_MapSelectionRunnable* ?*jsize_MapSelectionRunnable*))
+    (MapSelectionRunnable__init_2 ?this ?p_jouter ?p_inputProcessor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (return ?this)
 )
-(deffunction MapSelectionGameInputProcessor__m_run_0 (?this)
+(deffunction MapSelectionRunnable__m_run_0 (?this)
     (while TRUE do
         (jm_setRunning_1__hZ ?this 1)
         (if (<> ?*jexc* 0) then
@@ -207,23 +208,23 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_track (ji (+ (jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionGameInputProcessor__uget_inputProcessor ?this)))) 1)))
+        (bind ?l_track (ji (+ (jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionRunnable__uget_inputProcessor ?this)))) 1)))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_wave (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionGameInputProcessor__uget_inputProcessor ?this)) ?l_track))
+        (bind ?l_wave (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionRunnable__uget_inputProcessor ?this)) ?l_track))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor ?this)))) ?l_wave)
+        (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor ?this)))) ?l_wave)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor ?this)) 0)
+        (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor ?this)) 0)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (MapSelectionGameInputProcessor__uget_inputProcessor ?this)))
+        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (MapSelectionRunnable__uget_inputProcessor ?this)))
         (if (<> ?*jexc* 0) then
             (break)
         )

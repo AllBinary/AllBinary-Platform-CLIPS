@@ -52,7 +52,7 @@
 )
 (deffunction GameCanvasPaintHelper__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_draw_1__hO (GameCanvasPaintHelper__uget_gameCanvas ?this) ?l_graphics)
+    (jm_draw_1__hO__xGraphics (GameCanvasPaintHelper__uget_gameCanvas ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

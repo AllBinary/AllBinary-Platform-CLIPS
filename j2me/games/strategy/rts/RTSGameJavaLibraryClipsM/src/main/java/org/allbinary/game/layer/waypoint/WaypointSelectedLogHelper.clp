@@ -158,7 +158,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_list))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xBasicArrayList (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_list))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -241,7 +241,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_list))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xBasicArrayList (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_list))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -282,7 +282,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_pathsList))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xBasicArrayList (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_pathsList))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -322,7 +322,7 @@
     (bind ?l_existingCurrentPathGeographicMapCellPosition ?p_existingCurrentPathGeographicMapCellPosition)
     (bind ?l_currentPathGeographicMapCellPosition ?p_currentPathGeographicMapCellPosition)
     (if (= ?l_existingCurrentPathGeographicMapCellPosition 0) then
-        (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 ?l_associatedAdvancedRTSGameLayer)) (jr_str " currentPathGeographicMapCellPosition: ")) (jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_currentPathGeographicMapCellPosition))) ?this (jr_str "setCurrentPathGeographicMapCellPosition"))
+        (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 ?l_associatedAdvancedRTSGameLayer)) (jr_str " currentPathGeographicMapCellPosition: ")) (jm_toString_1__hO__xGeographicMapCellPosition (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_currentPathGeographicMapCellPosition))) ?this (jr_str "setCurrentPathGeographicMapCellPosition"))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -334,7 +334,7 @@
     (bind ?l_existingNextUnvisitedPathGeographicMapCellPosition ?p_existingNextUnvisitedPathGeographicMapCellPosition)
     (bind ?l_nextUnvisitedPathGeographicMapCellPosition ?p_nextUnvisitedPathGeographicMapCellPosition)
     (if (<> ?l_existingNextUnvisitedPathGeographicMapCellPosition ?l_nextUnvisitedPathGeographicMapCellPosition) then
-        (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 ?l_associatedAdvancedRTSGameLayer)) (jr_str " nextUnvisitedPathGeographicMapCellPosition: ")) (jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_nextUnvisitedPathGeographicMapCellPosition))) ?this (jr_str "setNextUnvisitedPathGeographicMapCellPosition"))
+        (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 ?l_associatedAdvancedRTSGameLayer)) (jr_str " nextUnvisitedPathGeographicMapCellPosition: ")) (jm_toString_1__hO__xGeographicMapCellPosition (WaypointSelectedLogHelper__uget_stringUtil ?this) ?l_nextUnvisitedPathGeographicMapCellPosition))) ?this (jr_str "setNextUnvisitedPathGeographicMapCellPosition"))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

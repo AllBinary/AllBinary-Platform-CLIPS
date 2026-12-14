@@ -69,8 +69,8 @@
 (deffunction PlayerQueue__m_add_1__pO (?this ?p_sound)
     (bind ?l_sound ?p_sound)
     (while TRUE do
-        (if (= (jm_contains_1__hO (PlayerQueue__uget_list ?this) ?l_sound) 0) then
-            (jm_add_1__hO (PlayerQueue__uget_list ?this) ?l_sound)
+        (if (= (jm_contains_1__hO__xSound (PlayerQueue__uget_list ?this) ?l_sound) 0) then
+            (jm_add_1__hO__xSound (PlayerQueue__uget_list ?this) ?l_sound)
             (if (<> ?*jexc* 0) then
                 (break)
             )

@@ -67,12 +67,12 @@
 (deffunction WaypointEventHandlerFactory__s_removeAll_0 ()
     (WaypointEventHandlerFactory__clinit)
     (bind ?l_index (ji (- (jr_alen (WaypointEventHandlerFactory__sget_eventHandlerArray)) 1)))
-    (bind ?jfirst_N67895 TRUE)
+    (bind ?jfirst_N69105 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67895) then
+        (if (not ?jfirst_N69105) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67895 FALSE)
+        (bind ?jfirst_N69105 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

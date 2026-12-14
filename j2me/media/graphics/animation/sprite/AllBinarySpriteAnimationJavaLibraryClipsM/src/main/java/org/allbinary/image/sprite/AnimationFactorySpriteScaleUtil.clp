@@ -96,16 +96,16 @@
         (bind ?l_scaleX (jd2f (/ (jd2f (float ?l_scaleWidth)) (jd2f (float ?l_width)))))
         (bind ?l_scaleY (jd2f (/ (jd2f (float ?l_scaleHeight)) (jd2f (float ?l_height)))))
         (if (or (and (= ?l_scaleX 1.0) (= ?l_scaleY 1.0)) (or (= ?l_scaleX 0.0) (= ?l_scaleY 0.0))) then
-            (bind ?l_scaledImage (jm_addImage_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLUtil ?this) ?l_image))
+            (bind ?l_scaledImage (jm_addImage_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLUtil ?this) ?l_image))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (bind ?l_sprite (jm_createSprite_3__hOII ?l_spriteFactory ?l_scaledImage ?l_width ?l_height))
+            (bind ?l_sprite (jm_createSprite_3__hOII__xImage_int_int ?l_spriteFactory ?l_scaledImage ?l_width ?l_height))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
         else
-            (if (<> (jm_isCustomScaling_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil ?this) ?l_image) 0) then
+            (if (<> (jm_isCustomScaling_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil ?this) ?l_image) 0) then
                 (bind ?l_width2 (jm_round_1__hD (AnimationFactorySpriteScaleUtil__uget_j2seMath ?this) (jd2f (- (jd2f (float ?l_scaleWidth)) 0.5))))
                 (if (<> ?*jexc* 0) then
                     (return 0)
@@ -131,17 +131,17 @@
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (bind ?l_sprite (jm_createSprite_3__hOII ?l_spriteFactory ?l_scaledImage (jr_d2i (jd2f (* (jd2f (float ?l_width)) ?l_scaleX))) (jr_d2i (jd2f (* (jd2f (float ?l_height)) ?l_scaleY)))))
+            (bind ?l_sprite (jm_createSprite_3__hOII__xImage_int_int ?l_spriteFactory ?l_scaledImage (jr_d2i (jd2f (* (jd2f (float ?l_width)) ?l_scaleX))) (jr_d2i (jd2f (* (jd2f (float ?l_height)) ?l_scaleY)))))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
         )
     else
-        (bind ?l_scaledImage (jm_addImage_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLUtil ?this) ?l_image))
+        (bind ?l_scaledImage (jm_addImage_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLUtil ?this) ?l_image))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (bind ?l_sprite (jm_createSprite_3__hOII ?l_spriteFactory ?l_scaledImage ?l_width ?l_height))
+        (bind ?l_sprite (jm_createSprite_3__hOII__xImage_int_int ?l_spriteFactory ?l_scaledImage ?l_width ?l_height))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

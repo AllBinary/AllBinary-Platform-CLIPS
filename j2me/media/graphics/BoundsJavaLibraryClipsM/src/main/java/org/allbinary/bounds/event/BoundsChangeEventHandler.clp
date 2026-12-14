@@ -64,7 +64,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_boundsChangeEventListener ?l_eventListenerInterface)
-    (jm_onBoundsChangeEvent_1__hO ?l_boundsChangeEventListener ?l_eventObject)
+    (jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent ?l_boundsChangeEventListener ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

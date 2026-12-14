@@ -130,7 +130,7 @@
             )
         )
     )
-    (return (jm_getStringForFeature_1__hO ?this ?l_graphicsFeature))
+    (return (jm_getStringForFeature_1__hO__xGraphicsFeature ?this ?l_graphicsFeature))
     (return 0)
 )
 (deffunction GameGraphicsResourceUtil__m_getStringForFeature_1__pO (?this ?p_graphicsFeature)

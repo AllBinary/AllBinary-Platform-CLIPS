@@ -54,7 +54,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_process_2__hOO ?l_analogLocationInputProcessor ?l_allbinaryLayerManager ?l_analogLocationInput)
+    (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput ?l_analogLocationInputProcessor ?l_allbinaryLayerManager ?l_analogLocationInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

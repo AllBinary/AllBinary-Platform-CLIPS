@@ -68,7 +68,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (NumberStringHud__m_updateMeasurement_1__hO ?this ?l_graphics)
+    (NumberStringHud__m_updateMeasurement_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

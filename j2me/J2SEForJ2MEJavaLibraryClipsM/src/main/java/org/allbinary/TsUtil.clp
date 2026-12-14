@@ -115,7 +115,7 @@
 (deffunction TsUtil__m_equalsNotstring_2__pOO (?this ?p_anyType ?p_object2)
     (bind ?l_anyType ?p_anyType)
     (bind ?l_object2 ?p_object2)
-    (return (jm_equals_1__hO ?l_anyType ?l_object2))
+    (return (jm_equals_1__hO__xAny ?l_anyType ?l_object2))
     (return 0)
 )
 (deffunction TsUtil__m_getClassClassLoader_1__pO (?this ?p_anyType)

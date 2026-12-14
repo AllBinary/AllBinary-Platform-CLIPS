@@ -87,7 +87,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_framePoints (jm_toFrameArrayFromPointBasicArrayList_1__hO ?this ?l_nextBasicArrayList))
+        (bind ?l_framePoints (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList ?this ?l_nextBasicArrayList))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -146,7 +146,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_framePoints (jm_toFrameArrayFromPointBasicArrayList_1__hO ?this ?l_nextBasicArrayList))
+        (bind ?l_framePoints (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList ?this ?l_nextBasicArrayList))
         (if (<> ?*jexc* 0) then
             (break)
         )

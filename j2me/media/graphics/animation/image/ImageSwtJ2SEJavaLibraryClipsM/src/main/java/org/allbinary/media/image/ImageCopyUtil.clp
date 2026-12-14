@@ -115,7 +115,7 @@
         )
         (return ?l_image)
     else
-        (return (jm_createImage_1__hO ?this ?l_originalImage))
+        (return (jm_createImage_1__hO__xImage ?this ?l_originalImage))
     )
     (return 0)
 )
@@ -131,11 +131,11 @@
     (bind ?l_originalImage2 ?l_originalImage)
     (if (<> (jm_isFeature_1__hU (ImageCopyUtil__uget_features ?this) (jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory ?this))) 0) then
         (if (>= (jm_getType_0 ?l_originalImage) (OpenGLESImage__sget_TYPE)) then
-            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ?l_originalImage))
+            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ?l_originalImage))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (bind ?l_originalImage2 (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO ?l_openGLESImage))
+            (bind ?l_originalImage2 (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage ?l_openGLESImage))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -177,14 +177,14 @@
     )
     (if (<> (jm_isFeature_1__hU (ImageCopyUtil__uget_features ?this) (jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory ?this))) 0) then
         (if (<> (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO (ImageCopyUtil__uget_openGLESImageExclusionUtil ?this) ?l_originalImage) 0) then
-            (return (jm_createImage2_4__hOIIZ ?this ?l_originalImage ?l_width ?l_height ?l_mutable))
+            (return (jm_createImage2_4__hOIIZ__xImage_int_int_boolean ?this ?l_originalImage ?l_width ?l_height ?l_mutable))
         )
         (if (>= (jm_getType_0 ?l_originalImage) (OpenGLESImage__sget_TYPE)) then
-            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ?l_originalImage))
+            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ?l_originalImage))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (bind ?l_originalImage2 (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO ?l_openGLESImage))
+            (bind ?l_originalImage2 (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage ?l_openGLESImage))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -202,7 +202,7 @@
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (bind ?l_image (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO ?l_imageData)))
+            (bind ?l_image (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData ?l_imageData)))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -224,7 +224,7 @@
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
-                (bind ?l_image (SwtImmutableImage__new_2 (jm_getName_0 ?l_originalImage) (SwtDeviceComponent__s_createImage_1__hO ?l_imageData)))
+                (bind ?l_image (SwtImmutableImage__new_2 (jm_getName_0 ?l_originalImage) (SwtDeviceComponent__s_createImage_1__hO__xImageData ?l_imageData)))
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
@@ -272,7 +272,7 @@
             (return 0)
         )
         (if (>= (jm_getType_0 ?l_originalImage) (OpenGLESImage__sget_TYPE)) then
-            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ?l_originalImage))
+            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ?l_originalImage))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -295,7 +295,7 @@
                 (jsetf_scaleX2 ?l_openGLESImageProperties (jd2f (+ (jgetf_scaleX2 ?l_openGLESImageProperties) (jd2f (/ 1.0 (jd2f (float ?l_openGLWidth)))))))
                 (jsetf_scaleY2 ?l_openGLESImageProperties (jd2f (+ (jgetf_scaleY2 ?l_openGLESImageProperties) (jd2f (/ 1.0 (jd2f (float ?l_openGLHeight)))))))
             )
-            (bind ?l_image (SwtOpenGLESImageBridge__s_asImage_1__hO ?l_openGLESImage))
+            (bind ?l_image (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage ?l_openGLESImage))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -352,7 +352,7 @@
                     (jsetf_scaleY ?l_openGLESImageProperties 1.0)
                 )
             )
-            (bind ?l_image (SwtOpenGLESImageBridge__s_asImage_1__hO ?l_openGLESImage))
+            (bind ?l_image (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage ?l_openGLESImage))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -369,7 +369,7 @@
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
-                (bind ?l_image (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO ?l_imageData)))
+                (bind ?l_image (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData ?l_imageData)))
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
@@ -390,7 +390,7 @@
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
-                (bind ?l_image (SwtImmutableImage__new_2 (jm_getName_0 ?l_originalImage) (SwtDeviceComponent__s_createImage_1__hO ?l_imageData)))
+                (bind ?l_image (SwtImmutableImage__new_2 (jm_getName_0 ?l_originalImage) (SwtDeviceComponent__s_createImage_1__hO__xImageData ?l_imageData)))
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
@@ -436,7 +436,7 @@
             (bind ?l_newHeight ?l_newWidth)
         )
     )
-    (bind ?l_image (jm_createImageWH_4__hOIIZ ?this ?l_originalImage ?l_newWidth ?l_newHeight 1))
+    (bind ?l_image (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean ?this ?l_originalImage ?l_newWidth ?l_newHeight 1))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -471,12 +471,12 @@
             (return 0)
         )
         (bind ?l_i 0)
-        (bind ?jfirst_N91548 TRUE)
+        (bind ?jfirst_N91888 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N91548) then
+            (if (not ?jfirst_N91888) then
                 (bind ?l_i (ji (+ ?l_i 1)))
             )
-            (bind ?jfirst_N91548 FALSE)
+            (bind ?jfirst_N91888 FALSE)
             (if (not (< ?l_i ?l_height)) then
                 (break)
             )
@@ -489,22 +489,22 @@
             (return 0)
         )
         (bind ?l_index ?l_halfWidthDelta)
-        (bind ?jfirst_N91698 TRUE)
+        (bind ?jfirst_N92038 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N91698) then
+            (if (not ?jfirst_N92038) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N91698 FALSE)
+            (bind ?jfirst_N92038 FALSE)
             (if (not (< ?l_index ?l_width)) then
                 (break)
             )
             (bind ?l_index2 ?l_halfHeightDelta)
-            (bind ?jfirst_N91706 TRUE)
+            (bind ?jfirst_N92046 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N91706) then
+                (if (not ?jfirst_N92046) then
                     (bind ?l_index2 (ji (+ ?l_index2 1)))
                 )
-                (bind ?jfirst_N91706 FALSE)
+                (bind ?jfirst_N92046 FALSE)
                 (if (not (< ?l_index2 ?l_height)) then
                     (break)
                 )
@@ -556,12 +556,12 @@
             (return 0)
         )
         (bind ?l_i 0)
-        (bind ?jfirst_N90394 TRUE)
+        (bind ?jfirst_N90734 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N90394) then
+            (if (not ?jfirst_N90734) then
                 (bind ?l_i (ji (+ ?l_i 1)))
             )
-            (bind ?jfirst_N90394 FALSE)
+            (bind ?jfirst_N90734 FALSE)
             (if (not (< ?l_i ?l_height)) then
                 (break)
             )
@@ -574,22 +574,22 @@
             (return 0)
         )
         (bind ?l_index ?l_halfWidthDelta)
-        (bind ?jfirst_N90544 TRUE)
+        (bind ?jfirst_N90884 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N90544) then
+            (if (not ?jfirst_N90884) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N90544 FALSE)
+            (bind ?jfirst_N90884 FALSE)
             (if (not (< ?l_index ?l_width)) then
                 (break)
             )
             (bind ?l_index2 ?l_halfHeightDelta)
-            (bind ?jfirst_N90552 TRUE)
+            (bind ?jfirst_N90892 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N90552) then
+                (if (not ?jfirst_N90892) then
                     (bind ?l_index2 (ji (+ ?l_index2 1)))
                 )
-                (bind ?jfirst_N90552 FALSE)
+                (bind ?jfirst_N90892 FALSE)
                 (if (not (< ?l_index2 ?l_height)) then
                     (break)
                 )

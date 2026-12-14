@@ -149,7 +149,7 @@
     (bind ?l_anotherTargetDistance ?p_anotherTargetDistance)
     (bind ?l_isShorterThanCurrentTargetDistance ?p_isShorterThanCurrentTargetDistance)
     (bind ?l_isCurrentTargetDestroyed ?p_isCurrentTargetDestroyed)
-    (if (and (<> (jm_isWaypointListEmptyOrOnlyTargets_0 ?l_waypointBehaviorBase) 0) (<> (jm_isInSensorRange_2__hOI ?l_waypointBehaviorBase ?l_layerInterface ?l_anotherTargetDistance) 0)) then
+    (if (and (<> (jm_isWaypointListEmptyOrOnlyTargets_0 ?l_waypointBehaviorBase) 0) (<> (jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int ?l_waypointBehaviorBase ?l_layerInterface ?l_anotherTargetDistance) 0)) then
         (bind ?l_stringBuffer (StringMaker__new_0))
         (if (<> ?*jexc* 0) then
             (return 0)
@@ -490,7 +490,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (Waypoint2SelectedLogHelper__uget_stringUtil ?this) ?l_geographicMapCellPosition))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xGeographicMapCellPosition (Waypoint2SelectedLogHelper__uget_stringUtil ?this) ?l_geographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -676,7 +676,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (Waypoint2SelectedLogHelper__uget_stringUtil ?this) ?l_list))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xBasicArrayList (Waypoint2SelectedLogHelper__uget_stringUtil ?this) ?l_list))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

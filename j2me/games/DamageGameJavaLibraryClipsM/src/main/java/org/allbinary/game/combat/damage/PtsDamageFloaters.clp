@@ -80,12 +80,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (PtsDamageFloaters__uget_lastDamageString ?this)) 1)))
-    (bind ?jfirst_N70656 TRUE)
+    (bind ?jfirst_N70671 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70656) then
+        (if (not ?jfirst_N70671) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N70656 FALSE)
+        (bind ?jfirst_N70671 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -147,12 +147,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (PtsDamageFloaters__uget_lastDamage ?this)) 1)))
-    (bind ?jfirst_N71316 TRUE)
+    (bind ?jfirst_N71331 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71316) then
+        (if (not ?jfirst_N71331) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N71316 FALSE)
+        (bind ?jfirst_N71331 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

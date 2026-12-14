@@ -49,7 +49,7 @@
     (bind ?l_layerInterface ?p_layerInterface)
     (bind ?l_index ?p_index)
     (bind ?l_tickableInterface ?l_layerInterface)
-    (jm_processTick_1__hO ?l_tickableInterface ?l_allBinaryLayerManager)
+    (jm_processTick_1__hO__xAllBinaryLayerManager ?l_tickableInterface ?l_allBinaryLayerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

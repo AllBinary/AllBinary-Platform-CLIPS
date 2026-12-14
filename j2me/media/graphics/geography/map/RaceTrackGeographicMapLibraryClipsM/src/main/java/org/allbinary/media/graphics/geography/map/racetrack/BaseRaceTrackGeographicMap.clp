@@ -149,7 +149,7 @@
 )
 (deffunction BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO (?this ?p_cellPosition)
     (bind ?l_cellPosition ?p_cellPosition)
-    (return (BasicGeographicMap__m_getCellTypeAt_1__hO ?this ?l_cellPosition))
+    (return (BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition ?this ?l_cellPosition))
     (return 0)
 )
 (deffunction BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0 (?this)

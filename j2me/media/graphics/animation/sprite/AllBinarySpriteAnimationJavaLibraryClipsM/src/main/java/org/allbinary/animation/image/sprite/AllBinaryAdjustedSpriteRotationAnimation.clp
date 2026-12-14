@@ -60,7 +60,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO ?this ?l_g)
+    (jm_paint_1__hO__xGraphics ?this ?l_g)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

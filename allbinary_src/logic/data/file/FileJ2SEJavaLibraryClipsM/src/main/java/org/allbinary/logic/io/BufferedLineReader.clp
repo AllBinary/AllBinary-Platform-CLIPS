@@ -35,7 +35,7 @@
         (return 0)
     )
     (BufferedLineReader__initFields ?this)
-    (BufferedLineReader__uset_tmpIn ?this (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO ?l_file))))
+    (BufferedLineReader__uset_tmpIn ?this (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile ?l_file))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

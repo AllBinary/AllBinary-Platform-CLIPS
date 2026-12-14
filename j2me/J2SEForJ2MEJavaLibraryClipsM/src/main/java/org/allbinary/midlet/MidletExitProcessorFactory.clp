@@ -61,7 +61,7 @@
 )
 (deffunction MidletExitProcessorFactory__m_getExitInstance_1__pO (?this ?p_midlet)
     (bind ?l_midlet ?p_midlet)
-    (if (or (<> (AppletUtil__s_isAppletLoader_1__hO ?l_midlet) 0) (<> (J2MEUtil__s_isJ2ME_0) 0)) then
+    (if (or (<> (AppletUtil__s_isAppletLoader_1__hO__xMIDlet ?l_midlet) 0) (<> (J2MEUtil__s_isJ2ME_0) 0)) then
         (return (Processor__s_getInstance_0))
     else
         (return (MidletExitProcessor__new_1 ?l_midlet))

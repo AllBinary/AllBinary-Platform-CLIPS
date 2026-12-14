@@ -93,7 +93,7 @@
         (return 0)
     )
     (bind ?l_gl11 ?l_gl)
-    (if (<> (OpenGLESImage__m_initTexture_1__hO ?this ?l_gl11) 0) then
+    (if (<> (OpenGLESImage__m_initTexture_1__hO__xGL11 ?this ?l_gl11) 0) then
         (jm_load_6__hOIIOIZ (OpenGLESGL11ExtImage__uget_textureFactory ?this) ?l_gl11 (GL10__sget_GL_TEXTURE_2D) 0 ?this 0 1)
         (if (<> ?*jexc* 0) then
             (return 0)

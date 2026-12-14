@@ -70,11 +70,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_gameKeyEvent)
+        (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_gameKeyEvent)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_deviceId) ?l_gameKeyEvent)
+        (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer ?this)) ?l_deviceId) ?l_gameKeyEvent)
         (if (<> ?*jexc* 0) then
             (break)
         )

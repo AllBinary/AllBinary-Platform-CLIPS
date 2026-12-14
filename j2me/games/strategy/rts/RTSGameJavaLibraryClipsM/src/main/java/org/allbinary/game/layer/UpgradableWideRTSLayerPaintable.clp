@@ -52,7 +52,7 @@
 )
 (deffunction UpgradableWideRTSLayerPaintable__m_update_1__pO (?this ?p_rtsLayer)
     (bind ?l_rtsLayer ?p_rtsLayer)
-    (RTSLayerCompositePaintable__m_update_1__hO ?this ?l_rtsLayer)
+    (RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer ?this ?l_rtsLayer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

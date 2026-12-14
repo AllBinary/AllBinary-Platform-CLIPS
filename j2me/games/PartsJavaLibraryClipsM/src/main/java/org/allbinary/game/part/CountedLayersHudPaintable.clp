@@ -102,7 +102,7 @@
 )
 (deffunction CountedLayersHudPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (CountedLayersHudPaintable__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (CountedLayersHudPaintable__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -119,12 +119,12 @@
     (bind ?l_layerInterface 0)
     (bind ?l_charArray 0)
     (bind ?l_index (CountedLayersHudPaintable__uget_startIndex ?this))
-    (bind ?jfirst_N73070 TRUE)
+    (bind ?jfirst_N73085 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73070) then
+        (if (not ?jfirst_N73085) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73070 FALSE)
+        (bind ?jfirst_N73085 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -146,7 +146,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_paint_1__hO ?l_layerInterface ?l_graphics)
+            (jm_paint_1__hO__xGraphics ?l_layerInterface ?l_graphics)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -154,7 +154,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_paint_1__hO ?l_countedLayerInterfaceFactory ?l_graphics)
+            (jm_paint_1__hO__xGraphics ?l_countedLayerInterfaceFactory ?l_graphics)
             (if (<> ?*jexc* 0) then
                 (break)
             )

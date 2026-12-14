@@ -52,7 +52,7 @@
     (bind ?l_item ?p_item)
     (bind ?l_dx ?p_dx)
     (bind ?l_dy ?p_dy)
-    (return (jm_getSelectedIndexForPointHorizontalDx_4__hIOII (ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm ?this) ?l_index ?l_item ?l_dx ?l_dy))
+    (return (jm_getSelectedIndexForPointHorizontalDx_4__hIOII__xint_ABCustomItem_int_int (ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm ?this) ?l_index ?l_item ?l_dx ?l_dy))
     (return 0)
 )
 

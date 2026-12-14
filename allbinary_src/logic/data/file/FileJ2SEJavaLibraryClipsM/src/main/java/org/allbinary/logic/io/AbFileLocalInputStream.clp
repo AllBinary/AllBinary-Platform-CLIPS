@@ -29,7 +29,7 @@
 )
 (deffunction AbFileLocalInputStream__init_1 (?this ?p_file)
     (bind ?l_file ?p_file)
-    (AbFileInputStream__init_1 ?this (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO ?l_file)))
+    (AbFileInputStream__init_1 ?this (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO__xAbFile ?l_file)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

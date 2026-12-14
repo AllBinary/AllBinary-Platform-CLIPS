@@ -45,22 +45,22 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_objectArray (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) ?l_hashtable))
+    (bind ?l_objectArray (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) ?l_hashtable))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_size (jr_alen ?l_objectArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N71134 TRUE)
+    (bind ?jfirst_N71192 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71134) then
+        (if (not ?jfirst_N71192) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71134 FALSE)
+        (bind ?jfirst_N71192 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (jr_aset (KeyPressesAI__uget_keys ?this) ?l_index (jm_get_1__hO ?l_hashtable (jr_aget ?l_objectArray ?l_index)))
+        (jr_aset (KeyPressesAI__uget_keys ?this) ?l_index (jm_get_1__hO__xAny ?l_hashtable (jr_aget ?l_objectArray ?l_index)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -83,12 +83,12 @@
     (bind ?l_allBinaryLayerManager ?p_allBinaryLayerManager)
     (if (<> (KeyPressesAI__uget_on ?this) 0) then
         (bind ?l_index 0)
-        (bind ?jfirst_N71417 TRUE)
+        (bind ?jfirst_N71475 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71417) then
+            (if (not ?jfirst_N71475) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71417 FALSE)
+            (bind ?jfirst_N71475 FALSE)
             (if (not (< ?l_index (jr_alen (KeyPressesAI__uget_keys ?this)))) then
                 (break)
             )

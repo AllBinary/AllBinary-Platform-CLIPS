@@ -95,7 +95,7 @@
                 (break)
             )
         else
-            (jm_add_1__hO ?l_newBasicArrayList ?l_secondPoint)
+            (jm_add_1__hO__xGPoint ?l_newBasicArrayList ?l_secondPoint)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -175,12 +175,12 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_add_1__hO ?l_newBasicArrayList ?l_point)
+            (jm_add_1__hO__xGPoint ?l_newBasicArrayList ?l_point)
             (if (<> ?*jexc* 0) then
                 (break)
             )
         else
-            (jm_add_1__hO ?l_newBasicArrayList ?l_secondPoint)
+            (jm_add_1__hO__xGPoint ?l_newBasicArrayList ?l_secondPoint)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -241,12 +241,12 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_add_1__hO ?l_newBasicArrayList ?l_point)
+            (jm_add_1__hO__xGPoint ?l_newBasicArrayList ?l_point)
             (if (<> ?*jexc* 0) then
                 (break)
             )
         else
-            (jm_add_1__hO ?l_newBasicArrayList ?l_secondPoint)
+            (jm_add_1__hO__xGPoint ?l_newBasicArrayList ?l_secondPoint)
             (if (<> ?*jexc* 0) then
                 (break)
             )

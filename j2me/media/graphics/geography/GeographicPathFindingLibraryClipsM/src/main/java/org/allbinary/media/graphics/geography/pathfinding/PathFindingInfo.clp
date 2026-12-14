@@ -80,7 +80,7 @@
 )
 (deffunction PathFindingInfo__m_addStartPathFindingNode_1__pO (?this ?p_startPathFindingNode)
     (bind ?l_startPathFindingNode ?p_startPathFindingNode)
-    (jm_add_1__hO (PathFindingInfo__uget_startPathFindingNodeList ?this) ?l_startPathFindingNode)
+    (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_startPathFindingNodeList ?this) ?l_startPathFindingNode)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -88,7 +88,7 @@
 )
 (deffunction PathFindingInfo__m_addEndPathFindingNode_1__pO (?this ?p_endPathFindingNode)
     (bind ?l_endPathFindingNode ?p_endPathFindingNode)
-    (jm_add_1__hO (PathFindingInfo__uget_endPathFindingNodeList ?this) ?l_endPathFindingNode)
+    (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_endPathFindingNodeList ?this) ?l_endPathFindingNode)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

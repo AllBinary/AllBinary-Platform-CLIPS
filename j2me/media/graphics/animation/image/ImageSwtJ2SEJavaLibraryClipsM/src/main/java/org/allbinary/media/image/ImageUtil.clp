@@ -106,7 +106,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (Image__new_3 ?l_display ?l_width ?l_height))
+    (return (SwtGraphicsImage__new_3 ?l_display ?l_width ?l_height))
     (return 0)
 )
 (deffunction ImageUtil__m_createBufferedImage_3__pAIZ (?this ?p_bufferedImageArray ?p_percent ?p_scale)
@@ -121,12 +121,12 @@
     (bind ?l_bufferedImage 0)
     (bind ?l_imageData 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N91094 TRUE)
+    (bind ?jfirst_N96644 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N91094) then
+        (if (not ?jfirst_N96644) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N91094 FALSE)
+        (bind ?jfirst_N96644 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -140,7 +140,7 @@
         )
         (bind ?l_newWidth (jidiv (ji (* (jgetf_width ?l_imageData) ?l_percent)) 100))
         (bind ?l_newHeight (jidiv (ji (* (jgetf_height ?l_imageData) ?l_percent)) 100))
-        (jr_aset ?l_scaledBufferedImageArray ?l_index (jm_createBufferedImage5_4__hOIIZ ?this ?l_bufferedImage ?l_newWidth ?l_newHeight ?l_scale))
+        (jr_aset ?l_scaledBufferedImageArray ?l_index (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean ?this ?l_bufferedImage ?l_newWidth ?l_newHeight ?l_scale))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -163,12 +163,12 @@
     (bind ?l_bufferedImage 0)
     (bind ?l_imageData 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N91769 TRUE)
+    (bind ?jfirst_N97319 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N91769) then
+        (if (not ?jfirst_N97319) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N91769 FALSE)
+        (bind ?jfirst_N97319 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -182,7 +182,7 @@
         )
         (bind ?l_newWidth (jr_d2i (jd2f (* (jd2f (float (jgetf_width ?l_imageData))) ?l_percent))))
         (bind ?l_newHeight (jr_d2i (jd2f (* (jd2f (float (jgetf_height ?l_imageData))) ?l_percent))))
-        (jr_aset ?l_scaledBufferedImageArray ?l_index (jm_createBufferedImage5_4__hOIIZ ?this ?l_bufferedImage ?l_newWidth ?l_newHeight ?l_scale))
+        (jr_aset ?l_scaledBufferedImageArray ?l_index (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean ?this ?l_bufferedImage ?l_newWidth ?l_newHeight ?l_scale))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -204,12 +204,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N92372 TRUE)
+    (bind ?jfirst_N97922 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N92372) then
+        (if (not ?jfirst_N97922) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N92372 FALSE)
+        (bind ?jfirst_N97922 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -228,7 +228,7 @@
     (bind ?l_bufferedImage ?p_bufferedImage)
     (bind ?l_newWidth ?p_newWidth)
     (bind ?l_newHeight ?p_newHeight)
-    (return (jm_createBufferedImage5_4__hOIIZ ?this ?l_bufferedImage ?l_newWidth ?l_newHeight 1))
+    (return (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean ?this ?l_bufferedImage ?l_newWidth ?l_newHeight 1))
     (return 0)
 )
 (deffunction ImageUtil__m_createBufferedImage5_4__pOIIZ (?this ?p_bufferedImage ?p_newWidth ?p_newHeight ?p_scale)
@@ -236,7 +236,7 @@
     (bind ?l_newWidth ?p_newWidth)
     (bind ?l_newHeight ?p_newHeight)
     (bind ?l_scale ?p_scale)
-    (return (jm_createBufferedImage6_5__hOIIZZ ?this ?l_bufferedImage ?l_newWidth ?l_newHeight ?l_scale 0))
+    (return (jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean ?this ?l_bufferedImage ?l_newWidth ?l_newHeight ?l_scale 0))
     (return 0)
 )
 (deffunction ImageUtil__m_createBufferedImage6_5__pOIIZZ (?this ?p_bufferedImage ?p_newWidth ?p_newHeight ?p_scale ?p_allowTranslate)
@@ -275,7 +275,7 @@
             (return 0)
         )
     )
-    (bind ?l_newBufferedImage (Image__new_3 (jm_getDisplay_0 (BareMain__sget_shell)) ?l_newWidth ?l_newHeight))
+    (bind ?l_newBufferedImage (SwtGraphicsImage__new_3 (jm_getDisplay_0 (BareMain__sget_shell)) ?l_newWidth ?l_newHeight))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -295,7 +295,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setTransform_1__hO ?l_gc ?l_affineTransform)
+    (jm_setTransform_1__hO__xTransform ?l_gc ?l_affineTransform)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -307,7 +307,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_drawImage_9__hOIIUIIIII ?l_gc ?l_bufferedImage 0 0 (jgetf_width (jm_getBounds_0 ?l_bufferedImage)) (jgetf_height (jm_getBounds_0 ?l_bufferedImage)) 0 0 ?l_newWidth ?l_newHeight)
+    (jm_drawImage_9__hOIIUUIIII ?l_gc ?l_bufferedImage 0 0 (jgetf_width (jm_getBounds_0 ?l_bufferedImage)) (jgetf_height (jm_getBounds_0 ?l_bufferedImage)) 0 0 ?l_newWidth ?l_newHeight)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -325,11 +325,11 @@
     (bind ?l_dy ?p_dy)
     (bind ?l_width ?p_width)
     (bind ?l_height ?p_height)
-    (bind ?l_imageCanvas (Canvas__new_2 ?l_parent (SWT__sget_NONE)))
+    (bind ?l_imageCanvas (SwtWidgetsCanvas__new_2 ?l_parent (SWT__sget_NONE)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addPaintListener_1__hO ?l_imageCanvas (ImageUtil_1__new_6 ?this ?l_dx ?l_dy ?l_image ?l_width ?l_height))
+    (jm_addPaintListener_1__hO__xPaintListener ?l_imageCanvas (ImageUtil_1__new_6 ?this ?l_dx ?l_dy ?l_image ?l_width ?l_height))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -427,7 +427,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_drawImage_9__hOIIUIIIII ?l_gc (ImageUtil_1__uget_c_image ?this) 0 0 (jgetf_width (jm_getBounds_0 (ImageUtil_1__uget_c_image ?this))) (jgetf_height (jm_getBounds_0 (ImageUtil_1__uget_c_image ?this))) 0 0 (ImageUtil_1__uget_c_width ?this) (ImageUtil_1__uget_c_height ?this))
+    (jm_drawImage_9__hOIIUUIIII ?l_gc (ImageUtil_1__uget_c_image ?this) 0 0 (jgetf_width (jm_getBounds_0 (ImageUtil_1__uget_c_image ?this))) (jgetf_height (jm_getBounds_0 (ImageUtil_1__uget_c_image ?this))) 0 0 (ImageUtil_1__uget_c_width ?this) (ImageUtil_1__uget_c_height ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

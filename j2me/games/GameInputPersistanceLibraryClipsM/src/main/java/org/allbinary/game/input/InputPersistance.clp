@@ -58,7 +58,7 @@
     (bind ?l_abeClientInformation ?p_abeClientInformation)
     (bind ?l_recordStore (NullRecordStore__sget_NULL_RECORD_STORE))
     (while TRUE do
-        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO ?this ?l_abeClientInformation) 1))
+        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation) 1))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -107,7 +107,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_recordAsBytes (jm_getRecord_2__hOI (InputPersistance__uget_tsUtil ?this) ?l_recordStore ?l_id))
+            (bind ?l_recordAsBytes (jm_getRecord_2__hOI__xRecordStore_int (InputPersistance__uget_tsUtil ?this) ?l_recordStore ?l_id))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -207,7 +207,7 @@
                         )
                     else
                     )
-                    (jm_put_2__hOO ?l_hashtable ?l_input ?l_gameActionInput)
+                    (jm_put_2__hOO__xInput_Input ?l_hashtable ?l_input ?l_gameActionInput)
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
@@ -215,7 +215,7 @@
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_add_1__hO (InputPersistance__uget_valueList ?this) ?l_hashtable)
+                (jm_add_1__hO__xABHashtable (InputPersistance__uget_valueList ?this) ?l_hashtable)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -239,7 +239,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N72849 ?*jexc*)
+    (bind ?jsave_N72892 ?*jexc*)
     (bind ?*jexc* 0)
     (if (<> ?l_recordStore 0) then
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (InputPersistance__uget_persistanceStrings ?this)) ?this (jgetf_LOAD_ALL (InputPersistance__uget_persistanceStrings ?this)))
@@ -252,7 +252,7 @@
         )
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N72849)
+        (bind ?*jexc* ?jsave_N72892)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -268,11 +268,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS ?l_stringBuffer (jgetf_SAVING (InputPersistance__uget_persistanceStrings ?this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_hashtable))) ?this (jgetf_SAVE (InputPersistance__uget_commonStrings ?this)))
+        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS ?l_stringBuffer (jgetf_SAVING (InputPersistance__uget_persistanceStrings ?this))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) ?l_hashtable))) ?this (jgetf_SAVE (InputPersistance__uget_commonStrings ?this)))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO ?this ?l_abeClientInformation) 1))
+        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation) 1))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -296,18 +296,18 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_inputObjectArray (jm_getKeysAsArray_1__hO (InputPersistance__uget_hashtableUtil ?this) ?l_hashtable))
+        (bind ?l_inputObjectArray (jm_getKeysAsArray_1__hO__xABHashtable (InputPersistance__uget_hashtableUtil ?this) ?l_hashtable))
         (if (<> ?*jexc* 0) then
             (break)
         )
         (bind ?l_size (jr_alen ?l_inputObjectArray))
         (bind ?l_index 0)
-        (bind ?jfirst_N76155 TRUE)
+        (bind ?jfirst_N76198 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N76155) then
+            (if (not ?jfirst_N76198) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N76155 FALSE)
+            (bind ?jfirst_N76198 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -315,17 +315,17 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_list (jm_get_1__hO ?l_hashtable (jr_aget ?l_inputObjectArray ?l_index)))
+            (bind ?l_list (jm_get_1__hO__xAny ?l_hashtable (jr_aget ?l_inputObjectArray ?l_index)))
             (if (<> ?*jexc* 0) then
                 (break)
             )
             (bind ?l_index2 0)
-            (bind ?jfirst_N76292 TRUE)
+            (bind ?jfirst_N76335 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N76292) then
+                (if (not ?jfirst_N76335) then
                     (bind ?l_index2 (ji (+ ?l_index2 1)))
                 )
-                (bind ?jfirst_N76292 FALSE)
+                (bind ?jfirst_N76335 FALSE)
                 (if (not (< ?l_index2 (jm_size_0 ?l_list))) then
                     (break)
                 )
@@ -379,7 +379,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N75367 ?*jexc*)
+    (bind ?jsave_N75410 ?*jexc*)
     (bind ?*jexc* 0)
     (if (<> ?l_recordStore 0) then
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (InputPersistance__uget_persistanceStrings ?this)) ?this (jgetf_SAVE (InputPersistance__uget_commonStrings ?this)))
@@ -392,7 +392,7 @@
         )
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N75367)
+        (bind ?*jexc* ?jsave_N75410)
     )
     (if (<> ?*jexc* 0) then
         (return 0)

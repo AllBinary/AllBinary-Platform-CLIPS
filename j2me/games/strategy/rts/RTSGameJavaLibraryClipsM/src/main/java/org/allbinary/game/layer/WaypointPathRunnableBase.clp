@@ -86,7 +86,7 @@
     (bind ?l_pathFindingLayer (WaypointPathRunnableBase__uget_pathFindingLayer ?this))
     (bind ?l_targetLayer (WaypointPathRunnableBase__uget_targetPathFindingLayer ?this))
     (if (<> ?l_targetLayer 0) then
-        (bind ?l_distance (jm_getDistance_2__hOO (WaypointPathRunnableBase__uget_layerDistanceUtil ?this) ?l_targetLayer ?l_pathFindingLayer))
+        (bind ?l_distance (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (WaypointPathRunnableBase__uget_layerDistanceUtil ?this) ?l_targetLayer ?l_pathFindingLayer))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

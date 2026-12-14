@@ -128,7 +128,7 @@
         )
     )
     (if (= (DiveAndDirectionalTrackingAI__uget_diveP ?this) 0) then
-        (jm_target_1__hO ?this ?l_allBinaryLayerManager)
+        (jm_target_1__hO__xAllBinaryLayerManager ?this ?l_allBinaryLayerManager)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -245,7 +245,7 @@
                     (return 0)
                 )
             else
-                (jm_processAI_1__hO (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface ?this) ?l_allBinaryLayerManager)
+                (jm_processAI_1__hO__xAllBinaryLayerManager (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface ?this) ?l_allBinaryLayerManager)
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
@@ -452,7 +452,7 @@
 )
 (deffunction DiveAndDirectionalTrackingAI__m_onMovement_1__pO (?this ?p_trackingEvent)
     (bind ?l_trackingEvent ?p_trackingEvent)
-    (jm_add_1__hO (DiveAndDirectionalTrackingAI__uget_list ?this) ?l_trackingEvent)
+    (jm_add_1__hO__xTrackingEvent (DiveAndDirectionalTrackingAI__uget_list ?this) ?l_trackingEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -80,7 +80,7 @@
             (return 0)
         )
     )
-    (return (jm_createNamedFlagItem_3__hOSO ?this ?l_flagResources ?l_name ?l_layerInterfaceFactoryInterface))
+    (return (jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface ?this ?l_flagResources ?l_name ?l_layerInterfaceFactoryInterface))
     (return 0)
 )
 (deffunction UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO (?this ?p_flagResources ?p_name ?p_layerInterfaceFactoryInterface)
@@ -113,12 +113,12 @@
 (deffunction UnitItemArrayFactory__m_indexOf_1__pO (?this ?p_basicGameResources)
     (bind ?l_basicGameResources ?p_basicGameResources)
     (bind ?l_index (ji (- (jr_alen (UnitItemArrayFactory__uget_resources ?this)) 1)))
-    (bind ?jfirst_N78789 TRUE)
+    (bind ?jfirst_N79033 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N78789) then
+        (if (not ?jfirst_N79033) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N78789 FALSE)
+        (bind ?jfirst_N79033 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

@@ -87,11 +87,11 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setPreviousPoint_1__hO ?l_event ?l_mirroredPreviousPoint)
+    (jm_setPreviousPoint_1__hO__xGPoint ?l_event ?l_mirroredPreviousPoint)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setCurrentPoint_1__hO ?l_event ?l_mirroredCurrentPoint)
+    (jm_setCurrentPoint_1__hO__xGPoint ?l_event ?l_mirroredCurrentPoint)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

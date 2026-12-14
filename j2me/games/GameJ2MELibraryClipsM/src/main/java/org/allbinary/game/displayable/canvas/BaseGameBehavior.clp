@@ -99,7 +99,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_setDisplayable_1__hO ?l_currentDisplayableFactory ?l_allBinaryGameCanvas)
+        (jm_setDisplayable_1__hO__xAllBinaryGameCanvas ?l_currentDisplayableFactory ?l_allBinaryGameCanvas)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -169,7 +169,7 @@
     (bind ?l_score ?p_score)
     (bind ?l_autoSubmit ?p_autoSubmit)
     (bind ?l_isLast ?p_isLast)
-    (jm_setHighScore2_5__hOSLZZ ?l_allBinaryGameCanvas ?l_abeClientInformation ?l_name ?l_score ?l_autoSubmit ?l_isLast)
+    (jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean ?l_allBinaryGameCanvas ?l_abeClientInformation ?l_name ?l_score ?l_autoSubmit ?l_isLast)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

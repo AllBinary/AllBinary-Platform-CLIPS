@@ -116,22 +116,22 @@
         (bind ?l_bx 0)
         (bind ?l_index3 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N74799 TRUE)
+        (bind ?jfirst_N75051 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N74799) then
+            (if (not ?jfirst_N75051) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N74799 FALSE)
+            (bind ?jfirst_N75051 FALSE)
             (if (not (< ?l_index ?l_width)) then
                 (break)
             )
             (bind ?l_index2 0)
-            (bind ?jfirst_N74807 TRUE)
+            (bind ?jfirst_N75059 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N74807) then
+                (if (not ?jfirst_N75059) then
                     (bind ?l_index2 (ji (+ ?l_index2 1)))
                 )
-                (bind ?jfirst_N74807 FALSE)
+                (bind ?jfirst_N75059 FALSE)
                 (if (not (< ?l_index2 ?l_height)) then
                     (break)
                 )
@@ -180,7 +180,7 @@
     (bind ?l_basicColor ?p_basicColor)
     (if (<> (jm_isFeature_1__hU (ImageModifierUtil__uget_features ?this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) 0) then
         (if (>= (jm_getType_0 ?l_image) (OpenGLESImage__sget_TYPE)) then
-            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ?l_image))
+            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ?l_image))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -231,12 +231,12 @@
     (if (= (jgetf_depth ?l_imageData) 24) then
         (bind ?l_size (jr_alen (jgetf_data ?l_imageData)))
         (bind ?l_index 0)
-        (bind ?jfirst_N76794 TRUE)
+        (bind ?jfirst_N77046 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N76794) then
+            (if (not ?jfirst_N77046) then
                 (bind ?l_index (ji (+ ?l_index 4)))
             )
-            (bind ?jfirst_N76794 FALSE)
+            (bind ?jfirst_N77046 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -281,7 +281,7 @@
     (bind ?l_alphaInt ?p_alphaInt)
     (if (<> (jm_isFeature_1__hU (ImageModifierUtil__uget_features ?this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) 0) then
         (if (>= (jm_getType_0 ?l_image) (OpenGLESImage__sget_TYPE)) then
-            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ?l_image))
+            (bind ?l_openGLESImage (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ?l_image))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -293,7 +293,7 @@
             (return 0)
         )
     )
-    (jm_setAlphaSWT_2__hOI ?this ?l_image ?l_alphaInt)
+    (jm_setAlphaSWT_2__hOI__xImage_int ?this ?l_image ?l_alphaInt)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -333,12 +333,12 @@
         (bind ?l_size (jr_alen ?l_newImageArray))
         (bind ?l_originalImage 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N78557 TRUE)
+        (bind ?jfirst_N78809 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N78557) then
+            (if (not ?jfirst_N78809) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N78557 FALSE)
+            (bind ?jfirst_N78809 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -346,7 +346,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_image (jm_createImage_1__hO (ImageModifierUtil__uget_imageCopyUtil ?this) ?l_originalImage))
+            (bind ?l_image (jm_createImage_1__hO__xImage (ImageModifierUtil__uget_imageCopyUtil ?this) ?l_originalImage))
             (if (<> ?*jexc* 0) then
                 (break)
             )

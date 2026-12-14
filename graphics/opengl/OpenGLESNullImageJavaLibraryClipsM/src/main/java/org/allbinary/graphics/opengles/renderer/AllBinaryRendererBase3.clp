@@ -56,7 +56,7 @@
             (break)
         )
         (if (<> ?l_openGLESImage 0) then
-            (jm_set_1__hO ?l_openGLESImage ?l_gl)
+            (jm_set_1__hO__xGL10 ?l_openGLESImage ?l_gl)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -69,7 +69,7 @@
 )
 (deffunction AllBinaryRendererBase3__m_add_1__pO (?this ?p_image)
     (bind ?l_image ?p_image)
-    (jm_add_1__hO (AllBinaryRendererBase3__uget_list ?this) ?l_image)
+    (jm_add_1__hO__xImage (AllBinaryRendererBase3__uget_list ?this) ?l_image)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

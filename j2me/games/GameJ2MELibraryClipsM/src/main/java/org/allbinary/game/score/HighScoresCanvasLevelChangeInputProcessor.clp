@@ -106,12 +106,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N79925 TRUE)
+    (bind ?jfirst_N80030 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N79925) then
+        (if (not ?jfirst_N80030) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N79925 FALSE)
+        (bind ?jfirst_N80030 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -119,7 +119,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_key (GameKeyEventUtil__s_getKey_1__hO ?l_anyType))
+        (bind ?l_key (GameKeyEventUtil__s_getKey_1__hO__xAny ?l_anyType))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -152,7 +152,7 @@
 )
 (deffunction HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

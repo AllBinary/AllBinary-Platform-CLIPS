@@ -49,7 +49,7 @@
 )
 (deffunction UpdateMyFontProcessor__m_process_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_updateMeasurement_1__hO (UpdateMyFontProcessor__uget_updateMeasurementProcessor ?this) ?l_graphics)
+    (jm_updateMeasurement_1__hO__xGraphics (UpdateMyFontProcessor__uget_updateMeasurementProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

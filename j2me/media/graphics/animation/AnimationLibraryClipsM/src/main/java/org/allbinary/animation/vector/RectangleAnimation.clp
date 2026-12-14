@@ -39,7 +39,7 @@
     (RectangleAnimation__initFields ?this)
     (RectangleAnimation__uset_width ?this ?l_width)
     (RectangleAnimation__uset_height ?this ?l_height)
-    (jm_setBasicColorP_1__hO ?this ?l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -87,7 +87,7 @@
 )
 (deffunction RectangleAnimation__m_setBasicColorP_1__pO (?this ?p_basicColor)
     (bind ?l_basicColor ?p_basicColor)
-    (Animation__m_setBasicColorP_1__hO ?this ?l_basicColor)
+    (Animation__m_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

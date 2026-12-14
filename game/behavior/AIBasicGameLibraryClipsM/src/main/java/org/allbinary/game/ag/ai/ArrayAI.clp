@@ -53,16 +53,16 @@
     (bind ?l_allBinaryLayerManager ?p_allBinaryLayerManager)
     (bind ?l_size (jr_alen (ArrayAI__uget_artificialIntelligenceInterfaceArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N70194 TRUE)
+    (bind ?jfirst_N70209 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70194) then
+        (if (not ?jfirst_N70209) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70194 FALSE)
+        (bind ?jfirst_N70209 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (jm_processAI_1__hO (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray ?this) ?l_index) ?l_allBinaryLayerManager)
+        (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray ?this) ?l_index) ?l_allBinaryLayerManager)
         (if (<> ?*jexc* 0) then
             (break)
         )

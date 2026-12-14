@@ -120,12 +120,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N79115 TRUE)
+    (bind ?jfirst_N79235 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N79115) then
+        (if (not ?jfirst_N79235) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N79115 FALSE)
+        (bind ?jfirst_N79235 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -161,7 +161,7 @@
 )
 (deffunction TestingInputSingleton__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (TestingInputSingleton__uget_testInputPaintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (TestingInputSingleton__uget_testInputPaintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

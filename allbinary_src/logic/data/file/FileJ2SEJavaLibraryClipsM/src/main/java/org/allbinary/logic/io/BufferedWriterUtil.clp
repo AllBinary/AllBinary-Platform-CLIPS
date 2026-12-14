@@ -125,7 +125,7 @@
             )
         )
     )
-    (jm_write_2__hOS ?this ?l_abFile ?l_data)
+    (jm_write_2__hOS__xAbFile_String ?this ?l_abFile ?l_data)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -176,7 +176,7 @@
             )
         )
     )
-    (jm_write_2__hOS ?this ?l_abFile ?l_data)
+    (jm_write_2__hOS__xAbFile_String ?this ?l_abFile ?l_data)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -185,7 +185,7 @@
 (deffunction BufferedWriterUtil__m_write_2__pOS (?this ?p_abFile ?p_data)
     (bind ?l_abFile ?p_abFile)
     (bind ?l_data ?p_data)
-    (bind ?l_fileOut (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO ?l_abFile))))
+    (bind ?l_fileOut (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile ?l_abFile))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

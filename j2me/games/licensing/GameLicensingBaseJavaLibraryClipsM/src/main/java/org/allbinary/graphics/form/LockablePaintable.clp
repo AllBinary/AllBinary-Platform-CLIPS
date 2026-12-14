@@ -57,7 +57,7 @@
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
     (if (and (<> (jm_isLocked_0 (LockedUtil__s_getInstance_0)) 0) (>= ?l_currentIndex (jm_getLockedIndex_0 ?this))) then
-        (jm_paintXY_3__hOII (jm_getAnimation_0 ?this) ?l_graphics ?l_x ?l_y)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 ?this) ?l_graphics ?l_x ?l_y)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

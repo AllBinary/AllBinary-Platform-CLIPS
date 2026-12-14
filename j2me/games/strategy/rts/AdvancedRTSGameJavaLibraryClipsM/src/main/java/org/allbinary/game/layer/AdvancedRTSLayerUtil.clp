@@ -60,7 +60,7 @@
 )
 (deffunction AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (?this ?p_baseRaceTrackGeographicMap)
     (bind ?l_baseRaceTrackGeographicMap ?p_baseRaceTrackGeographicMap)
-    (bind ?l_hashtable (jm_createFakeRTSLayerHashtable_1__hO (RTSLayerUtil__s_getInstance_0) ?l_baseRaceTrackGeographicMap))
+    (bind ?l_hashtable (jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap (RTSLayerUtil__s_getInstance_0) ?l_baseRaceTrackGeographicMap))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -79,25 +79,25 @@
         (return 0)
     )
     (if (<> ?l_topLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) then
-        (jm_add_1__hO ?l_reusableList ?l_topLeftGeographicMapCellPosition)
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_topLeftGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     )
     (if (and (<> ?l_topRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (<> ?l_topLeftGeographicMapCellPosition ?l_topRightGeographicMapCellPosition)) then
-        (jm_add_1__hO ?l_reusableList ?l_topRightGeographicMapCellPosition)
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_topRightGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     )
-    (if (and (<> ?l_bottomLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition) 0)) then
-        (jm_add_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition)
+    (if (and (<> ?l_bottomLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomLeftGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomLeftGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     )
-    (if (and (<> ?l_bottomRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition) 0)) then
-        (jm_add_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition)
+    (if (and (<> ?l_bottomRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomRightGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomRightGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -132,25 +132,25 @@
         (return 0)
     )
     (if (<> ?l_topLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) then
-        (jm_add_1__hO ?l_reusableList ?l_topLeftGeographicMapCellPosition)
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_topLeftGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     )
     (if (and (<> ?l_topRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (<> ?l_topLeftGeographicMapCellPosition ?l_topRightGeographicMapCellPosition)) then
-        (jm_add_1__hO ?l_reusableList ?l_topRightGeographicMapCellPosition)
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_topRightGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     )
-    (if (and (<> ?l_bottomLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition) 0)) then
-        (jm_add_1__hO ?l_reusableList ?l_bottomLeftGeographicMapCellPosition)
+    (if (and (<> ?l_bottomLeftGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomLeftGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomLeftGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     )
-    (if (and (<> ?l_bottomRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition) 0)) then
-        (jm_add_1__hO ?l_reusableList ?l_bottomRightGeographicMapCellPosition)
+    (if (and (<> ?l_bottomRightGeographicMapCellPosition (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)) (= (jm_contains_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomRightGeographicMapCellPosition) 0)) then
+        (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_bottomRightGeographicMapCellPosition)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

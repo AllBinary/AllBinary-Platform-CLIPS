@@ -110,7 +110,7 @@
 )
 (deffunction IndexedBasicArrayListCache__m_addObject_1__pO (?this ?p_anyType)
     (bind ?l_anyType ?p_anyType)
-    (jm_add_1__hO (IndexedBasicArrayListCache__uget_list ?this) ?l_anyType)
+    (jm_add_1__hO__xAny (IndexedBasicArrayListCache__uget_list ?this) ?l_anyType)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -118,7 +118,7 @@
 )
 (deffunction IndexedBasicArrayListCache__m_add_1__pO (?this ?p_cacheableInterface)
     (bind ?l_cacheableInterface ?p_cacheableInterface)
-    (jm_add_1__hO (IndexedBasicArrayListCache__uget_list ?this) ?l_cacheableInterface)
+    (jm_add_1__hO__xCacheableInterface (IndexedBasicArrayListCache__uget_list ?this) ?l_cacheableInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

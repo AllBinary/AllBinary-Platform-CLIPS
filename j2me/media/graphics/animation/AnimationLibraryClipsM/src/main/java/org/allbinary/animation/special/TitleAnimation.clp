@@ -214,7 +214,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paintXY_3__hOII ?this ?l_graphics ?l_x ?l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int ?this ?l_graphics ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -257,7 +257,7 @@
                 (break)
             )
         )
-        (jm_paintXY_3__hOII (jr_aget (TitleAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_graphics ?l_deltaX ?l_deltaY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (TitleAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_graphics ?l_deltaX ?l_deltaY)
         (if (<> ?*jexc* 0) then
             (break)
         )

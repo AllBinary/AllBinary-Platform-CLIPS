@@ -60,7 +60,7 @@
 )
 (deffunction TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (?this ?p_allBinaryGameLayerManager)
     (bind ?l_allBinaryGameLayerManager ?p_allBinaryGameLayerManager)
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ?this ?l_allBinaryGameLayerManager)
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ?this ?l_allBinaryGameLayerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -81,7 +81,7 @@
     (bind ?l_layerManager ?p_layerManager)
     (bind ?l_item ?p_item)
     (bind ?l_itemIndex ?p_itemIndex)
-    (RTSFormInput__m_process_1__hO ?this ?l_layerManager)
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager ?this ?l_layerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

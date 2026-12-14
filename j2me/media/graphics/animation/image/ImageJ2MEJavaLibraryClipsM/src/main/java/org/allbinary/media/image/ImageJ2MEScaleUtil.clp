@@ -69,9 +69,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen ?l_images))
-    (bind ?jfirst_N70315 TRUE)
+    (bind ?jfirst_N70342 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70315 FALSE)
+        (bind ?jfirst_N70342 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -116,17 +116,17 @@
     (bind ?l_dx 0)
     (bind ?l_dy 0)
     (bind ?l_index ?l_height)
-    (bind ?jfirst_N71158 TRUE)
+    (bind ?jfirst_N71185 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71158 FALSE)
+        (bind ?jfirst_N71185 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
         (bind ?l_dy (jishr (ji (* ?l_index ?l_heightRatioFactor)) 3))
         (bind ?l_index2 ?l_width)
-        (bind ?jfirst_N71217 TRUE)
+        (bind ?jfirst_N71244 TRUE)
         (while TRUE do
-            (bind ?jfirst_N71217 FALSE)
+            (bind ?jfirst_N71244 FALSE)
             (if (not (>= (bind ?l_index2 (ji (- ?l_index2 1))) 0)) then
                 (break)
             )

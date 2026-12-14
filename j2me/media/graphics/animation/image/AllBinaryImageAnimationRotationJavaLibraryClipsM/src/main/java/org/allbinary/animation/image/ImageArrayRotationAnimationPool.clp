@@ -63,7 +63,7 @@
 )
 (deffunction ImageArrayRotationAnimationPool__m_remove_1__pO (?this ?p_key)
     (bind ?l_key ?p_key)
-    (bind ?l_cacheableInterface (BasicArrayListResetablePool__m_remove_1__hO ?this ?l_key))
+    (bind ?l_cacheableInterface (BasicArrayListResetablePool__m_remove_1__hO__xAny ?this ?l_key))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

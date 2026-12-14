@@ -254,14 +254,14 @@
             (return 0)
         )
     )
-    (bind ?jsave_N73076 ?*jexc*)
+    (bind ?jsave_N73196 ?*jexc*)
     (bind ?*jexc* 0)
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) ?l_closeable)
+    (jm_close_1__hO__xCloseable (StreamUtil__s_getInstance_0) ?l_closeable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N73076)
+        (bind ?*jexc* ?jsave_N73196)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -275,7 +275,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (if (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0) then
+        (if (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
             (if (= (jm_isFullscreen_0 ?this) 0) then
                 (jm_setFullscreen_1__hZ ?this 1)
                 (if (<> ?*jexc* 0) then

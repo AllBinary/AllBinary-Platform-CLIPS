@@ -183,16 +183,16 @@
             (return 0)
         )
         (if (= ?l_lowerPriorityRunnable (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil ?this))) then
-            (jm_add_1__hO (ThreadPool__uget_taskQueue ?this) ?l_task)
+            (jm_add_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue ?this) ?l_task)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
         else
-            (bind ?l_index (jm_indexOf_1__hO (ThreadPool__uget_taskQueue ?this) ?l_lowerPriorityRunnable))
+            (bind ?l_index (jm_indexOf_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue ?this) ?l_lowerPriorityRunnable))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (jm_addAt_2__hIO (ThreadPool__uget_taskQueue ?this) ?l_index ?l_task)
+            (jm_addAt_2__hIO__xint_PriorityRunnable (ThreadPool__uget_taskQueue ?this) ?l_index ?l_task)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -213,7 +213,7 @@
         )
     )
     (if (<> ?l_task 0) then
-        (jm_add_1__hO (ThreadPool__uget_taskQueue ?this) ?l_task)
+        (jm_add_1__hO__xRunnable (ThreadPool__uget_taskQueue ?this) ?l_task)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

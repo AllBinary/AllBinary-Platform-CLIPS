@@ -336,14 +336,14 @@
             (return 0)
         )
     )
-    (bind ?jsave_N75077 ?*jexc*)
+    (bind ?jsave_N75197 ?*jexc*)
     (bind ?*jexc* 0)
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) ?l_closeable)
+    (jm_close_1__hO__xCloseable (StreamUtil__s_getInstance_0) ?l_closeable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N75077)
+        (bind ?*jexc* ?jsave_N75197)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -443,7 +443,7 @@
     )
     (bind ?l_modified 0)
     (if (= ?l_gameFeature (jgetf_OPENGL ?l_openGLFeatureFactory)) then
-        (if (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0) then
+        (if (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
             (if (= (jm_isOpenGL_0 ?this) 0) then
                 (jm_setOpenGL_1__hZ ?this 1)
                 (if (<> ?*jexc* 0) then
@@ -462,9 +462,9 @@
         )
     )
     (if (or (= ?l_gameFeature (jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS ?l_openGLFeatureFactory)) (= ?l_gameFeature (jgetf_OPENGL_AS_GAME_THREAD ?l_openGLFeatureFactory))) then
-        (if (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0) then
+        (if (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
             (if (<> ?l_gameFeature (jm_getType_0 ?this)) then
-                (jm_setType_1__hO ?this ?l_gameFeature)
+                (jm_setType_1__hO__xOpenGLFeature ?this ?l_gameFeature)
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
@@ -473,9 +473,9 @@
         )
     )
     (if (or (or (= ?l_gameFeature (jgetf_IMAGE_COLOR_DEPTH_4444 ?l_openGLFeatureFactory)) (= ?l_gameFeature (jgetf_IMAGE_COLOR_DEPTH_565 ?l_openGLFeatureFactory))) (= ?l_gameFeature (jgetf_IMAGE_COLOR_DEPTH_8888 ?l_openGLFeatureFactory))) then
-        (if (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0) then
+        (if (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
             (if (<> (jm_getImageColor_0 ?this) ?l_gameFeature) then
-                (jm_setImageColor_1__hO ?this ?l_gameFeature)
+                (jm_setImageColor_1__hO__xOpenGLFeature ?this ?l_gameFeature)
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
@@ -506,9 +506,9 @@
         )
     )
     (if (or (or (= ?l_gameFeature (jgetf_OPENGL_COLOR_DEPTH_4444 ?l_openGLFeatureFactory)) (= ?l_gameFeature (jgetf_OPENGL_COLOR_DEPTH_565 ?l_openGLFeatureFactory))) (= ?l_gameFeature (jgetf_OPENGL_COLOR_DEPTH_8888 ?l_openGLFeatureFactory))) then
-        (if (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0) then
+        (if (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
             (if (<> (jm_getColor_0 ?this) ?l_gameFeature) then
-                (jm_setColor_1__hO ?this ?l_gameFeature)
+                (jm_setColor_1__hO__xOpenGLFeature ?this ?l_gameFeature)
                 (if (<> ?*jexc* 0) then
                     (return 0)
                 )
@@ -517,8 +517,8 @@
         )
     )
     (if (or (= ?l_gameFeature (jgetf_OPENGL_AUTO_SELECT ?l_openGLFeatureFactory)) (= ?l_gameFeature (jgetf_OPENGL_MINIMUM ?l_openGLFeatureFactory))) then
-        (if (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0) then
-            (jm_setVersionSelector_1__hO ?this ?l_gameFeature)
+        (if (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
+            (jm_setVersionSelector_1__hO__xOpenGLFeature ?this ?l_gameFeature)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )

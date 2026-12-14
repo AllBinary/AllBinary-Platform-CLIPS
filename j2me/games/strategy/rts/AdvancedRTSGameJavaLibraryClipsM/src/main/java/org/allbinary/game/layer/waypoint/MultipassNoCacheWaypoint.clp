@@ -54,7 +54,7 @@
 )
 (deffunction MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO (?this ?p_allBinaryGameLayerManager)
     (bind ?l_allBinaryGameLayerManager ?p_allBinaryGameLayerManager)
-    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO ?this ?l_allBinaryGameLayerManager)
+    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ?this ?l_allBinaryGameLayerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -66,7 +66,7 @@
 (deffunction MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO (?this ?p_geographicMapCellPosition)
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
     (bind ?l_startGeographicMapCellPosition ?l_geographicMapCellPosition)
-    (bind ?l_endGeographicMapCellPosition (jm_getEndGeographicMapCellPosition_1__hO ?this ?l_startGeographicMapCellPosition))
+    (bind ?l_endGeographicMapCellPosition (jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ?this ?l_startGeographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -137,7 +137,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_list (jm_createN_4__hOOIO (PathGenerator__s_getInstance_0) ?l_geographicMapInterface ?l_pathFindingInfo 2 ?l_multipassState))
+        (bind ?l_list (jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState (PathGenerator__s_getInstance_0) ?l_geographicMapInterface ?l_pathFindingInfo 2 ?l_multipassState))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -177,18 +177,18 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_endGeographicMapCellPosition (jm_getRandom_1__hO (BasicArrayListUtil__s_getInstance_0) ?l_endList))
+    (bind ?l_endGeographicMapCellPosition (jm_getRandom_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0) ?l_endList))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?l_startGeographicMapCellPosition ?l_endGeographicMapCellPosition) then
         (bind ?l_index (ji (- (jm_size_0 ?l_endList) 1)))
-        (bind ?jfirst_N82012 TRUE)
+        (bind ?jfirst_N82027 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N82012) then
+            (if (not ?jfirst_N82027) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N82012 FALSE)
+            (bind ?jfirst_N82027 FALSE)
             (if (not (>= ?l_index 0)) then
                 (break)
             )
@@ -246,7 +246,7 @@
                 (break)
             )
             (if (<> (jm_isDestroyed_0 ?l_rtsLayer) 0) then
-                (jm_remove_1__hO (jm_getConnectedWaypointList_0 ?this) ?l_rtsLayer)
+                (jm_remove_1__hO__xCollidableDestroyableDamageableLayer (jm_getConnectedWaypointList_0 ?this) ?l_rtsLayer)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -255,7 +255,7 @@
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_insertWaypoint_2__hIO ?l_unitWaypointBehavior 0 ?l_rtsLayer)
+                (jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer ?l_unitWaypointBehavior 0 ?l_rtsLayer)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )

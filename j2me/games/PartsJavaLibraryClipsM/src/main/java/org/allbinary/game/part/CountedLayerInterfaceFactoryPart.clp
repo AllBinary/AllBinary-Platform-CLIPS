@@ -71,7 +71,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_init_2__hIO ?this ?l_total ?l_countedPickedUpLayerInterfaceFactory)
+    (jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory ?this ?l_total ?l_countedPickedUpLayerInterfaceFactory)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -105,7 +105,7 @@
 (deffunction CountedLayerInterfaceFactoryPart__m_init_2__pIO (?this ?p_total ?p_countedPickedUpLayerInterfaceFactory)
     (bind ?l_total ?p_total)
     (bind ?l_countedPickedUpLayerInterfaceFactory ?p_countedPickedUpLayerInterfaceFactory)
-    (jm_setCountedPickedUpLayerInterfaceFactory_1__hO ?this ?l_countedPickedUpLayerInterfaceFactory)
+    (jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory ?this ?l_countedPickedUpLayerInterfaceFactory)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -122,7 +122,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (return (jm_getNextInstance_4__hOIII (jm_getCountedPickedUpLayerInterfaceFactory_0 ?this) ?l_hashtable ?l_x ?l_y ?l_z))
+        (return (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getCountedPickedUpLayerInterfaceFactory_0 ?this) ?l_hashtable ?l_x ?l_y ?l_z))
     else
         (jthrow (Exception__new_1 (jr_str "No more left. Could use a listener to automatically remove")))
         (if (<> ?*jexc* 0) then
@@ -147,7 +147,7 @@
 )
 (deffunction CountedLayerInterfaceFactoryPart__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (CountedLayerInterfaceFactoryPart__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (CountedLayerInterfaceFactoryPart__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

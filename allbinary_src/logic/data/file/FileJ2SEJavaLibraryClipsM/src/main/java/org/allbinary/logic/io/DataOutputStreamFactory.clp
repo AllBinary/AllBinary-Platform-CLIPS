@@ -61,7 +61,7 @@
 )
 (deffunction DataOutputStreamFactory__m_getInstanceForAbFile_1__pO (?this ?p_file)
     (bind ?l_file ?p_file)
-    (bind ?l_idFileOutputStream (AbFileOutputStream__s_createFromAbFile_1__hO ?l_file))
+    (bind ?l_idFileOutputStream (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ?l_file))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -118,7 +118,7 @@
     (bind ?l_newSwtImage ?p_newSwtImage)
     (bind ?l_gc ?p_gc)
     (bind ?l_totalAngle ?p_totalAngle)
-    (return (jm_getRotatedImage2_4__hOOOI ?this ?l_originalSwtImage ?l_newSwtImage ?l_gc ?l_totalAngle))
+    (return (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ?this ?l_originalSwtImage ?l_newSwtImage ?l_gc ?l_totalAngle))
     (return 0)
 )
 (deffunction ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI (?this ?p_bufferedImage ?p_newSwtImage ?p_gc ?p_totalAngle)
@@ -126,7 +126,7 @@
     (bind ?l_newSwtImage ?p_newSwtImage)
     (bind ?l_gc ?p_gc)
     (bind ?l_totalAngle ?p_totalAngle)
-    (return (jm_getRotatedImage2_4__hOOOI ?this ?l_bufferedImage ?l_newSwtImage ?l_gc ?l_totalAngle))
+    (return (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ?this ?l_bufferedImage ?l_newSwtImage ?l_gc ?l_totalAngle))
     (return 0)
 )
 (deffunction ImageSwtRotationUtil__m_getRotatedImages_3__pOII (?this ?p_bufferedImage ?p_numberOfFrames ?p_totalAngle)
@@ -140,17 +140,17 @@
     (bind ?l_angle 0)
     (bind ?l_size (jr_alen ?l_bufferedImageArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N76485 TRUE)
+    (bind ?jfirst_N76648 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N76485) then
+        (if (not ?jfirst_N76648) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N76485 FALSE)
+        (bind ?jfirst_N76648 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
         (bind ?l_angle (ji (* (jidiv ?l_totalAngle ?l_size) ?l_index)))
-        (jr_aset ?l_bufferedImageArray ?l_index (jm_getRotatedImage_2__hOI ?this ?l_bufferedImage ?l_angle))
+        (jr_aset ?l_bufferedImageArray ?l_index (jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int ?this ?l_bufferedImage ?l_angle))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -201,12 +201,12 @@
     (bind ?l_rowIndex 0)
     (bind ?l_nextBufferedImage 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N77475 TRUE)
+    (bind ?jfirst_N77638 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77475) then
+        (if (not ?jfirst_N77638) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N77475 FALSE)
+        (bind ?jfirst_N77638 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

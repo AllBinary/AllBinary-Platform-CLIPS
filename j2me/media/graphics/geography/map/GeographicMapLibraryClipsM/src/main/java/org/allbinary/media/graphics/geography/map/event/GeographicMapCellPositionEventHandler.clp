@@ -67,8 +67,8 @@
 )
 (deffunction GeographicMapCellPositionEventHandler__m_addListener_1__pO (?this ?p_miniMapLayer)
     (bind ?l_miniMapLayer ?p_miniMapLayer)
-    (if (= (jm_contains_1__hO (GeographicMapCellPositionEventHandler__uget_list ?this) ?l_miniMapLayer) 0) then
-        (jm_add_1__hO (GeographicMapCellPositionEventHandler__uget_list ?this) ?l_miniMapLayer)
+    (if (= (jm_contains_1__hO__xMiniMapLayer (GeographicMapCellPositionEventHandler__uget_list ?this) ?l_miniMapLayer) 0) then
+        (jm_add_1__hO__xMiniMapLayer (GeographicMapCellPositionEventHandler__uget_list ?this) ?l_miniMapLayer)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -88,11 +88,11 @@
 )
 (deffunction GeographicMapCellPositionEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (GeographicMapCellPositionEventHandler__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (GeographicMapCellPositionEventHandler__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -101,9 +101,9 @@
 (deffunction GeographicMapCellPositionEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (GeographicMapCellPositionEventHandler__uget_list ?this)))
-    (bind ?jfirst_N70512 TRUE)
+    (bind ?jfirst_N70527 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70512 FALSE)
+        (bind ?jfirst_N70527 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -112,7 +112,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onGeographicMapCellPositionEvent_1__hO ?l_miniMapLayer ?l_eventObject)
+            (jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ?l_miniMapLayer ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -133,7 +133,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_fireEvent_1__hO ?this ?l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ?this ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -143,9 +143,9 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_list (GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList ?this))
     (bind ?l_index (jm_size_0 (GeographicMapCellPositionEventHandler__uget_list ?this)))
-    (bind ?jfirst_N70951 TRUE)
+    (bind ?jfirst_N70966 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70951 FALSE)
+        (bind ?jfirst_N70966 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -154,7 +154,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onRemoveGeographicMapCellPositionEvent_1__hO ?l_miniMapLayer ?l_eventObject)
+            (jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ?l_miniMapLayer ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -182,12 +182,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71359 TRUE)
+    (bind ?jfirst_N71374 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71359) then
+        (if (not ?jfirst_N71374) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71359 FALSE)
+        (bind ?jfirst_N71374 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -197,7 +197,7 @@
                 (break)
             )
             (bind ?l_geographicMapCellPositionEventListenerInterface ?l_eventListenerInterface)
-            (jm_onRemoveGeographicMapCellPositionEvent_1__hO ?l_geographicMapCellPositionEventListenerInterface ?l_eventObject)
+            (jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ?l_geographicMapCellPositionEventListenerInterface ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -224,7 +224,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_geographicMapCellPositionEventListenerInterface ?l_eventListenerInterface)
-    (jm_onGeographicMapCellPositionEvent_1__hO ?l_geographicMapCellPositionEventListenerInterface ?l_eventObject)
+    (jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ?l_geographicMapCellPositionEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

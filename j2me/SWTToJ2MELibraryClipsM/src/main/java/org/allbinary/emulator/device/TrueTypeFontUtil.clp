@@ -106,7 +106,7 @@
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (TrueTypeFontUtil__uset_fontImage ?this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil ?this) ?l_image))
+                (TrueTypeFontUtil__uset_fontImage ?this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil ?this) ?l_image))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -121,7 +121,7 @@
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
-                    (TrueTypeFontUtil__uset_fontImage ?this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil ?this) ?l_image))
+                    (TrueTypeFontUtil__uset_fontImage ?this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil ?this) ?l_image))
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
@@ -135,7 +135,7 @@
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
-                    (TrueTypeFontUtil__uset_fontImage ?this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil ?this) ?l_image))
+                    (TrueTypeFontUtil__uset_fontImage ?this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil ?this) ?l_image))
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
@@ -198,12 +198,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N81788 TRUE)
+    (bind ?jfirst_N81920 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N81788) then
+        (if (not ?jfirst_N81920) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N81788 FALSE)
+        (bind ?jfirst_N81920 FALSE)
         (if (not (< ?l_index (jr_alen ?l_pixels))) then
             (break)
         )
@@ -216,12 +216,12 @@
         (return 0)
     )
     (bind ?l_row 0)
-    (bind ?jfirst_N81903 TRUE)
+    (bind ?jfirst_N82035 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N81903) then
+        (if (not ?jfirst_N82035) then
             (bind ?l_row (ji (+ ?l_row 1)))
         )
-        (bind ?jfirst_N81903 FALSE)
+        (bind ?jfirst_N82035 FALSE)
         (if (not (< ?l_row ?l_height)) then
             (break)
         )
@@ -277,12 +277,12 @@
     (bind ?l_x 0)
     (bind ?l_y 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N82923 TRUE)
+    (bind ?jfirst_N83055 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N82923) then
+        (if (not ?jfirst_N83055) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N82923 FALSE)
+        (bind ?jfirst_N83055 FALSE)
         (if (not (< ?l_index (TrueTypeFontUtil__uget_size ?this))) then
             (break)
         )
@@ -349,12 +349,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N84071 TRUE)
+    (bind ?jfirst_N84203 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84071) then
+        (if (not ?jfirst_N84203) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N84071 FALSE)
+        (bind ?jfirst_N84203 FALSE)
         (if (not (< ?l_index (TrueTypeFontUtil__uget_size ?this))) then
             (break)
         )

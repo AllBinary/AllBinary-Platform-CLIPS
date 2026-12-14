@@ -79,7 +79,7 @@
         else
             (bind ?l_scaledWidth (jr_d2i (jd2f (* ?l_scaleX (jd2f (float ?l_width))))))
             (bind ?l_scaledHeight (jr_d2i (jd2f (* ?l_scaleY (jd2f (float ?l_height))))))
-            (bind ?l_scaledImage (jm_scale_3__hOII (AnimationFactoryImageScaleUtil__uget_imageScaleUtil ?this) ?l_image ?l_scaledWidth ?l_scaledHeight))
+            (bind ?l_scaledImage (jm_scale_3__hOII__xImage_int_int (AnimationFactoryImageScaleUtil__uget_imageScaleUtil ?this) ?l_image ?l_scaledWidth ?l_scaledHeight))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )

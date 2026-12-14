@@ -81,12 +81,12 @@
     (bind ?l_layerHashtableCanBeNull 0)
     (bind ?l_integerCanBeNull 0)
     (bind ?l_cachedIntegerCanBeNull 0)
-    (while (<> (jm_hasMoreElements_1__hO (LevelLayersFinder__uget_enumerationUtil ?this) ?l_enumeration) 0) do
-        (bind ?l_layerHashtableCanBeNull (jm_get_1__hO ?l_hashtable (jm_nextElement_1__hO (LevelLayersFinder__uget_enumerationUtil ?this) ?l_enumeration)))
+    (while (<> (jm_hasMoreElements_1__hO__xEnumeration (LevelLayersFinder__uget_enumerationUtil ?this) ?l_enumeration) 0) do
+        (bind ?l_layerHashtableCanBeNull (jm_get_1__hO__xAny ?l_hashtable (jm_nextElement_1__hO__xEnumeration (LevelLayersFinder__uget_enumerationUtil ?this) ?l_enumeration)))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_integerCanBeNull (jm_get_1__hO ?l_layerHashtableCanBeNull (Layer__sget_ID)))
+        (bind ?l_integerCanBeNull (jm_get_1__hO__xAny ?l_layerHashtableCanBeNull (Layer__sget_ID)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -94,8 +94,8 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (if (= (jm_contains_1__hO ?l_list ?l_cachedIntegerCanBeNull) 0) then
-            (jm_add_1__hO ?l_list ?l_cachedIntegerCanBeNull)
+        (if (= (jm_contains_1__hO__xInteger ?l_list ?l_cachedIntegerCanBeNull) 0) then
+            (jm_add_1__hO__xInteger ?l_list ?l_cachedIntegerCanBeNull)
             (if (<> ?*jexc* 0) then
                 (break)
             )

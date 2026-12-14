@@ -161,7 +161,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_hardwareInterface (jm_getInstance_1__hO (SystemHardwareFactory__s_getInstance_0) ?l_genericOperatingSystem))
+    (bind ?l_hardwareInterface (jm_getInstance_1__hO__xGenericOperatingSystem (SystemHardwareFactory__s_getInstance_0) ?l_genericOperatingSystem))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -199,12 +199,12 @@
         (return 1)
     )
     (bind ?l_index ?l_size)
-    (bind ?jfirst_N89900 TRUE)
+    (bind ?jfirst_N89949 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N89900) then
+        (if (not ?jfirst_N89949) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N89900 FALSE)
+        (bind ?jfirst_N89949 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -213,12 +213,12 @@
             (break)
         )
         (bind ?l_index2 ?l_currentSize)
-        (bind ?jfirst_N89982 TRUE)
+        (bind ?jfirst_N90031 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N89982) then
+            (if (not ?jfirst_N90031) then
                 (bind ?l_index2 (ji (- ?l_index2 1)))
             )
-            (bind ?jfirst_N89982 FALSE)
+            (bind ?jfirst_N90031 FALSE)
             (if (not (>= ?l_index2 0)) then
                 (break)
             )

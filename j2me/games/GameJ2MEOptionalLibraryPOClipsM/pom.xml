@@ -63,7 +63,7 @@
         <module>../../../../workclips/j2me/media/graphics/FormJSEJavaLibraryClipsM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryClipsM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryClipsM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryClipsM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryClipsM</module>-->
 

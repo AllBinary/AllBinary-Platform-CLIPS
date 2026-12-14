@@ -77,7 +77,7 @@
 (deffunction ScrollCurrentSelectionForm__m_init_2__pOO (?this ?p_rectangle ?p_formType)
     (bind ?l_rectangle ?p_rectangle)
     (bind ?l_formType ?p_formType)
-    (ScrollSelectionForm__m_init_2__hOO ?this ?l_rectangle ?l_formType)
+    (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType ?this ?l_rectangle ?l_formType)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -152,12 +152,12 @@
     (bind ?l_totalWidth 0)
     (bind ?l_item 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N75084 TRUE)
+    (bind ?jfirst_N75104 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75084) then
+        (if (not ?jfirst_N75104) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75084 FALSE)
+        (bind ?jfirst_N75104 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -197,12 +197,12 @@
     )
     (bind ?l_item2 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N75641 TRUE)
+    (bind ?jfirst_N75661 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75641) then
+        (if (not ?jfirst_N75661) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75641 FALSE)
+        (bind ?jfirst_N75661 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -249,7 +249,7 @@
     (bind ?l_item ?p_item)
     (bind ?l_dx ?p_dx)
     (bind ?l_dy ?p_dy)
-    (return (jm_getDiffX_1__hO ?this ?l_item))
+    (return (jm_getDiffX_1__hO__xABCustomItem ?this ?l_item))
     (return 0)
 )
 (deffunction ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII (?this ?p_index ?p_item ?p_dx ?p_dy)
@@ -265,7 +265,7 @@
     (bind ?l_item ?p_item)
     (bind ?l_dx ?p_dx)
     (bind ?l_dy ?p_dy)
-    (return (ji (+ (jm_getDiffX_1__hO ?this ?l_item) (ScrollCurrentSelectionForm__uget_halfBorder ?this))))
+    (return (ji (+ (jm_getDiffX_1__hO__xABCustomItem ?this ?l_item) (ScrollCurrentSelectionForm__uget_halfBorder ?this))))
     (return 0)
 )
 (deffunction ScrollCurrentSelectionForm__m_getDiffX_1__pO (?this ?p_item)
@@ -307,12 +307,12 @@
         )
         (bind ?l_item 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N77097 TRUE)
+        (bind ?jfirst_N77117 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N77097) then
+            (if (not ?jfirst_N77117) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N77097 FALSE)
+            (bind ?jfirst_N77117 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -320,25 +320,25 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_diffX (jm_getDx_4__hIOII (ScrollCurrentSelectionForm__uget_preItemIndexDx ?this) ?l_index ?l_item (ScrollCurrentSelectionForm__uget_dx ?this) (ScrollCurrentSelectionForm__uget_dy ?this)))
+            (bind ?l_diffX (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (ScrollCurrentSelectionForm__uget_preItemIndexDx ?this) ?l_index ?l_item (ScrollCurrentSelectionForm__uget_dx ?this) (ScrollCurrentSelectionForm__uget_dy ?this)))
             (if (<> ?*jexc* 0) then
                 (break)
             )
             (if (= ?l_index (jm_getSelectedIndex_0 ?this)) then
-                (bind ?l_delta (jm_paintItem_5__hOIOII ?this ?l_graphics ?l_index ?l_item (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY))
+                (bind ?l_delta (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ?this ?l_graphics ?l_index ?l_item (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable ?this) ?l_graphics ?l_index (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY)
+                (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable ?this) ?l_graphics ?l_index (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
             else
-                (bind ?l_delta (jm_paintUnselectedItem_5__hOIOII ?this ?l_graphics ?l_index ?l_item (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY))
+                (bind ?l_delta (jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ?this ?l_graphics ?l_index ?l_item (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable ?this) ?l_graphics ?l_index (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY)
+                (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable ?this) ?l_graphics ?l_index (ji (+ ?l_deltaX ?l_diffX)) ?l_deltaY)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )

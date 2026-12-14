@@ -14,14 +14,14 @@
 ; 
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.media.audio
-; jclass NullJ2SEControl extends Control
+; jclass NullJ2SEControl extends SoundControl
 (defglobal ?*NullJ2SEControl__sinit* = 0)
 (deffunction NullJ2SEControl__clinit ()
     (if (<> ?*NullJ2SEControl__sinit* 0) then
         (return 0)
     )
     (bind ?*NullJ2SEControl__sinit* 1)
-    (Control__clinit)
+    (SoundControl__clinit)
     (return 0)
 )
 (deffunction NullJ2SEControl__initFields (?this)
@@ -29,7 +29,7 @@
 )
 (deffunction NullJ2SEControl__init_1 (?this ?p_type)
     (bind ?l_type ?p_type)
-    (Control__init_1 ?this ?l_type)
+    (SoundControl__init_1 ?this ?l_type)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

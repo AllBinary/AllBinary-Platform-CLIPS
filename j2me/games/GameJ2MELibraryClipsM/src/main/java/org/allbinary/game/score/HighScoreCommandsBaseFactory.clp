@@ -54,12 +54,12 @@
 (deffunction HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (?this ?p_command)
     (bind ?l_command ?p_command)
     (bind ?l_index (ji (- (jr_alen (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS ?this)) 1)))
-    (bind ?jfirst_N69092 TRUE)
+    (bind ?jfirst_N69178 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69092) then
+        (if (not ?jfirst_N69178) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N69092 FALSE)
+        (bind ?jfirst_N69178 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -76,12 +76,12 @@
 (deffunction HighScoreCommandsBaseFactory__m_getIndex_1__pO (?this ?p_command)
     (bind ?l_command ?p_command)
     (bind ?l_index (ji (- (jr_alen (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS ?this)) 1)))
-    (bind ?jfirst_N69295 TRUE)
+    (bind ?jfirst_N69381 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69295) then
+        (if (not ?jfirst_N69381) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N69295 FALSE)
+        (bind ?jfirst_N69381 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

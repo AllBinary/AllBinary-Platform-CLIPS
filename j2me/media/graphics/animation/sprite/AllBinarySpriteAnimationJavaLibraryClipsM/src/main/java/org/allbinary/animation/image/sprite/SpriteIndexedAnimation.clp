@@ -65,12 +65,12 @@
 (deffunction SpriteIndexedAnimation__m_setBasicColorP_1__pO (?this ?p_basicColor)
     (bind ?l_basicColor ?p_basicColor)
     (bind ?l_index 0)
-    (bind ?jfirst_N73762 TRUE)
+    (bind ?jfirst_N73789 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73762) then
+        (if (not ?jfirst_N73789) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73762 FALSE)
+        (bind ?jfirst_N73789 FALSE)
         (if (not (< ?l_index (jr_alen (SpriteIndexedAnimation__uget_basicColorArray ?this)))) then
             (break)
         )
@@ -108,7 +108,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -122,7 +122,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -130,7 +130,7 @@
 )
 (deffunction SpriteIndexedAnimation__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

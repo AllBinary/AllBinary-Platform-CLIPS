@@ -47,7 +47,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_capitalEventListenerInterface ?l_eventListenerInterface)
-    (jm_onCapitalChangeEvent_1__hO ?l_capitalEventListenerInterface ?l_eventObject)
+    (jm_onCapitalChangeEvent_1__hO__xCapitalEvent ?l_capitalEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

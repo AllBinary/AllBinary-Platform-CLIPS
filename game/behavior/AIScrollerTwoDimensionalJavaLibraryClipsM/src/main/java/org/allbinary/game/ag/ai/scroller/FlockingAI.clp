@@ -75,12 +75,12 @@
     (bind ?l_allBinaryLayer 0)
     (bind ?l_ownerLayerInterface 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N80771 TRUE)
+    (bind ?jfirst_N80907 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N80771) then
+        (if (not ?jfirst_N80907) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N80771 FALSE)
+        (bind ?jfirst_N80907 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -89,7 +89,7 @@
             (break)
         )
         (if (<> (jm_getType_0 ?l_allBinaryLayer) (WeaponLayer__s_getStaticType_0)) then
-            (bind ?l_distance (jm_getXYDistance_1__hO ?this ?l_allBinaryLayer))
+            (bind ?l_distance (jm_getXYDistance_1__hO__xAllBinaryLayer ?this ?l_allBinaryLayer))
             (if (<> ?*jexc* 0) then
                 (break)
             )

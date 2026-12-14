@@ -105,7 +105,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_processPressedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+        (jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -132,7 +132,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_processReleasedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+        (jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -166,7 +166,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_processDraggedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+        (jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -193,7 +193,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_processMovedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+        (jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -217,7 +217,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_processScrolledMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
+    (jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer ?this) ?l_point ?l_deviceId ?l_modifiers)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

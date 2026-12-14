@@ -170,7 +170,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_paintXY_3__hOII (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_graphics ?l_x ?l_y)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -192,7 +192,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_paintThreedXYZ_4__hOIII (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_graphics ?l_x ?l_y ?l_z)
+        (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_graphics ?l_x ?l_y ?l_z)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -211,7 +211,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_setFrameByDirection_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_direction)
+        (jm_setFrameByDirection_1__hO__xDirection (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_direction)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -230,7 +230,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_setFrameToAngle_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_angle)
+        (jm_setFrameToAngle_1__hO__xAngle (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_angle)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -289,7 +289,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_set_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_gl)
+        (jm_set_1__hO__xGL (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_gl)
         (if (<> ?*jexc* 0) then
             (break)
         )

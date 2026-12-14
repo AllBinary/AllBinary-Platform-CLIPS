@@ -55,11 +55,11 @@
 )
 (deffunction PlayerGameInput__m_onPressGameKeyEvent_1__pO (?this ?p_gameKeyEvent)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (jm_add_1__hO ?this ?l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent ?this ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addForRemoval_1__hO ?this ?l_gameKeyEvent)
+    (jm_addForRemoval_1__hO__xGameKeyEvent ?this ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -67,7 +67,7 @@
 )
 (deffunction PlayerGameInput__m_onDownGameKeyEvent_1__pO (?this ?p_gameKeyEvent)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (jm_add_1__hO ?this ?l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent ?this ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -75,11 +75,11 @@
 )
 (deffunction PlayerGameInput__m_onDownKeyEvent_1__pO (?this ?p_gameKeyEvent)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (jm_add_1__hO ?this ?l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent ?this ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addForRemoval_1__hO ?this ?l_gameKeyEvent)
+    (jm_addForRemoval_1__hO__xGameKeyEvent ?this ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -95,7 +95,7 @@
 )
 (deffunction PlayerGameInput__m_onUpGameKeyEvent_1__pO (?this ?p_gameKeyEvent)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (jm_addForRemoval_1__hO ?this ?l_gameKeyEvent)
+    (jm_addForRemoval_1__hO__xGameKeyEvent ?this ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -69,7 +69,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addListener_1__hO (MineLayer__uget_viewPositionEventHandler ?this) ?this)
+    (jm_addListener_1__hO__xAllBinaryLayer (MineLayer__uget_viewPositionEventHandler ?this) ?this)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

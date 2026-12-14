@@ -69,12 +69,12 @@
     (bind ?l_next 0)
     (bind ?l_weaponLayer 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N73847 TRUE)
+    (bind ?jfirst_N73862 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73847) then
+        (if (not ?jfirst_N73862) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73847 FALSE)
+        (bind ?jfirst_N73862 FALSE)
         (if (not (< ?l_index (ArcedMultiBeamWeaponPart__uget_total ?this))) then
             (break)
         )

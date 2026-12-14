@@ -71,7 +71,7 @@
     )
     (if (<> (jm_isMutable_0 ?l_image) 0) then
         (bind ?l_mutableImage ?l_image)
-        (jm_disposeResource_1__hO ?this (jm_getImage_0 ?l_mutableImage))
+        (jm_disposeResource_1__hO__xResource ?this (jm_getImage_0 ?l_mutableImage))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

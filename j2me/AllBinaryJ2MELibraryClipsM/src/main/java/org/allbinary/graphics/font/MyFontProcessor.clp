@@ -64,7 +64,7 @@
     (MyFontProcessor__clinit)
     (bind ?l_font ?p_font)
     (bind ?l_size ?p_size)
-    (return (ji (* (MyFontProcessor__s_defaultCharWidth_1__hO ?l_font) ?l_size)))
+    (return (ji (* (MyFontProcessor__s_defaultCharWidth_1__hO__xFont ?l_font) ?l_size)))
     (return 0)
 )
 (deffunction MyFontProcessor__s_getInstance_0 ()

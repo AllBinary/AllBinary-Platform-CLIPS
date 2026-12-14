@@ -75,7 +75,7 @@
     (bind ?l_STAIRS_UP_CELL_TYPE ?l_BLOCK_CELL_TYPE)
     (bind ?l_STAIRS_DOWN_CELL_TYPE ?l_BLOCK_CELL_TYPE)
     (bind ?l_OTHER_CELL_TYPE ?l_BLOCK_CELL_TYPE)
-    (bind ?l_keyArray (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) ?l_tileTypeToTileIdsMap))
+    (bind ?l_keyArray (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) ?l_tileTypeToTileIdsMap))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -84,12 +84,12 @@
     (bind ?l_key 0)
     (bind ?l_basicPlatormGeographicMapCellType 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N69310 TRUE)
+    (bind ?jfirst_N69353 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69310) then
+        (if (not ?jfirst_N69353) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69310 FALSE)
+        (bind ?jfirst_N69353 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -208,7 +208,7 @@
 )
 (deffunction BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO (?this ?p_cellType)
     (bind ?l_cellType ?p_cellType)
-    (if (<> (jm_isType_1__hO (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE ?this) ?l_cellType) 0) then
+    (if (<> (jm_isType_1__hO__xGeographicMapCellType (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE ?this) ?l_cellType) 0) then
         (return 1)
     )
     (return 0)

@@ -101,7 +101,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_init_1__hO (PathFindingInfoFactory__uget_pathFinder ?this) ?l_geographicMapInterface)
+    (jm_init_1__hO__xBasicGeographicMap (PathFindingInfoFactory__uget_pathFinder ?this) ?l_geographicMapInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

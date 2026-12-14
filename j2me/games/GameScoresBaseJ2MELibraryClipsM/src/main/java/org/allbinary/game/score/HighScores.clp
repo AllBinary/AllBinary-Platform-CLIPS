@@ -78,7 +78,7 @@
 )
 (deffunction HighScores__m_addHighScore_1__pO (?this ?p_newHighScore)
     (bind ?l_newHighScore ?p_newHighScore)
-    (jm_add_1__hO (HighScores__uget_orderedHighScoresList ?this) ?l_newHighScore)
+    (jm_add_1__hO__xHighScore (HighScores__uget_orderedHighScoresList ?this) ?l_newHighScore)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

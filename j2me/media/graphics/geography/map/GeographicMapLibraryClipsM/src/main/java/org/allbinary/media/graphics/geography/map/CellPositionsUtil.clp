@@ -117,7 +117,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_add_1__hO ?l_reusableList ?l_geographicMapCellPosition)
+            (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_geographicMapCellPosition)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -172,8 +172,8 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (if (and (= (jm_contains_1__hO ?l_reusableList ?l_geographicMapCellPosition) 0) (= (jm_contains_1__hO ?l_occupyList ?l_geographicMapCellPosition) 0)) then
-                (jm_add_1__hO ?l_reusableList ?l_geographicMapCellPosition)
+            (if (and (= (jm_contains_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_geographicMapCellPosition) 0) (= (jm_contains_1__hO__xGeographicMapCellPosition ?l_occupyList ?l_geographicMapCellPosition) 0)) then
+                (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableList ?l_geographicMapCellPosition)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -230,7 +230,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_add_1__hO ?l_reusableSurroundingList ?l_geographicMapCellPosition)
+            (jm_add_1__hO__xGeographicMapCellPosition ?l_reusableSurroundingList ?l_geographicMapCellPosition)
             (if (<> ?*jexc* 0) then
                 (break)
             )

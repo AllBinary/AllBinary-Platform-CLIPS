@@ -48,11 +48,11 @@
         (return 0)
     )
     (while TRUE do
-        (bind ?l_audioInputStream (AudioSystem__s_getAudioInputStream_1__hO ?l_inputStream))
+        (bind ?l_audioInputStream (AudioSystem__s_getAudioInputStream_1__hO__xInputStream ?l_inputStream))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_clip (jm_create_1__hO ?this ?l_audioInputStream))
+        (bind ?l_clip (jm_create_1__hO__xAudioInputStream ?this ?l_audioInputStream))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -93,7 +93,7 @@
     (return ?this)
 )
 (deffunction PCClipWavPlayer__m_close_0 (?this)
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_1__new_1 ?this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_1__new_1 ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -119,7 +119,7 @@
     (return 0)
 )
 (deffunction PCClipWavPlayer__m_start_0 (?this)
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_2__new_1 ?this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_2__new_1 ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -154,7 +154,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_open_1__hO ?l_clip ?l_audioInputStream)
+    (jm_open_1__hO__xAudioInputStream ?l_clip ?l_audioInputStream)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -162,7 +162,7 @@
     (return 0)
 )
 (deffunction PCClipWavPlayer__m_stop_0 (?this)
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_3__new_1 ?this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_3__new_1 ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -235,12 +235,12 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N85687 TRUE)
+        (bind ?jfirst_N85747 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N85687) then
+            (if (not ?jfirst_N85747) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N85687 FALSE)
+            (bind ?jfirst_N85747 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

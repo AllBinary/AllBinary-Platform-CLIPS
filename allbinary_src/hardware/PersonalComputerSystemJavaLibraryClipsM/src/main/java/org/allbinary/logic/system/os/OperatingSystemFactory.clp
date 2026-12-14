@@ -156,7 +156,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_putL_1__hO (OperatingSystemFactory__uget_logUtil ?this) ?l_log)
+            (jm_putL_1__hO__xLog (OperatingSystemFactory__uget_logUtil ?this) ?l_log)
             (if (<> ?*jexc* 0) then
                 (break)
             )

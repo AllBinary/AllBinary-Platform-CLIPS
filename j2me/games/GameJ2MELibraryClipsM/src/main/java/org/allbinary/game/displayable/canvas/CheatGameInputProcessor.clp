@@ -81,12 +81,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N83136 TRUE)
+        (bind ?jfirst_N83214 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N83136) then
+            (if (not ?jfirst_N83214) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N83136 FALSE)
+            (bind ?jfirst_N83214 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -94,7 +94,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_key (GameKeyEventUtil__s_getKey_1__hO ?l_anyType))
+            (bind ?l_key (GameKeyEventUtil__s_getKey_1__hO__xAny ?l_anyType))
             (if (<> ?*jexc* 0) then
                 (break)
             )

@@ -120,7 +120,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (if (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0) then
+        (if (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
             (if (= (jm_isFullscreen_0 ?this) 0) then
                 (jm_setFullscreen_1__hZ ?this 1)
                 (if (<> ?*jexc* 0) then

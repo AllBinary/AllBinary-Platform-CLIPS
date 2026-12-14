@@ -50,7 +50,7 @@
 )
 (deffunction DemoGameMidletEvent__m_init_1__pO (?this ?p_anyType)
     (bind ?l_anyType ?p_anyType)
-    (jm_setSource_1__hO ?this ?l_anyType)
+    (jm_setSource_1__hO__xAny ?this ?l_anyType)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -67,7 +67,7 @@
     )
     (WeaponLayer__initFields ?this)
     (WeaponLayer__uset_initAnimationInterface ?this ?l_animationInterface)
-    (jm_setAnimationInterface_1__hO ?this ?l_animationInterface)
+    (jm_setAnimationInterface_1__hO__xAnimation ?this ?l_animationInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -87,7 +87,7 @@
 )
 (deffunction WeaponLayer__m_setCollidableInferface_1__pO (?this ?p_collidableInferface)
     (bind ?l_collidableInferface ?p_collidableInferface)
-    (MultiPlayerGameLayer__m_setCollidableInferface_1__hO ?this ?l_collidableInferface)
+    (MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior ?this ?l_collidableInferface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -112,7 +112,7 @@
     (bind ?l_otherAngle ?p_otherAngle)
     (bind ?l_weaponProperties ?p_weaponProperties)
     (bind ?l_scoreable ?p_scoreable)
-    (jm_setWeaponPropertiesP_1__hO ?this ?l_weaponProperties)
+    (jm_setWeaponPropertiesP_1__hO__xWeaponProperties ?this ?l_weaponProperties)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -124,11 +124,11 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setOwnerLayerInterface_1__hO ?this ?l_sourceLayerInterface)
+    (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer ?this ?l_sourceLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_init_1__hO (WeaponLayer__uget_collidableWeaponBehavior ?this) ?l_sourceLayerInterface)
+    (jm_init_1__hO__xAllBinaryLayer (WeaponLayer__uget_collidableWeaponBehavior ?this) ?l_sourceLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -329,7 +329,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paintXY_3__hOII (WeaponLayer__uget_animationInterface ?this) ?l_graphics (ji (- (jm_getX_0 ?l_viewPosition) (jm_getHalfWidth_0 ?this))) (ji (- (jm_getY_0 ?l_viewPosition) (jm_getHalfHeight_0 ?this))))
+    (jm_paintXY_3__hOII__xGraphics_int_int (WeaponLayer__uget_animationInterface ?this) ?l_graphics (ji (- (jm_getX_0 ?l_viewPosition) (jm_getHalfWidth_0 ?this))) (ji (- (jm_getY_0 ?l_viewPosition) (jm_getHalfHeight_0 ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -341,7 +341,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paintThreedXYZ_4__hOIII (WeaponLayer__uget_animationInterface ?this) ?l_graphics (ji (- (jm_getX_0 ?l_viewPosition) (jm_getHalfWidth_0 ?this))) (ji (- (jm_getY_0 ?l_viewPosition) (jm_getHalfHeight_0 ?this))) (ji (- (jm_getZ_0 ?l_viewPosition) (jm_getHalfDepth_0 ?this))))
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (WeaponLayer__uget_animationInterface ?this) ?l_graphics (ji (- (jm_getX_0 ?l_viewPosition) (jm_getHalfWidth_0 ?this))) (ji (- (jm_getY_0 ?l_viewPosition) (jm_getHalfHeight_0 ?this))) (ji (- (jm_getZ_0 ?l_viewPosition) (jm_getHalfDepth_0 ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -384,7 +384,7 @@
 )
 (deffunction WeaponLayer__m_set_1__pO (?this ?p_gl)
     (bind ?l_gl ?p_gl)
-    (jm_set_1__hO (WeaponLayer__uget_initAnimationInterface ?this) ?l_gl)
+    (jm_set_1__hO__xGL (WeaponLayer__uget_initAnimationInterface ?this) ?l_gl)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

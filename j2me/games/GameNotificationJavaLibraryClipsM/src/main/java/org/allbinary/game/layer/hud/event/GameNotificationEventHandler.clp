@@ -74,7 +74,7 @@
         (return 0)
     )
     (if (<> ?l_eventListenerInterface (NullEventListener__sget_NULL_EVENT_LISTENER)) then
-        (jm_addListenerInterface_1__hO ?this ?l_eventListenerInterface)
+        (jm_addListenerInterface_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -93,7 +93,7 @@
         (return 0)
     )
     (bind ?l_gameNotificationListenerInterface ?l_eventListenerInterface)
-    (jm_onGameNotificationEvent_1__hO ?l_gameNotificationListenerInterface ?l_eventObject)
+    (jm_onGameNotificationEvent_1__hO__xGameNotificationEvent ?l_gameNotificationListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

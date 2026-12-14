@@ -128,7 +128,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_close_1__hO (SimpleFileUtil__uget_streamUtil ?this) ?l_inputStream)
+        (jm_close_1__hO__xInputStream (SimpleFileUtil__uget_streamUtil ?this) ?l_inputStream)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -137,7 +137,7 @@
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
         (bind ?l_e ?*jexc*)
         (bind ?*jexc* 0)
-        (jm_close_1__hO (SimpleFileUtil__uget_streamUtil ?this) ?l_inputStream)
+        (jm_close_1__hO__xInputStream (SimpleFileUtil__uget_streamUtil ?this) ?l_inputStream)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -195,12 +195,12 @@
     )
     (bind ?l_size (jr_alen ?l_stringArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N71858 TRUE)
+    (bind ?jfirst_N73413 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71858) then
+        (if (not ?jfirst_N73413) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71858 FALSE)
+        (bind ?jfirst_N73413 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

@@ -93,7 +93,7 @@
     (bind ?l_scaleNominatorY ?p_scaleNominatorY)
     (bind ?l_scaleDenominatorY ?p_scaleDenominatorY)
     (bind ?l_cached ?p_cached)
-    (return (jm_createImage3_8__hOODDDDZZ ?this ?l_imageCache ?l_originalImage ?l_scaleNominatorX ?l_scaleDenominatorX ?l_scaleNominatorY ?l_scaleDenominatorY ?l_cached 1))
+    (return (jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ?this ?l_imageCache ?l_originalImage ?l_scaleNominatorX ?l_scaleDenominatorX ?l_scaleNominatorY ?l_scaleDenominatorY ?l_cached 1))
     (return 0)
 )
 (deffunction ImageScaleUtil__m_createImage3_8__pOODDDDZZ (?this ?p_imageCache ?p_originalImage ?p_scaleNominatorX ?p_scaleDenominatorX ?p_scaleNominatorY ?p_scaleDenominatorY ?p_cached ?p_mutable)
@@ -122,7 +122,7 @@
     )
     (bind ?l_scaleX (jd2f (/ ?l_scaleNominatorX ?l_scaleDenominatorX)))
     (bind ?l_scaleY (jd2f (/ ?l_scaleNominatorY ?l_scaleDenominatorY)))
-    (bind ?l_scaledImage (jm_createImageWH_4__hOIIZ (ImageScaleUtil__uget_imageCopyUtil ?this) ?l_originalImage (jr_d2i (jd2f (* ?l_scaleX (jd2f (float ?l_width))))) (jr_d2i (jd2f (* ?l_scaleY (jd2f (float ?l_height))))) ?l_mutable))
+    (bind ?l_scaledImage (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (ImageScaleUtil__uget_imageCopyUtil ?this) ?l_originalImage (jr_d2i (jd2f (* ?l_scaleX (jd2f (float ?l_width))))) (jr_d2i (jd2f (* ?l_scaleY (jd2f (float ?l_height))))) ?l_mutable))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -162,7 +162,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_scaledImage (jm_createImageWH_4__hOIIZ (ImageScaleUtil__uget_imageCopyUtil ?this) ?l_originalImage (jr_d2i (jd2f (* ?l_scaleX (jd2f (float ?l_width))))) (jr_d2i (jd2f (* ?l_scaleY (jd2f (float ?l_height))))) ?l_mutable))
+    (bind ?l_scaledImage (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (ImageScaleUtil__uget_imageCopyUtil ?this) ?l_originalImage (jr_d2i (jd2f (* ?l_scaleX (jd2f (float ?l_width))))) (jr_d2i (jd2f (* ?l_scaleY (jd2f (float ?l_height))))) ?l_mutable))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

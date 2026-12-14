@@ -120,14 +120,14 @@
             (break)
         )
         (if (or (or (or (= ?l_pickedUpLayerType (jgetf_BEAM ?l_pickedUpLayerTypeFactory)) (= ?l_pickedUpLayerType (jgetf_MINE ?l_pickedUpLayerTypeFactory))) (= ?l_pickedUpLayerType (jgetf_PROJECTILE ?l_pickedUpLayerTypeFactory))) (= ?l_pickedUpLayerType (jgetf_ENHANCEMENT ?l_pickedUpLayerTypeFactory))) then
-            (jm_add_1__hO ?this ?l_pickedUpLayerInterfaceFactoryInterface)
+            (jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface ?this ?l_pickedUpLayerInterfaceFactoryInterface)
             (if (<> ?*jexc* 0) then
                 (break)
             )
         else
             (if (= (jm_getPickedUpLayerType_0 ?l_pickedUpLayerInterfaceFactoryInterface) (jgetf_PART ?l_pickedUpLayerTypeFactory)) then
                 (bind ?l_collidableDestroyableDamageableLayer (PickupBehavior__uget_ownerLayerInterface ?this))
-                (jm_addPart_1__hO ?l_collidableDestroyableDamageableLayer ?l_pickedUpLayerInterfaceFactoryInterface)
+                (jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface ?l_collidableDestroyableDamageableLayer ?l_pickedUpLayerInterfaceFactoryInterface)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -135,7 +135,7 @@
                 (if (= ?l_pickedUpLayerType (jgetf_NONE ?l_pickedUpLayerTypeFactory)) then
                 else
                     (bind ?l_pickupProcessorInterface ?l_pickedUpLayerInterfaceFactoryInterface)
-                    (jm_doPickup_1__hO ?this ?l_pickupProcessorInterface)
+                    (jm_doPickup_1__hO__xPickupProcessorInterface ?this ?l_pickupProcessorInterface)
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
@@ -171,7 +171,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addAt_2__hOI ?this ?l_countedPickedUpLayerInterfaceFactoryInterface ?l_partIndex)
+    (jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int ?this ?l_countedPickedUpLayerInterfaceFactoryInterface ?l_partIndex)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -202,12 +202,12 @@
     (bind ?l_nextCountedLayerInterfaceFactory 0)
     (bind ?l_countedPickedUpLayerInterfaceFactory 0)
     (bind ?l_index (PickupBehavior__uget_countedIndex ?this))
-    (bind ?jfirst_N74677 TRUE)
+    (bind ?jfirst_N74692 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74677) then
+        (if (not ?jfirst_N74692) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74677 FALSE)
+        (bind ?jfirst_N74692 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -220,9 +220,9 @@
             (break)
         )
         (bind ?l_index2 (jr_alen ?l_pickedUpLayerTypeArray))
-        (bind ?jfirst_N74775 TRUE)
+        (bind ?jfirst_N74790 TRUE)
         (while TRUE do
-            (bind ?jfirst_N74775 FALSE)
+            (bind ?jfirst_N74790 FALSE)
             (if (not (>= (bind ?l_index2 (ji (- ?l_index2 1))) 0)) then
                 (break)
             )
@@ -253,12 +253,12 @@
     (bind ?l_size (jr_alen ?l_partInterfaceArray))
     (bind ?l_nextCountedLayerInterfaceFactory 0)
     (bind ?l_index (PickupBehavior__uget_countedIndex ?this))
-    (bind ?jfirst_N75310 TRUE)
+    (bind ?jfirst_N75325 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75310) then
+        (if (not ?jfirst_N75325) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75310 FALSE)
+        (bind ?jfirst_N75325 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

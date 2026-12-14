@@ -47,7 +47,7 @@
     (bind ?l_hashtable ?p_hashtable)
     (bind ?l_ownerLayerInterface ?p_ownerLayerInterface)
     (bind ?l_gameInput ?p_gameInput)
-    (bind ?l_visitorCanBeNull (jm_get_1__hO ?l_hashtable (BasicAI__sget_AI_VISITOR)))
+    (bind ?l_visitorCanBeNull (jm_get_1__hO__xAny ?l_hashtable (BasicAI__sget_AI_VISITOR)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -65,7 +65,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_artificialIntelligenceInterface (jm_getInstance_3__hOOO (BasicRandomAIFactory__new_0) ?l_hashtable2 ?l_ownerLayerInterface ?l_gameInput))
+    (bind ?l_artificialIntelligenceInterface (jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput (BasicRandomAIFactory__new_0) ?l_hashtable2 ?l_ownerLayerInterface ?l_gameInput))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

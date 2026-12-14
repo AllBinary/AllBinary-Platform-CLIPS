@@ -117,7 +117,7 @@
 )
 (deffunction DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO ?this ?l_eventListenerInterface)
+    (DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -131,7 +131,7 @@
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_removeListenerSingleThreaded_1__hO (jr_aget (DownGameKeyEventHandler__sget_instanceArray) ?l_index) ?l_eventListenerInterface)
+        (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (jr_aget (DownGameKeyEventHandler__sget_instanceArray) ?l_index) ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -143,7 +143,7 @@
 )
 (deffunction DownGameKeyEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (DownGameKeyEventHandlerBase__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -157,7 +157,7 @@
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_removeListener_1__hO (jr_aget (DownGameKeyEventHandler__sget_instanceArray) ?l_index) ?l_eventListenerInterface)
+        (jm_removeListener_1__hO__xEventListenerInterface (jr_aget (DownGameKeyEventHandler__sget_instanceArray) ?l_index) ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (break)
         )

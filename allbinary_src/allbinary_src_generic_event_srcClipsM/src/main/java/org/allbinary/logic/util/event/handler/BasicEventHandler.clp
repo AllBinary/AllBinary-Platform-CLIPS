@@ -90,7 +90,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_eventListenerInterface))
+            (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xEventListenerInterface (StringUtil__s_getInstance_0) ?l_eventListenerInterface))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -128,8 +128,8 @@
 )
 (deffunction BasicEventHandler__m_addListenerSingleThreaded_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (if (= (jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
-        (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (if (= (jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
+        (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -138,8 +138,8 @@
 )
 (deffunction BasicEventHandler__m_addListenerInterface_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (if (= (jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
-        (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (if (= (jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
+        (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -148,7 +148,7 @@
 )
 (deffunction BasicEventHandler__m_removeListenerSingleThreaded_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -156,7 +156,7 @@
 )
 (deffunction BasicEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -172,7 +172,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_process_2__hOO ?this ?l_eventObject ?l_eventListenerInterface)
+            (jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface ?this ?l_eventObject ?l_eventListenerInterface)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -203,7 +203,7 @@
 (deffunction BasicEventHandler__m_process_2__pOO (?this ?p_eventObject ?p_eventListenerInterface)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_onEvent_1__hO ?l_eventListenerInterface ?l_eventObject)
+    (jm_onEvent_1__hO__xAllBinaryEventObject ?l_eventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -61,7 +61,7 @@
         (return 0)
     )
     (if (> (jr_alen (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam ?this)) ?l_index) then
-        (bind ?l_size (jm_getGroupSizeFromInterface_1__hO (GroupLayerManagerListener__s_getInstance_0) ?l_layerInterface))
+        (bind ?l_size (jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer (GroupLayerManagerListener__s_getInstance_0) ?l_layerInterface))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -72,7 +72,7 @@
             )
         )
     )
-    (SequenceAI__m_processAI_1__hO ?this ?l_allBinaryLayerManager)
+    (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager ?this ?l_allBinaryLayerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

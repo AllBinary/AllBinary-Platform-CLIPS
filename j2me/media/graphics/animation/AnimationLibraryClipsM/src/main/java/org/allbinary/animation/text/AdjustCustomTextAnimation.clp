@@ -74,7 +74,7 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (CustomTextAnimation__m_paintXY_3__hOII ?this ?l_graphics (ji (+ ?l_x (AdjustCustomTextAnimation__uget_dx ?this))) (ji (+ ?l_y (AdjustCustomTextAnimation__uget_dy ?this))))
+    (CustomTextAnimation__m_paintXY_3__hOII__xGraphics_int_int ?this ?l_graphics (ji (+ ?l_x (AdjustCustomTextAnimation__uget_dx ?this))) (ji (+ ?l_y (AdjustCustomTextAnimation__uget_dy ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

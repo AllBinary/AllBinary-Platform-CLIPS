@@ -90,7 +90,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setBasicColorP_1__hO ?this ?l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -289,7 +289,7 @@
     (bind ?l_string ?p_string)
     (bind ?l_string2 ?p_string2)
     (bind ?l_offset ?p_offset)
-    (jm_process_1__hO (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -313,7 +313,7 @@
     (bind ?l_string2 ?p_string2)
     (bind ?l_offset ?p_offset)
     (bind ?l_offset2 ?p_offset2)
-    (jm_process_1__hO (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -341,7 +341,7 @@
     (bind ?l_len2 ?p_len2)
     (bind ?l_xOffset ?p_xOffset)
     (bind ?l_xOffset2 ?p_xOffset2)
-    (jm_process_1__hO (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -372,7 +372,7 @@
     (bind ?l_offset2 ?p_offset2)
     (bind ?l_len2 ?p_len2)
     (bind ?l_xOffset ?p_xOffset)
-    (jm_process_1__hO (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -399,7 +399,7 @@
     (bind ?l_charArray ?p_charArray)
     (bind ?l_offset ?p_offset)
     (bind ?l_len ?p_len)
-    (jm_process_1__hO (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -420,7 +420,7 @@
 (deffunction BasicHud_1__m_paintString_2__pOS (?this ?p_graphics ?p_string)
     (bind ?l_graphics ?p_graphics)
     (bind ?l_string ?p_string)
-    (jm_process_1__hO (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

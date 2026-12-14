@@ -140,15 +140,15 @@
 (deffunction CurrentDisplayableFactory__m_setMyCanvas_1__pO (?this ?p_displayable)
     (bind ?l_displayable ?p_displayable)
     (if (jisa (jclass (CurrentDisplayableFactory__uget_displayable ?this)) ?*jcid_MyCanvas*) then
-        (if (<> (jm_hasChild_1__hO ?l_displayable (CurrentDisplayableFactory__uget_displayable ?this)) 0) then
-            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Child Displayable is already set for: ")) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_displayable))) ?this (CurrentDisplayableFactory__uget_SET_DISPLAYABLE ?this))
+        (if (<> (jm_hasChild_1__hO__xMyCanvas ?l_displayable (CurrentDisplayableFactory__uget_displayable ?this)) 0) then
+            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Child Displayable is already set for: ")) (jm_toString_1__hO__xMyCanvas (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_displayable))) ?this (CurrentDisplayableFactory__uget_SET_DISPLAYABLE ?this))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
             (return 0)
         )
     )
-    (jm_setDisplayable_1__hO ?this ?l_displayable)
+    (jm_setDisplayable_1__hO__xMyCanvas ?this ?l_displayable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -157,7 +157,7 @@
 (deffunction CurrentDisplayableFactory__m_setDisplayable_1__pO (?this ?p_displayable)
     (bind ?l_displayable ?p_displayable)
     (CurrentDisplayableFactory__uset_displayable ?this ?l_displayable)
-    (jm_setOpenGlReadydisplayable_1__hO ?this ?l_displayable)
+    (jm_setOpenGlReadydisplayable_1__hO__xDisplayable ?this ?l_displayable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -178,7 +178,7 @@
 )
 (deffunction CurrentDisplayableFactory__m_setRunnable_1__pO (?this ?p_runnable)
     (bind ?l_runnable ?p_runnable)
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE ?this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_runnable))) ?this (CurrentDisplayableFactory__uget_SET_RUNNABLE ?this))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE ?this)) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_runnable))) ?this (CurrentDisplayableFactory__uget_SET_RUNNABLE ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -189,7 +189,7 @@
             (return 0)
         )
     else
-        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE ?this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_runnable))) ?this (CurrentDisplayableFactory__uget_SET_RUNNABLE ?this))
+        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE ?this)) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_runnable))) ?this (CurrentDisplayableFactory__uget_SET_RUNNABLE ?this))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -277,7 +277,7 @@
 )
 (deffunction CurrentDisplayableFactory__m_setUsedRunnable_1__pO (?this ?p_usedRunnable)
     (bind ?l_usedRunnable ?p_usedRunnable)
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE ?this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil ?this) (CurrentDisplayableFactory__uget_runnable ?this))) (jgetf_COLON_SEP (CommonSeps__s_getInstance_0))) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_usedRunnable))) ?this (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE ?this))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE ?this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil ?this) (CurrentDisplayableFactory__uget_runnable ?this))) (jgetf_COLON_SEP (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil ?this) ?l_usedRunnable))) ?this (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

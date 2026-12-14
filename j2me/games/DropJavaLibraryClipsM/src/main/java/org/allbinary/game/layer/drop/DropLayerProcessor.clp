@@ -73,12 +73,12 @@
     (bind ?l_layerInterface 0)
     (bind ?l_dropLayerInterface 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N70131 TRUE)
+    (bind ?jfirst_N70146 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70131) then
+        (if (not ?jfirst_N70146) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70131 FALSE)
+        (bind ?jfirst_N70146 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

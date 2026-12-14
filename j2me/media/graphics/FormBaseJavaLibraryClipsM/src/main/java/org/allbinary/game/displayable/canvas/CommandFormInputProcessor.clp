@@ -134,7 +134,7 @@
             (return 0)
         )
     else
-        (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0) (CommandRunnable__new_2 ?this ?l_command))
+        (jm_runTask_1__hO__xCommandRunnable (PrimaryThreadPool__s_getInstance_0) (CommandRunnable__new_2 ?this ?l_command))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -163,12 +163,12 @@
         (bind ?l_key 0)
         (bind ?l_gameKeyEvent 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N83522 TRUE)
+        (bind ?jfirst_N83635 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N83522) then
+            (if (not ?jfirst_N83635) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N83522 FALSE)
+            (bind ?jfirst_N83635 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -224,7 +224,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_processMotionInput_1__hO ?this ?l_motionGestureEvent)
+        (jm_processMotionInput_1__hO__xMotionGestureEvent ?this ?l_motionGestureEvent)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -251,8 +251,8 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (if (<> (jm_isInForm_1__hO (CommandFormInputProcessor__uget_form ?this) ?l_point) 0) then
-            (bind ?l_index (jm_getSelectedIndexForPoint_1__hO (CommandFormInputProcessor__uget_form ?this) ?l_point))
+        (if (<> (jm_isInForm_1__hO__xGPoint (CommandFormInputProcessor__uget_form ?this) ?l_point) 0) then
+            (bind ?l_index (jm_getSelectedIndexForPoint_1__hO__xGPoint (CommandFormInputProcessor__uget_form ?this) ?l_point))
             (if (<> ?*jexc* 0) then
                 (return 0)
             )

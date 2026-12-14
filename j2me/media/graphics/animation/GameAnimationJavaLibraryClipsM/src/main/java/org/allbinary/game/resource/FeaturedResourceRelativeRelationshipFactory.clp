@@ -77,12 +77,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69844 TRUE)
+    (bind ?jfirst_N69859 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69844) then
+        (if (not ?jfirst_N69859) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69844 FALSE)
+        (bind ?jfirst_N69859 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -96,7 +96,7 @@
                 (break)
             )
             (if (<> ?l_list (jm_getImmutableInstance_0 (FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil ?this))) then
-                (return (jm_duplicate_2__hOO ?this ?l_list ?l_layer))
+                (return (jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer ?this ?l_list ?l_layer))
             )
         )
     )
@@ -125,12 +125,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N70436 TRUE)
+    (bind ?jfirst_N70451 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70436) then
+        (if (not ?jfirst_N70451) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70436 FALSE)
+        (bind ?jfirst_N70451 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -138,7 +138,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_add_1__hO ?l_newList (RelativeLayerRelationship__new_3 ?l_layer (jm_createXY_2__hII ?l_pointFactory (jm_getX_0 ?l_relativeRelationship) (jm_getY_0 ?l_relativeRelationship)) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))))
+        (jm_add_1__hO__xRelativeLayerRelationship ?l_newList (RelativeLayerRelationship__new_3 ?l_layer (jm_createXY_2__hII ?l_pointFactory (jm_getX_0 ?l_relativeRelationship) (jm_getY_0 ?l_relativeRelationship)) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))))
         (if (<> ?*jexc* 0) then
             (break)
         )

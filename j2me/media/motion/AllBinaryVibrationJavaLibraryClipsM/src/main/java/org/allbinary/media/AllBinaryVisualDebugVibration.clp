@@ -91,7 +91,7 @@
     (bind ?l_graphics ?p_graphics)
     (if (<> (jm_isTimeTNT_0 (AllBinaryVisualDebugVibration__uget_timeDelayHelper ?this)) 0) then
         (jsetf_delay (AllBinaryVisualDebugVibration__uget_timeDelayHelper ?this) (Integer__sget_MAX_VALUE))
-        (jm_process_1__hO (AllBinaryVisualDebugVibration__uget_myFontProcessor ?this) ?l_graphics)
+        (jm_process_1__hO__xGraphics (AllBinaryVisualDebugVibration__uget_myFontProcessor ?this) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

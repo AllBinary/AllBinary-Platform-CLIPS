@@ -172,7 +172,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setCommandListener_1__hO ?this ?l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener ?this ?l_cmdListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

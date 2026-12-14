@@ -48,7 +48,7 @@
 (deffunction Special3GameInputInterfaceProcessor__m_processEvent_2__pOO (?this ?p_allbinaryLayerManager ?p_gameKeyEvent)
     (bind ?l_allbinaryLayerManager ?p_allbinaryLayerManager)
     (bind ?l_gameKeyEvent ?p_gameKeyEvent)
-    (jm_special3_2__hOO (Special3GameInputInterfaceProcessor__uget_specialGameInputInterface ?this) ?l_allbinaryLayerManager ?l_gameKeyEvent)
+    (jm_special3_2__hOO__xAllBinaryLayerManager_GameKeyEvent (Special3GameInputInterfaceProcessor__uget_specialGameInputInterface ?this) ?l_allbinaryLayerManager ?l_gameKeyEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

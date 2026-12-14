@@ -56,11 +56,11 @@
         (return 0)
     )
     (Driver__initFields ?this)
-    (jm_setTurnSpeed_1__hO ?this ?l_turnSpeed)
+    (jm_setTurnSpeed_1__hO__xInteger ?this ?l_turnSpeed)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setTrackPathSelectionSkill_1__hO ?this ?l_trackPathSelectionSkill)
+    (jm_setTrackPathSelectionSkill_1__hO__xInteger ?this ?l_trackPathSelectionSkill)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

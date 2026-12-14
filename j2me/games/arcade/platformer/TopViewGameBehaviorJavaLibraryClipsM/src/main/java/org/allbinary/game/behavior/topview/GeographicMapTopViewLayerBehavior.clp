@@ -120,12 +120,12 @@
     (bind ?l_size (jr_alen ?l_geographicMapInterfaceArray))
     (bind ?l_basicTopViewGeographicMapCellTypeFactory 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N72557 TRUE)
+    (bind ?jfirst_N72572 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72557) then
+        (if (not ?jfirst_N72572) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72557 FALSE)
+        (bind ?jfirst_N72572 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -149,12 +149,12 @@
     (bind ?l_size (jr_alen ?l_geographicMapInterfaceArray))
     (bind ?l_basicTopViewGeographicMapCellTypeFactory 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N72922 TRUE)
+    (bind ?jfirst_N72937 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72922) then
+        (if (not ?jfirst_N72937) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72922 FALSE)
+        (bind ?jfirst_N72937 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

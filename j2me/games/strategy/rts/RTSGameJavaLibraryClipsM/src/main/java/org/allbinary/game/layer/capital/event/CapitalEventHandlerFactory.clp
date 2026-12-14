@@ -34,12 +34,12 @@
     (Object__clinit)
     (bind ?*CapitalEventHandlerFactory__sv_capitalEventHandlerArray* (jr_newArray 10))
     (bind ?l_index (ji (- (jr_alen (CapitalEventHandlerFactory__sget_capitalEventHandlerArray)) 1)))
-    (bind ?jfirst_N67645 TRUE)
+    (bind ?jfirst_N68855 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67645) then
+        (if (not ?jfirst_N68855) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67645 FALSE)
+        (bind ?jfirst_N68855 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -85,12 +85,12 @@
 (deffunction CapitalEventHandlerFactory__s_removeAll_0 ()
     (CapitalEventHandlerFactory__clinit)
     (bind ?l_index (ji (- (jr_alen (CapitalEventHandlerFactory__sget_capitalEventHandlerArray)) 1)))
-    (bind ?jfirst_N67944 TRUE)
+    (bind ?jfirst_N69154 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67944) then
+        (if (not ?jfirst_N69154) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67944 FALSE)
+        (bind ?jfirst_N69154 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

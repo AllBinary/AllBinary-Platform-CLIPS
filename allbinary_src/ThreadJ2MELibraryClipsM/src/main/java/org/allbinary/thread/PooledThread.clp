@@ -80,7 +80,7 @@
                 (break)
             )
             (jsetf_runningTask (PooledThread__uget_threadPool ?this) 1)
-            (jm_startTask_1__hO (PooledThread__uget_threadPool ?this) ?l_task2)
+            (jm_startTask_1__hO__xRunnable (PooledThread__uget_threadPool ?this) ?l_task2)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -110,7 +110,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_completedTask_1__hO (PooledThread__uget_threadPool ?this) ?l_task2)
+            (jm_completedTask_1__hO__xRunnable (PooledThread__uget_threadPool ?this) ?l_task2)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -124,7 +124,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_put_4__hSOSU ?l_logUtil (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_EXCEPTION_LABEL (PooledThread__uget_commonStrings ?this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_task2))) ?this (jgetf_RUN (PooledThread__uget_commonStrings ?this)) ?l_e)
+            (jm_put_4__hSOSU ?l_logUtil (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_EXCEPTION_LABEL (PooledThread__uget_commonStrings ?this))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) ?l_task2))) ?this (jgetf_RUN (PooledThread__uget_commonStrings ?this)) ?l_e)
             (if (<> ?*jexc* 0) then
                 (break)
             )

@@ -315,7 +315,7 @@
         )
         (if (<> (jm_isDefault_1__hU ?l_features (jgetf_OPENGL_AUTO_SELECT ?l_openGLFeatureFactory)) 0) then
             (if (<> (OpenGLCapabilities__uget_vertexBufferObjectSupport ?this) 0) then
-                (jm_setImageFactory_1__hO ?l_openGLImageSpecificFactory (OpenGLESGL11VBOImageFactory__new_0))
+                (jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory ?l_openGLImageSpecificFactory (OpenGLESGL11VBOImageFactory__new_0))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -336,7 +336,7 @@
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_setImageFactory_1__hO ?l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
+                (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory ?l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -354,7 +354,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_setImageFactory_1__hO ?l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
+            (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory ?l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -574,7 +574,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_list (jm_getTokensFromString_2__hSO ?l_tokenizer (OpenGLCapabilities__uget_glExtensions ?this) (BasicArrayListD__new_0)))
+        (bind ?l_list (jm_getTokensFromString_2__hSO__xString_BasicArrayListD ?l_tokenizer (OpenGLCapabilities__uget_glExtensions ?this) (BasicArrayListD__new_0)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -583,12 +583,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N79144 TRUE)
+        (bind ?jfirst_N80327 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N79144) then
+            (if (not ?jfirst_N80327) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N79144 FALSE)
+            (bind ?jfirst_N80327 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

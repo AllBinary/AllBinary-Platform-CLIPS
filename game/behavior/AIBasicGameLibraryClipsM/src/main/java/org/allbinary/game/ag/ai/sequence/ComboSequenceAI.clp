@@ -55,12 +55,12 @@
     )
     (bind ?l_size (jr_alen ?l_artificialIntelligenceInterfaceArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N70244 TRUE)
+    (bind ?jfirst_N70259 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70244) then
+        (if (not ?jfirst_N70259) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70244 FALSE)
+        (bind ?jfirst_N70259 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -68,7 +68,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (SequenceAI__m_processAI_1__hO ?this ?l_allBinaryLayerManager)
+        (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager ?this ?l_allBinaryLayerManager)
         (if (<> ?*jexc* 0) then
             (break)
         )

@@ -119,7 +119,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_addListener_1__hO ?this ?l_eventListenerInterface)
+        (jm_addListener_1__hO__xRawKeyEventListener ?this ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -131,8 +131,8 @@
 )
 (deffunction RawKeyEventHandler__m_addListenerSingleThreaded_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (if (= (jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
-        (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (if (= (jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
+        (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -141,8 +141,8 @@
 )
 (deffunction RawKeyEventHandler__m_addListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (if (= (jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
-        (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (if (= (jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface) 0) then
+        (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -151,7 +151,7 @@
 )
 (deffunction RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -159,7 +159,7 @@
 )
 (deffunction RawKeyEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -177,7 +177,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_process_4__hIIZO ?this ?l_keyCode ?l_deviceId ?l_repeated ?l_eventListenerInterface)
+            (jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener ?this ?l_keyCode ?l_deviceId ?l_repeated ?l_eventListenerInterface)
             (if (<> ?*jexc* 0) then
                 (break)
             )

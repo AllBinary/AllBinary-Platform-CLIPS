@@ -58,7 +58,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_init_2__hOO ?l_scrollSelectionForm ?l_rectangle ?l_formType)
+        (jm_init_2__hOO__xRectangle_FormType ?l_scrollSelectionForm ?l_rectangle ?l_formType)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

@@ -64,7 +64,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_inputMappingEventListenerInterface ?l_eventListenerInterface)
-    (jm_onInputMappingEvent_1__hO ?l_inputMappingEventListenerInterface ?l_eventObject)
+    (jm_onInputMappingEvent_1__hO__xInputMappingEvent ?l_inputMappingEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -66,7 +66,7 @@
 )
 (deffunction LivesHudWidget__m_updateMeasurement_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (BasicHud__m_updateMeasurement_1__hO ?this ?l_graphics)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -96,7 +96,7 @@
 )
 (deffunction LivesHudWidget__m_onDisplayChangeEvent_1__pO (?this ?p_displayChangeEvent)
     (bind ?l_displayChangeEvent ?p_displayChangeEvent)
-    (BasicHud__m_onDisplayChangeEvent_1__hO ?this ?l_displayChangeEvent)
+    (BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent ?this ?l_displayChangeEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -114,7 +114,7 @@
 )
 (deffunction LivesHudWidget__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (LivesHudWidget__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (LivesHudWidget__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -125,7 +125,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_paintXY_3__hOII (LivesHudWidget__uget_animationInterface ?this) ?l_graphics (jr_aget (LivesHudWidget__uget_xArray ?this) ?l_index) (jm_getY_0 ?this))
+        (jm_paintXY_3__hOII__xGraphics_int_int (LivesHudWidget__uget_animationInterface ?this) ?l_graphics (jr_aget (LivesHudWidget__uget_xArray ?this) ?l_index) (jm_getY_0 ?this))
         (if (<> ?*jexc* 0) then
             (break)
         )

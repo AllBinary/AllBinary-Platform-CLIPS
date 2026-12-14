@@ -46,7 +46,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setBasicColorP_1__hO ?this ?l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -186,7 +186,7 @@
 )
 (deffunction VectorBaseRotationAnimation__m_setBasicColorP_1__pO (?this ?p_basicColor)
     (bind ?l_basicColor ?p_basicColor)
-    (RotationAnimation__m_setBasicColorP_1__hO ?this ?l_basicColor)
+    (RotationAnimation__m_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

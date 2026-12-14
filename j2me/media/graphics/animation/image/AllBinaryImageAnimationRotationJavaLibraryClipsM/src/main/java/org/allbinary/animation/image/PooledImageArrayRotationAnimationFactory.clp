@@ -82,7 +82,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_imageArray (jm_generate_3__hOII (ImageToRotationImageArrayUtil__s_getInstance_0) ?l_image ?l_angleIncrement ?l_totalAngle))
+    (bind ?l_imageArray (jm_generate_3__hOII__xImage_int_int (ImageToRotationImageArrayUtil__s_getInstance_0) ?l_image ?l_angleIncrement ?l_totalAngle))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

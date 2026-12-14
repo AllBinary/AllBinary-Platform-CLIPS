@@ -159,7 +159,7 @@
 )
 (deffunction AllBinaryLayer__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (Layer__m_paint_1__hO ?this ?l_graphics)
+    (Layer__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -349,7 +349,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_toStringAppend_1__hO ?this ?l_stringBuffer)
+    (jm_toStringAppend_1__hO__xStringMaker ?this ?l_stringBuffer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

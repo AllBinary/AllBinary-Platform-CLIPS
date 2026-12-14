@@ -84,7 +84,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setBasicColorP_1__hO ?this ?l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -126,7 +126,7 @@
 )
 (deffunction StartIntermissionPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (StartIntermissionPaintable__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (StartIntermissionPaintable__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -148,12 +148,12 @@
     )
     (bind ?l_beginWidth 0)
     (bind ?l_index (ji (- (jr_alen (StartIntermissionPaintable__uget_lineYOffsetArray ?this)) 1)))
-    (bind ?jfirst_N83722 TRUE)
+    (bind ?jfirst_N83800 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83722) then
+        (if (not ?jfirst_N83800) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N83722 FALSE)
+        (bind ?jfirst_N83800 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -176,7 +176,7 @@
         (return 0)
     )
     (StartIntermissionPaintable__uset_hasChanged ?this 0)
-    (jm_setFont_2__hOO (StartIntermissionPaintable__uget_fontDebugFactory ?this) ?l_existingFont ?l_graphics)
+    (jm_setFont_2__hOO__xFont_Graphics (StartIntermissionPaintable__uget_fontDebugFactory ?this) ?l_existingFont ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -192,12 +192,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (StartIntermissionPaintable__uget_stringArray ?this)) 1)))
-    (bind ?jfirst_N84468 TRUE)
+    (bind ?jfirst_N84546 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84468) then
+        (if (not ?jfirst_N84546) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N84468 FALSE)
+        (bind ?jfirst_N84546 FALSE)
         (if (not (>= ?l_index 1)) then
             (break)
         )

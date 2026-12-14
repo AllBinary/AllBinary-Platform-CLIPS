@@ -49,7 +49,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_exclusiveOrientationSensorVector (jm_get_1__hO (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT ?l_orientationData)))
+    (bind ?l_exclusiveOrientationSensorVector (jm_get_1__hO__xAny (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT ?l_orientationData)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -58,7 +58,7 @@
         (return 0)
     )
     (if (<> ?l_exclusiveOrientationSensorVector 0) then
-        (bind ?l_inGameExclusiveOrientationSensorVectorCanBeNull (jm_get_1__hO (jm_get_0 ?l_inGameFeatureChoiceGroups) (jgetf_ORIENTATION_SENSOR_INPUT ?l_orientationData)))
+        (bind ?l_inGameExclusiveOrientationSensorVectorCanBeNull (jm_get_1__hO__xAny (jm_get_0 ?l_inGameFeatureChoiceGroups) (jgetf_ORIENTATION_SENSOR_INPUT ?l_orientationData)))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -102,7 +102,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_add_2__hSO ?l_inGameFeatureChoiceGroups ?l_LABEL ?l_exclusiveScreenButtonsVector)
+        (jm_add_2__hSO__xString_BasicArrayList ?l_inGameFeatureChoiceGroups ?l_LABEL ?l_exclusiveScreenButtonsVector)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -126,7 +126,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_2__hSO (InGameFeatureChoiceGroups__s_getExclusiveInstance_0) (jgetf_ORIENTATION_SENSOR_INPUT ?l_orientationData) ?l_inGameExclusiveOrientationSensorVector)
+    (jm_add_2__hSO__xString_BasicArrayList (InGameFeatureChoiceGroups__s_getExclusiveInstance_0) (jgetf_ORIENTATION_SENSOR_INPUT ?l_orientationData) ?l_inGameExclusiveOrientationSensorVector)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -144,7 +144,7 @@
     (if (or (or (<> (jm_isFeature_1__hU ?l_features (jgetf_SHOW_SCREEN_BUTTONS ?l_touchFeatureFactory)) 0) (<> (jm_isFeature_1__hU ?l_features (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS ?l_touchFeatureFactory)) 0)) (<> (jm_isFeature_1__hU ?l_features (jgetf_HIDE_SCREEN_BUTTONS ?l_touchFeatureFactory)) 0)) then
         (return 1)
     )
-    (bind ?l_exclusiveOrientationSensorVector (jm_get_1__hO (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT (OrientationData__s_getInstance_0))))
+    (bind ?l_exclusiveOrientationSensorVector (jm_get_1__hO__xAny (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT (OrientationData__s_getInstance_0))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

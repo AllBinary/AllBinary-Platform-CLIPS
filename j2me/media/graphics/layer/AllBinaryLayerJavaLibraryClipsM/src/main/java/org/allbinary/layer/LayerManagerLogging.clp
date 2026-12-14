@@ -143,7 +143,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder ?this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this)) (LayerManagerLogging__uget_ATTEMPT_REMOVE_ ?this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_layerInterface))) ?this (LayerManagerLogging__uget_REMOVE ?this))
+        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder ?this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this)) (LayerManagerLogging__uget_ATTEMPT_REMOVE_ ?this)) (jm_toString_1__hO__xAllBinaryLayer (StringUtil__s_getInstance_0) ?l_layerInterface))) ?this (LayerManagerLogging__uget_REMOVE ?this))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -168,7 +168,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder ?this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this)) (LayerManagerLogging__uget_REMOVE_ ?this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_layerInterface))) ?this (LayerManagerLogging__uget_REMOVE ?this))
+        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder ?this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this)) (LayerManagerLogging__uget_REMOVE_ ?this)) (jm_toString_1__hO__xAllBinaryLayer (StringUtil__s_getInstance_0) ?l_layerInterface))) ?this (LayerManagerLogging__uget_REMOVE ?this))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -212,7 +212,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS (jm_append_1__hS (LayerManagerLogging__uget_stringBuilder ?this) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?l_layerManager))) (jgetf_COLON_SEP ?l_commonSeps))
+    (jm_append_1__hS (jm_append_1__hS (LayerManagerLogging__uget_stringBuilder ?this) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO__xLayerManager (TsUtil__s_getInstance_0) ?l_layerManager))) (jgetf_COLON_SEP ?l_commonSeps))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -222,12 +222,12 @@
     )
     (bind ?l_allBinaryLayer 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N72931 TRUE)
+    (bind ?jfirst_N72946 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72931) then
+        (if (not ?jfirst_N72946) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72931 FALSE)
+        (bind ?jfirst_N72946 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

@@ -55,7 +55,7 @@
     (bind ?l_abeClientInformation ?p_abeClientInformation)
     (bind ?l_commandListener ?p_commandListener)
     (bind ?l_level ?p_level)
-    (BaseGameInitialization__m_init_3__hOOI ?this ?l_abeClientInformation ?l_commandListener ?l_level)
+    (BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int ?this ?l_abeClientInformation ?l_commandListener ?l_level)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

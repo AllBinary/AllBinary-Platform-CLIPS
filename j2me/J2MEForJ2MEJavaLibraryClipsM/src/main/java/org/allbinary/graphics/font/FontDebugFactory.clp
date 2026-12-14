@@ -62,7 +62,7 @@
 (deffunction FontDebugFactory__m_setFont_2__pOO (?this ?p_font ?p_graphics)
     (bind ?l_font ?p_font)
     (bind ?l_graphics ?p_graphics)
-    (jm_setFont_1__hO ?l_graphics ?l_font)
+    (jm_setFont_1__hO__xFont ?l_graphics ?l_font)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

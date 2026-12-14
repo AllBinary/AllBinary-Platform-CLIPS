@@ -66,7 +66,7 @@
 )
 (deffunction GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (WaypointInfoHudPaintable__m_updateMeasurement_1__hO ?this ?l_graphics)
+    (WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -92,9 +92,9 @@
     )
     (bind ?l_total 0)
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N77123 TRUE)
+    (bind ?jfirst_N77138 TRUE)
     (while TRUE do
-        (bind ?jfirst_N77123 FALSE)
+        (bind ?jfirst_N77138 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -118,7 +118,7 @@
 )
 (deffunction GeologicalResourceInfoHudPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (WaypointInfoHudPaintable__m_paint_1__hO ?this ?l_graphics)
+    (WaypointInfoHudPaintable__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

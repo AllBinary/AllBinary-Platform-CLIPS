@@ -67,8 +67,8 @@
 )
 (deffunction CompleteMotionGestureInputEventHandler__m_addListener_1__pO (?this ?p_completeMotionGestureInputEventListener)
     (bind ?l_completeMotionGestureInputEventListener ?p_completeMotionGestureInputEventListener)
-    (if (= (jm_contains_1__hO (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_completeMotionGestureInputEventListener) 0) then
-        (jm_add_1__hO (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_completeMotionGestureInputEventListener)
+    (if (= (jm_contains_1__hO__xCompleteMotionGestureInputEventListener (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_completeMotionGestureInputEventListener) 0) then
+        (jm_add_1__hO__xCompleteMotionGestureInputEventListener (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_completeMotionGestureInputEventListener)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -88,11 +88,11 @@
 )
 (deffunction CompleteMotionGestureInputEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (CompleteMotionGestureInputEventHandler__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -112,7 +112,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onCompleteMotionGestureInputEvent_1__hO ?l_completeMotionGestureInputEventListener ?l_eventObject)
+            (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent ?l_completeMotionGestureInputEventListener ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -133,7 +133,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_fireEvent_1__hO ?this ?l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ?this ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -143,7 +143,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_completeMotionGestureInputEventListenerInterface ?l_eventListenerInterface)
-    (jm_onCompleteMotionGestureInputEvent_1__hO ?l_completeMotionGestureInputEventListenerInterface ?l_eventObject)
+    (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent ?l_completeMotionGestureInputEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

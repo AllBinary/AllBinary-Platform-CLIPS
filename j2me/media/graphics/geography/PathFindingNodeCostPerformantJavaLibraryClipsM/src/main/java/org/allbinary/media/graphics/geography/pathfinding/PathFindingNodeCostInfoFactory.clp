@@ -57,11 +57,11 @@
     (bind ?l_geographicMapInterface ?p_geographicMapInterface)
     (bind ?l_comingFromGeographicMapCellPosition ?p_comingFromGeographicMapCellPosition)
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
-    (bind ?l_geographicMapCellType (jm_getCellTypeAt_1__hO ?l_geographicMapInterface ?l_comingFromGeographicMapCellPosition))
+    (bind ?l_geographicMapCellType (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ?l_geographicMapInterface ?l_comingFromGeographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_geographicMapCellType2 (jm_getCellTypeAt_1__hO ?l_geographicMapInterface ?l_geographicMapCellPosition))
+    (bind ?l_geographicMapCellType2 (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ?l_geographicMapInterface ?l_geographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

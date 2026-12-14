@@ -92,7 +92,7 @@
 )
 (deffunction HighScoresPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (HighScoresPaintable__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (HighScoresPaintable__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

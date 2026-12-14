@@ -62,23 +62,23 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71220 TRUE)
+    (bind ?jfirst_N71278 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71220) then
+        (if (not ?jfirst_N71278) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71220 FALSE)
+        (bind ?jfirst_N71278 FALSE)
         (if (not (< ?l_index (jr_alen ?l_integerArray))) then
             (break)
         )
-        (bind ?l_integerCanBeNull (jm_get_1__hO ?l_hashtable (jr_aget ?l_integerArray ?l_index)))
+        (bind ?l_integerCanBeNull (jm_get_1__hO__xAny ?l_hashtable (jr_aget ?l_integerArray ?l_index)))
         (if (<> ?*jexc* 0) then
             (break)
         )
         (if (= ?l_integerCanBeNull 0) then
             (break)
         )
-        (jm_add_1__hO ?l_list ?l_integerCanBeNull)
+        (jm_add_1__hO__xAny ?l_list ?l_integerCanBeNull)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -135,12 +135,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71984 TRUE)
+    (bind ?jfirst_N72042 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71984) then
+        (if (not ?jfirst_N72042) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71984 FALSE)
+        (bind ?jfirst_N72042 FALSE)
         (if (not (< ?l_index (jr_alen ?l_numberOnSameTeam))) then
             (break)
         )

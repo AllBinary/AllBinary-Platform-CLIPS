@@ -57,12 +57,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71234 TRUE)
+    (bind ?jfirst_N71261 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71234) then
+        (if (not ?jfirst_N71261) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71234 FALSE)
+        (bind ?jfirst_N71261 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -70,7 +70,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jr_aset ?l_imageArray ?l_index (jm_getInstanceWH_3__hIIO (AnimationFrameToImageUtil__s_getInstance_0) ?l_width ?l_height ?l_sequentialAnimationInterface))
+        (jr_aset ?l_imageArray ?l_index (jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation (AnimationFrameToImageUtil__s_getInstance_0) ?l_width ?l_height ?l_sequentialAnimationInterface))
         (if (<> ?*jexc* 0) then
             (break)
         )

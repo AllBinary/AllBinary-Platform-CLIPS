@@ -57,12 +57,12 @@
     )
     (bind ?l_gameKeyEvent 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N76742 TRUE)
+    (bind ?jfirst_N76820 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N76742) then
+        (if (not ?jfirst_N76820) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N76742 FALSE)
+        (bind ?jfirst_N76820 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -70,7 +70,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_putF_3__hSOS (DemoCanvasBasicStartInputProcessor__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Start GameKey: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_gameKeyEvent))) ?this (jgetf_PROCESS_INPUT (GameInputStrings__s_getInstance_0)))
+        (jm_putF_3__hSOS (DemoCanvasBasicStartInputProcessor__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Start GameKey: ")) (jm_toString_1__hO__xGameKeyEvent (StringUtil__s_getInstance_0) ?l_gameKeyEvent))) ?this (jgetf_PROCESS_INPUT (GameInputStrings__s_getInstance_0)))
         (if (<> ?*jexc* 0) then
             (break)
         )

@@ -49,7 +49,7 @@
         (return 0)
     )
     (TerrainPatrolAI__initFields ?this)
-    (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO ?l_ownerLayerInterface) (TerrainPatrolAI__uget_terrainEventListener ?this))
+    (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer ?l_ownerLayerInterface) (TerrainPatrolAI__uget_terrainEventListener ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -89,12 +89,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71593 TRUE)
+    (bind ?jfirst_N71651 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71593) then
+        (if (not ?jfirst_N71651) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71593 FALSE)
+        (bind ?jfirst_N71651 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

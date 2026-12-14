@@ -108,7 +108,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (AllBinaryGameLayer__m_toStringAppend_1__hO ?this ?l_stringBuffer)
+    (AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker ?this ?l_stringBuffer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -127,7 +127,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_toStringAppend_1__hO ?this ?l_stringBuffer)
+    (jm_toStringAppend_1__hO__xStringMaker ?this ?l_stringBuffer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

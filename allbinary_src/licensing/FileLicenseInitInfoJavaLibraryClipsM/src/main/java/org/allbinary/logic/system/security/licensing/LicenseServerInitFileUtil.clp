@@ -156,14 +156,14 @@
             (return 0)
         )
     )
-    (bind ?jsave_N71670 ?*jexc*)
+    (bind ?jsave_N72461 ?*jexc*)
     (bind ?*jexc* 0)
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) ?l_fileOutputStream)
+    (jm_close_1__hO__xOutputStream (StreamUtil__s_getInstance_0) ?l_fileOutputStream)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N71670)
+        (bind ?*jexc* ?jsave_N72461)
     )
     (if (<> ?*jexc* 0) then
         (return 0)

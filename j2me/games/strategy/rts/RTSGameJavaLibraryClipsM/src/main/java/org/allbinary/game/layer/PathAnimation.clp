@@ -114,12 +114,12 @@
                 (bind ?l_point 0)
                 (bind ?l_start (ji (- ?l_size 2)))
                 (bind ?l_index 0)
-                (bind ?jfirst_N76923 TRUE)
+                (bind ?jfirst_N76938 TRUE)
                 (while TRUE do
-                    (if (not ?jfirst_N76923) then
+                    (if (not ?jfirst_N76938) then
                         (bind ?l_index (ji (+ ?l_index 1)))
                     )
-                    (bind ?jfirst_N76923 FALSE)
+                    (bind ?jfirst_N76938 FALSE)
                     (if (not (< ?l_index (ji (- ?l_size 1)))) then
                         (break)
                     )
@@ -133,7 +133,7 @@
                             (break)
                         )
                     else
-                        (if (<> (jm_isVisited_1__hO ?l_geographicMapCellHistory ?l_geographicMapCellPosition) 0) then
+                        (if (<> (jm_isVisited_1__hO__xGeographicMapCellPosition ?l_geographicMapCellHistory ?l_geographicMapCellPosition) 0) then
                             (jm_setBasicColorP_1__hO ?this (PathAnimation__uget_endColor ?this))
                             (if (<> ?*jexc* 0) then
                                 (break)
@@ -169,7 +169,7 @@
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
-                    (jm_paint_4__hOOOO (PathAnimation__uget_linePathAnimation ?this) ?l_graphics ?l_point ?l_nextPoint ?l_tiledLayer)
+                    (jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer (PathAnimation__uget_linePathAnimation ?this) ?l_graphics ?l_point ?l_nextPoint ?l_tiledLayer)
                     (if (<> ?*jexc* 0) then
                         (break)
                     )

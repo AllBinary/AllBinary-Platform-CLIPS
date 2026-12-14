@@ -65,7 +65,7 @@
     (return 0)
 )
 (deffunction TrackingEventCircularStaticPool__m_init_0 (?this)
-    (jm_initAllBinaryEventCircularPool_1__hO (TrackingEventCircularStaticPool__uget_EVENT_POOL ?this) (TrackingEventFactory__new_0))
+    (jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory (TrackingEventCircularStaticPool__uget_EVENT_POOL ?this) (TrackingEventFactory__new_0))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -77,7 +77,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setLayerInterfaceForCircularStaticPool_1__hO ?l_trackingEvent ?l_layerInterface)
+    (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer ?l_trackingEvent ?l_layerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

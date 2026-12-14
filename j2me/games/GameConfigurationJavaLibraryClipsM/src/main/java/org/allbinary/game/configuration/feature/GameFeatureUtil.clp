@@ -114,12 +114,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N75207 TRUE)
+    (bind ?jfirst_N75258 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75207) then
+        (if (not ?jfirst_N75258) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75207 FALSE)
+        (bind ?jfirst_N75258 FALSE)
         (if (not (< ?l_index (jr_alen ?l_selectedArray_return))) then
             (break)
         )
@@ -159,8 +159,8 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (if (<> (jm_isDefault_1__hO ?l_features ?l_gameFeature) 0) then
-            (jm_add_1__hO ?l_features ?l_gameFeature)
+        (if (<> (jm_isDefault_1__hO__xFeature ?l_features ?l_gameFeature) 0) then
+            (jm_add_1__hO__xFeature ?l_features ?l_gameFeature)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -169,7 +169,7 @@
                 (break)
             )
         else
-            (jm_remove_1__hO ?l_features ?l_gameFeature)
+            (jm_remove_1__hO__xFeature ?l_features ?l_gameFeature)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -218,12 +218,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N76309 TRUE)
+    (bind ?jfirst_N76360 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N76309) then
+        (if (not ?jfirst_N76360) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N76309 FALSE)
+        (bind ?jfirst_N76360 FALSE)
         (if (not (< ?l_index (jr_alen ?l_selectedArray_return))) then
             (break)
         )
@@ -263,14 +263,14 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (if (and (= ?l_isSelected 0) (<> (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0)) then
-            (jm_remove_1__hO ?l_features ?l_gameFeature)
+        (if (and (= ?l_isSelected 0) (<> (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0)) then
+            (jm_remove_1__hO__xFeature ?l_features ?l_gameFeature)
             (if (<> ?*jexc* 0) then
                 (break)
             )
         else
-            (if (and (<> ?l_isSelected 0) (= (jm_isFeature_1__hO ?l_features ?l_gameFeature) 0)) then
-                (jm_add_1__hO ?l_features ?l_gameFeature)
+            (if (and (<> ?l_isSelected 0) (= (jm_isFeature_1__hO__xFeature ?l_features ?l_gameFeature) 0)) then
+                (jm_add_1__hO__xFeature ?l_features ?l_gameFeature)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -312,12 +312,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N77365 TRUE)
+    (bind ?jfirst_N77416 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77365) then
+        (if (not ?jfirst_N77416) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N77365 FALSE)
+        (bind ?jfirst_N77416 FALSE)
         (if (not (< ?l_index (jr_alen ?l_selectedArray_return))) then
             (break)
         )
@@ -372,8 +372,8 @@
         (return 0)
     )
     (bind ?l_name 0)
-    (while (<> (jm_hasMoreElements_1__hO (GameFeatureUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
-        (bind ?l_name (jm_nextElement_1__hO (GameFeatureUtil__uget_enumerationUtil ?this) ?l_enumeration))
+    (while (<> (jm_hasMoreElements_1__hO__xEnumeration (GameFeatureUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
+        (bind ?l_name (jm_nextElement_1__hO__xEnumeration (GameFeatureUtil__uget_enumerationUtil ?this) ?l_enumeration))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -401,7 +401,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_objectArray (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) ?l_hashtable))
+    (bind ?l_objectArray (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) ?l_hashtable))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -409,12 +409,12 @@
     (bind ?l_anyType 0)
     (bind ?l_size (jr_alen ?l_objectArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N78590 TRUE)
+    (bind ?jfirst_N78641 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N78590) then
+        (if (not ?jfirst_N78641) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N78590 FALSE)
+        (bind ?jfirst_N78641 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -422,11 +422,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_basicArrayList (jm_get_1__hO ?l_hashtable ?l_anyType))
+        (bind ?l_basicArrayList (jm_get_1__hO__xAny ?l_hashtable ?l_anyType))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_updateExclusiveList_2__hOO ?this ?l_gameFeature ?l_basicArrayList)
+        (jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList ?this ?l_gameFeature ?l_basicArrayList)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -439,12 +439,12 @@
 (deffunction GameFeatureUtil__m_updateExclusiveList_2__pOO (?this ?p_gameFeature ?p_list)
     (bind ?l_gameFeature ?p_gameFeature)
     (bind ?l_list ?p_list)
-    (if (<> (jm_contains_1__hO ?l_list ?l_gameFeature) 0) then
+    (if (<> (jm_contains_1__hO__xFeature ?l_list ?l_gameFeature) 0) then
         (bind ?l_features (Features__s_getInstance_0))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (bind ?l_addIndex (jm_indexOf_1__hO ?l_list ?l_gameFeature))
+        (bind ?l_addIndex (jm_indexOf_1__hO__xFeature ?l_list ?l_gameFeature))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -453,22 +453,22 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N79033 TRUE)
+        (bind ?jfirst_N79084 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N79033) then
+            (if (not ?jfirst_N79084) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N79033 FALSE)
+            (bind ?jfirst_N79084 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
             (if (<> ?l_addIndex ?l_index) then
-                (jm_remove_1__hO ?l_features (jr_aget (jgetf_objectArray ?l_list) ?l_index))
+                (jm_remove_1__hO__xFeature ?l_features (jr_aget (jgetf_objectArray ?l_list) ?l_index))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
             else
-                (jm_add_1__hO ?l_features (jr_aget (jgetf_objectArray ?l_list) ?l_index))
+                (jm_add_1__hO__xFeature ?l_features (jr_aget (jgetf_objectArray ?l_list) ?l_index))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )

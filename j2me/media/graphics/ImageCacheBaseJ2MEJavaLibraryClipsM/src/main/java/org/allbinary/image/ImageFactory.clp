@@ -74,7 +74,7 @@
 (deffunction ImageFactory__m_createImageFromInputStream_2__pOO (?this ?p_key ?p_inputStream)
     (bind ?l_key ?p_key)
     (bind ?l_inputStream ?p_inputStream)
-    (bind ?l_image (jm_createImageFromInputStream_1__hO (MIDPUtil__s_getInstance_0) ?l_inputStream))
+    (bind ?l_image (jm_createImageFromInputStream_1__hO__xInputStream (MIDPUtil__s_getInstance_0) ?l_inputStream))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -83,7 +83,7 @@
 )
 (deffunction ImageFactory__m_createImageFromInputStream_1__pO (?this ?p_inputStream)
     (bind ?l_inputStream ?p_inputStream)
-    (return (jm_createImageFromInputStream_1__hO (MIDPUtil__s_getInstance_0) ?l_inputStream))
+    (return (jm_createImageFromInputStream_1__hO__xInputStream (MIDPUtil__s_getInstance_0) ?l_inputStream))
     (return 0)
 )
 

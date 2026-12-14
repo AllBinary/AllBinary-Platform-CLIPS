@@ -49,7 +49,7 @@
 )
 (deffunction MultipleScrollSelectionFormRectPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_fillRect_1__hO (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm ?this) ?l_graphics)
+    (jm_fillRect_1__hO__xGraphics (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

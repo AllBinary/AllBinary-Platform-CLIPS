@@ -137,7 +137,7 @@
                 (break)
             )
         )
-        (jm_add_1__hO (GroupFactory__uget_list ?this) (Group__new_2 ?l_name (jr_i16 (ji (+ ?l_size 3)))))
+        (jm_add_1__hO__xGroup (GroupFactory__uget_list ?this) (Group__new_2 ?l_name (jr_i16 (ji (+ ?l_size 3)))))
         (if (<> ?*jexc* 0) then
             (break)
         )

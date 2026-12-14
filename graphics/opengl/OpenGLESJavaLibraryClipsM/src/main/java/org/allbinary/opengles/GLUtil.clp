@@ -96,7 +96,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_position_2__hOI ?this ?l_buffer 0)
+    (jm_position_2__hOI__xFloatBuffer_int ?this ?l_buffer 0)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -136,7 +136,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_position_2__hOI ?this ?l_buffer 0)
+    (jm_position_2__hOI__xFloatBuffer_int ?this ?l_buffer 0)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -173,7 +173,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_position_2__hOI ?this ?l_buffer 0)
+    (jm_position_2__hOI__xFloatBuffer_int ?this ?l_buffer 0)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

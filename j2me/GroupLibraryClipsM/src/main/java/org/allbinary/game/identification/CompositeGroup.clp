@@ -96,7 +96,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO (CompositeGroup__uget_list ?this) ?l_groupInterface)
+    (jm_add_1__hO__xGroup (CompositeGroup__uget_list ?this) ?l_groupInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -104,7 +104,7 @@
 )
 (deffunction CompositeGroup__m_isInGroup_1__pO (?this ?p_groupInterface)
     (bind ?l_groupInterface ?p_groupInterface)
-    (if (<> (jm_contains_1__hO (CompositeGroup__uget_list ?this) ?l_groupInterface) 0) then
+    (if (<> (jm_contains_1__hO__xGroup (CompositeGroup__uget_list ?this) ?l_groupInterface) 0) then
         (return 1)
     else
         (return 0)

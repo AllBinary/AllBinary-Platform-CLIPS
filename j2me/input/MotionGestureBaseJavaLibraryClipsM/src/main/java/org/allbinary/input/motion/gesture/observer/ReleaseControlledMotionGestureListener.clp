@@ -81,7 +81,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -89,7 +89,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -97,7 +97,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -105,7 +105,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -113,7 +113,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -121,7 +121,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -129,7 +129,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -137,7 +137,7 @@
 )
 (deffunction ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO (?this ?p_ev)
     (bind ?l_ev ?p_ev)
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -150,7 +150,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_onMotionGestureEvent_1__hO ?this ?l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -200,13 +200,13 @@
         (return 0)
     )
     (if (= ?l_motionGestureInput (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0))) then
-        (jm_onPressedMotionGestureEvent_1__hO ?this ?l_ev)
+        (jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent ?this ?l_ev)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     else
         (if (= ?l_motionGestureInput (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0))) then
-            (jm_released_1__hO ?this ?l_ev)
+            (jm_released_1__hO__xMotionGestureEvent ?this ?l_ev)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )

@@ -43,7 +43,7 @@
     (RectangleAdjustedAnimation__uset_height ?this ?l_height)
     (RectangleAdjustedAnimation__uset_offsetX ?this ?l_offsetX)
     (RectangleAdjustedAnimation__uset_offsetY ?this ?l_offsetY)
-    (jm_setBasicColorP_1__hO ?this ?l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -101,7 +101,7 @@
 )
 (deffunction RectangleAdjustedAnimation__m_setBasicColorP_1__pO (?this ?p_basicColor)
     (bind ?l_basicColor ?p_basicColor)
-    (Animation__m_setBasicColorP_1__hO ?this ?l_basicColor)
+    (Animation__m_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

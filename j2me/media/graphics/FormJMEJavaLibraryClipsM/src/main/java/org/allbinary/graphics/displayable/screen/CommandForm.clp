@@ -136,11 +136,11 @@
 )
 (deffunction CommandForm__m_addCommand_1__pO (?this ?p_command)
     (bind ?l_command ?p_command)
-    (jm_push_1__hO (CommandForm__uget_commandStack ?this) ?l_command)
+    (jm_push_1__hO__xCommand (CommandForm__uget_commandStack ?this) ?l_command)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (Form__m_addCommand_1__hO ?this ?l_command)
+    (Form__m_addCommand_1__hO__xCommand ?this ?l_command)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -152,16 +152,16 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N77903 TRUE)
+    (bind ?jfirst_N78666 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77903) then
+        (if (not ?jfirst_N78666) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N77903 FALSE)
+        (bind ?jfirst_N78666 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (Form__m_removeCommand_1__hO ?this (jm_pop_0 (CommandForm__uget_commandStack ?this)))
+        (Form__m_removeCommand_1__hO__xCommand ?this (jm_pop_0 (CommandForm__uget_commandStack ?this)))
         (if (<> ?*jexc* 0) then
             (break)
         )

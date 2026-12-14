@@ -52,7 +52,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_initCommands_1__hO ?this ?l_commandListener)
+    (jm_initCommands_1__hO__xCommandListener ?this ?l_commandListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -118,7 +118,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setCommandListener_1__hO ?this ?l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener ?this ?l_cmdListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -143,7 +143,7 @@
     (bind ?l_list ?p_list)
     (bind ?l_name ?p_name)
     (bind ?l_option ?p_option)
-    (bind ?l_choiceGroup (jm_getChoiceGroup_3__hOSI ?this ?l_list ?l_name ?l_option))
+    (bind ?l_choiceGroup (jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int ?this ?l_list ?l_name ?l_option))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -175,12 +175,12 @@
     )
     (bind ?l_anyType 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N80069 TRUE)
+    (bind ?jfirst_N80178 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N80069) then
+        (if (not ?jfirst_N80178) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N80069 FALSE)
+        (bind ?jfirst_N80178 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

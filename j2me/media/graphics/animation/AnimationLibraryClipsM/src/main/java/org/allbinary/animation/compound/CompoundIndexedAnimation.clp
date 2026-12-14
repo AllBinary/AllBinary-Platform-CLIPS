@@ -110,7 +110,7 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (jm_paintXY_3__hOII (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray ?this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil ?this))) ?l_graphics ?l_x ?l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray ?this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil ?this))) ?l_graphics ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -121,7 +121,7 @@
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
     (bind ?l_z ?p_z)
-    (jm_paintThreedXYZ_4__hOIII (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray ?this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil ?this))) ?l_graphics ?l_x ?l_y ?l_z)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray ?this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil ?this))) ?l_graphics ?l_x ?l_y ?l_z)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -195,7 +195,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_set_1__hO (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_gl)
+        (jm_set_1__hO__xGL (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray ?this) ?l_index) ?l_gl)
         (if (<> ?*jexc* 0) then
             (break)
         )

@@ -64,7 +64,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_demoGameMidletEventListener ?l_eventListenerInterface)
-    (jm_onDemoGameMidletEvent_1__hO ?l_demoGameMidletEventListener ?l_eventObject)
+    (jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent ?l_demoGameMidletEventListener ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

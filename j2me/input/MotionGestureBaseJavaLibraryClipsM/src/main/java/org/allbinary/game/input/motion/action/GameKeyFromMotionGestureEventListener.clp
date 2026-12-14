@@ -77,7 +77,7 @@
             )
             (GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent ?this ?l_gameKeyEvent)
             (if (and (<> ?l_gameKeyEvent 0) (<> ?l_gameKeyEvent (GameKeyEvent__sget_NONE))) then
-                (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0) ?l_gameKeyEvent)
+                (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0) ?l_gameKeyEvent)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )

@@ -72,7 +72,7 @@
 )
 (deffunction AbstractArrayListPool__m_add_1__pO (?this ?p_cacheableInterface)
     (bind ?l_cacheableInterface ?p_cacheableInterface)
-    (jm_add_1__hO (AbstractArrayListPool__uget_buffers ?this) ?l_cacheableInterface)
+    (jm_add_1__hO__xCacheableInterface (AbstractArrayListPool__uget_buffers ?this) ?l_cacheableInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -44,7 +44,7 @@
     (if (or (= (jm_getBasicColorP_0 ?this) 0) (<> (jm_intValue_0 (jm_getBasicColorP_0 ?this)) (jm_intValue_0 ?l_basicColor))) then
         (bind ?l_changed 1)
     )
-    (IndexedAnimation__m_setBasicColorP_1__hO ?this ?l_basicColor)
+    (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -62,7 +62,7 @@
     (if (or (= (jm_getChangeBasicColor_0 ?this) 0) (<> (jm_intValue_0 (jm_getChangeBasicColor_0 ?this)) (jm_intValue_0 ?l_basicColor))) then
         (bind ?l_changed 1)
     )
-    (IndexedAnimation__m_changeBasicColor_1__hO ?this ?l_basicColor)
+    (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor ?this ?l_basicColor)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

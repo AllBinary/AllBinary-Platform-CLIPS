@@ -141,7 +141,7 @@
     (bind ?l_endPathFindingNodeList ?p_endPathFindingNodeList)
     (bind ?l_totalPaths ?p_totalPaths)
     (while TRUE do
-        (return (jm_search_2__hOO ?this (jm_get_1__hI ?l_startPathFindingNodeList 0) (jm_get_1__hI ?l_endPathFindingNodeList 0)))
+        (return (jm_search_2__hOO__xPathFindingNode_PathFindingNode ?this (jm_get_1__hI ?l_startPathFindingNodeList 0) (jm_get_1__hI ?l_endPathFindingNodeList 0)))
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -171,13 +171,13 @@
         (jsetf_step ?l_multipassState (ji (+ (jgetf_step ?l_multipassState) 1)))
     else
         (if (= (jgetf_step ?l_multipassState) 1) then
-            (jm_searchStart_3__hOOO ?this (jm_get_1__hI ?l_startPathFindingNodeList 0) (jm_get_1__hI ?l_endPathFindingNodeList 0) ?l_multipassState)
+            (jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState ?this (jm_get_1__hI ?l_startPathFindingNodeList 0) (jm_get_1__hI ?l_endPathFindingNodeList 0) ?l_multipassState)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
         else
             (if (= (jgetf_step ?l_multipassState) 2) then
-                (return (jm_searchN_3__hOOO ?this (jm_get_1__hI ?l_startPathFindingNodeList 0) (jm_get_1__hI ?l_endPathFindingNodeList 0) ?l_multipassState))
+                (return (jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState ?this (jm_get_1__hI ?l_startPathFindingNodeList 0) (jm_get_1__hI ?l_endPathFindingNodeList 0) ?l_multipassState))
             )
         )
     )
@@ -195,7 +195,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO ?l_pathList ?l_list)
+    (jm_add_1__hO__xBasicArrayList ?l_pathList ?l_list)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -227,7 +227,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO ?l_pathList ?l_list)
+    (jm_add_1__hO__xBasicArrayList ?l_pathList ?l_list)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -304,7 +304,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_startNode)
+    (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_startNode)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -332,12 +332,12 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_add_1__hO (PathFinder__uget_closedSet ?this) ?l_current)
+        (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet ?this) ?l_current)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (if (<> (jm_equals_1__hO ?l_current ?l_targetNode) 0) then
-            (return (jm_extractPath_2__hOO ?this ?l_start ?l_current))
+        (if (<> (jm_equals_1__hO__xPathFindingNodeCost ?l_current ?l_targetNode) 0) then
+            (return (jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost ?this ?l_start ?l_current))
         )
         (bind ?l_neighbor 0)
         (bind ?l_neighborInfo 0)
@@ -371,17 +371,17 @@
                             (bind ?jbrk1 TRUE)
                             (break)
                         )
-                        (if (<> (jm_contains_1__hO (PathFinder__uget_closedSet ?this) ?l_neighbor) 0) then
+                        (if (<> (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet ?this) ?l_neighbor) 0) then
                             (break)
                         )
                         (bind ?l_neighborInfo (jgetf_pathFindingNodeCostInfoP ?l_neighbor))
                         (bind ?l_calculatedCost (+ (+ (jgetf_costToEndP ?l_neighborInfo) (jgetf_costFromStartP ?l_neighborInfo)) (jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP ?l_current))))
-                        (if (or (< ?l_calculatedCost (jgetf_totalCostP ?l_neighborInfo)) (= (jm_contains_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0)) then
+                        (if (or (< ?l_calculatedCost (jgetf_totalCostP ?l_neighborInfo)) (= (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0)) then
                             (jsetf_totalCostP ?l_neighborInfo ?l_calculatedCost)
                             (jsetf_parent ?l_neighbor ?l_current)
-                            (if (= (jm_contains_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0) then
+                            (if (= (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0) then
                                 (if (<> (jm_isOfFourDirections_2__hUU ?l_geographicMapInterface (jgetf_geographicMapCellPosition ?l_current) (jgetf_geographicMapCellPosition ?l_neighbor)) 0) then
-                                    (jm_add_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor)
+                                    (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor)
                                     (if (<> ?*jexc* 0) then
                                         (bind ?jbrk1 TRUE)
                                         (break)
@@ -480,7 +480,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_startNode)
+    (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_startNode)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -516,12 +516,12 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_add_1__hO (PathFinder__uget_closedSet ?this) ?l_current)
+        (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet ?this) ?l_current)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (if (<> (jm_equals_1__hO ?l_current ?l_targetNode) 0) then
-            (return (jm_extractPath_2__hOO ?this ?l_start ?l_current))
+        (if (<> (jm_equals_1__hO__xPathFindingNodeCost ?l_current ?l_targetNode) 0) then
+            (return (jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost ?this ?l_start ?l_current))
         )
         (bind ?l_neighbor 0)
         (bind ?l_neighborInfo 0)
@@ -555,17 +555,17 @@
                             (bind ?jbrk1 TRUE)
                             (break)
                         )
-                        (if (<> (jm_contains_1__hO (PathFinder__uget_closedSet ?this) ?l_neighbor) 0) then
+                        (if (<> (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet ?this) ?l_neighbor) 0) then
                             (break)
                         )
                         (bind ?l_neighborInfo (jgetf_pathFindingNodeCostInfoP ?l_neighbor))
                         (bind ?l_calculatedCost (+ (+ (jgetf_costToEndP ?l_neighborInfo) (jgetf_costFromStartP ?l_neighborInfo)) (jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP ?l_current))))
-                        (if (or (< ?l_calculatedCost (jgetf_totalCostP ?l_neighborInfo)) (= (jm_contains_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0)) then
+                        (if (or (< ?l_calculatedCost (jgetf_totalCostP ?l_neighborInfo)) (= (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0)) then
                             (jsetf_totalCostP ?l_neighborInfo ?l_calculatedCost)
                             (jsetf_parent ?l_neighbor ?l_current)
-                            (if (= (jm_contains_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0) then
+                            (if (= (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor) 0) then
                                 (if (<> (jm_isOfFourDirections_2__hUU ?l_geographicMapInterface (jgetf_geographicMapCellPosition ?l_current) (jgetf_geographicMapCellPosition ?l_neighbor)) 0) then
-                                    (jm_add_1__hO (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor)
+                                    (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue ?this) ?l_neighbor)
                                     (if (<> ?*jexc* 0) then
                                         (bind ?jbrk1 TRUE)
                                         (break)
@@ -616,11 +616,11 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO ?l_path ?l_start)
+    (jm_add_1__hO__xGeographicMapCellPosition ?l_path ?l_start)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_reverse_1__hO (PathFinder__uget_basicArrayListUtil ?this) ?l_path)
+    (jm_reverse_1__hO__xBasicArrayList (PathFinder__uget_basicArrayListUtil ?this) ?l_path)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

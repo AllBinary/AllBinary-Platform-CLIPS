@@ -68,11 +68,11 @@
         (return 0)
     )
     (BuildingLayer__initFields ?this)
-    (jm_setCollidableInferface_1__hO ?this (CollidableRTSBehavior__new_1 1))
+    (jm_setCollidableInferface_1__hO__xCollidableRTSBehavior ?this (CollidableRTSBehavior__new_1 1))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 ?this) (Waypoint__new_2 ?this (SelectSound__s_getInstance_0)))
+    (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 ?this) (Waypoint__new_2 ?this (SelectSound__s_getInstance_0)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -137,7 +137,7 @@
     else
         (BuildingLayer__uset_local ?this 0)
     )
-    (AdvancedRTSGameLayer__m_initVisibility_1__hO ?this ?l_rtsPlayerLayerInterface)
+    (AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface ?this ?l_rtsPlayerLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -145,7 +145,7 @@
 )
 (deffunction BuildingLayer__m_construct_1__pO (?this ?p_rtsPlayerLayerInterface)
     (bind ?l_rtsPlayerLayerInterface ?p_rtsPlayerLayerInterface)
-    (AdvancedRTSGameLayer__m_construct_1__hO ?this ?l_rtsPlayerLayerInterface)
+    (AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface ?this ?l_rtsPlayerLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -241,7 +241,7 @@
             )
         )
     else
-        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO ?this ?l_allBinaryLayerManager)
+        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager ?this ?l_allBinaryLayerManager)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -371,12 +371,12 @@
     (bind ?l_surroundGeographicMapCellPosition 0)
     (bind ?l_list 0)
     (bind ?l_index2 (ji (- (jm_size_0 ?l_occupyList) 1)))
-    (bind ?jfirst_N90315 TRUE)
+    (bind ?jfirst_N91561 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N90315) then
+        (if (not ?jfirst_N91561) then
             (bind ?l_index2 (ji (- ?l_index2 1)))
         )
-        (bind ?jfirst_N90315 FALSE)
+        (bind ?jfirst_N91561 FALSE)
         (if (not (>= ?l_index2 0)) then
             (break)
         )
@@ -389,12 +389,12 @@
             (break)
         )
         (bind ?l_index (ji (- (jm_size_0 ?l_surroundList) 1)))
-        (bind ?jfirst_N90408 TRUE)
+        (bind ?jfirst_N91654 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N90408) then
+            (if (not ?jfirst_N91654) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N90408 FALSE)
+            (bind ?jfirst_N91654 FALSE)
             (if (not (>= ?l_index 0)) then
                 (break)
             )
@@ -402,16 +402,16 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (if (<> (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO ?l_geographicMapDirectionUtil ?l_surroundGeographicMapCellPosition ?l_occupyGeographicMapCellPosition) ?l_NO_DIRECTION) then
+            (if (<> (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ?l_geographicMapDirectionUtil ?l_surroundGeographicMapCellPosition ?l_occupyGeographicMapCellPosition) ?l_NO_DIRECTION) then
                 (bind ?l_list (BasicArrayListS__new_1 1))
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_add_1__hO ?l_list ?l_surroundGeographicMapCellPosition)
+                (jm_add_1__hO__xGeographicMapCellPosition ?l_list ?l_surroundGeographicMapCellPosition)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_add_1__hO ?l_pathsList ?l_list)
+                (jm_add_1__hO__xBasicArrayList ?l_pathsList ?l_list)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -420,7 +420,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_put_2__hOO (BuildingLayer__uget_pathsHashtable ?this) ?l_occupyGeographicMapCellPosition ?l_pathsList)
+        (jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList (BuildingLayer__uget_pathsHashtable ?this) ?l_occupyGeographicMapCellPosition ?l_pathsList)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -432,7 +432,7 @@
 )
 (deffunction BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO (?this ?p_geographicMapCellPosition)
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
-    (bind ?l_pathsList (jm_get_1__hO (BuildingLayer__uget_pathsHashtable ?this) ?l_geographicMapCellPosition))
+    (bind ?l_pathsList (jm_get_1__hO__xGeographicMapCellPosition (BuildingLayer__uget_pathsHashtable ?this) ?l_geographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -450,15 +450,15 @@
 (deffunction BuildingLayer__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
     (if (<> (jm_isVisible_0 ?this) 0) then
-        (AdvancedRTSGameLayer__m_paint_1__hO ?this ?l_graphics)
+        (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics ?this ?l_graphics)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_paint_1__hO (BuildingLayer__uget_damageFloatersPaintableInterface ?this) ?l_graphics)
+        (jm_paint_1__hO__xGraphics (BuildingLayer__uget_damageFloatersPaintableInterface ?this) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_paint_1__hO (BuildingLayer__uget_healthBar ?this) ?l_graphics)
+        (jm_paint_1__hO__xGraphics (BuildingLayer__uget_healthBar ?this) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -495,7 +495,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) ?l_occupyList)
+    (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) ?l_occupyList)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -503,7 +503,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) ?l_surroundList)
+    (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) ?l_surroundList)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -514,7 +514,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) ?l_occupyList)
+    (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) ?l_occupyList)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -522,7 +522,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) ?l_surroundList)
+    (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) ?l_surroundList)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

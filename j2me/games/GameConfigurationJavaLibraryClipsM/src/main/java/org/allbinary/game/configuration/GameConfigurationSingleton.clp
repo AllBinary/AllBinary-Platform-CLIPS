@@ -80,7 +80,7 @@
 )
 (deffunction GameConfigurationSingleton__m_add_1__pO (?this ?p_gameConfiguration)
     (bind ?l_gameConfiguration ?p_gameConfiguration)
-    (jm_add_1__hO (GameConfigurationSingleton__uget_list ?this) ?l_gameConfiguration)
+    (jm_add_1__hO__xGameConfiguration (GameConfigurationSingleton__uget_list ?this) ?l_gameConfiguration)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

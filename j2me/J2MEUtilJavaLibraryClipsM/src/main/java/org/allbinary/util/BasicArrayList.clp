@@ -511,7 +511,7 @@
 )
 (deffunction BasicArrayList__m_contains_1__pO (?this ?p_anyType)
     (bind ?l_anyType ?p_anyType)
-    (return (if (>= (jm_indexOf_1__hO ?this ?l_anyType) 0) then 1 else 0))
+    (return (if (>= (jm_indexOf_1__hO__xAny ?this ?l_anyType) 0) then 1 else 0))
     (return 0)
 )
 (deffunction BasicArrayList__m_toArray_0 (?this)
@@ -560,7 +560,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_add_1__hO ?l_list ?l_anyType)
+        (jm_add_1__hO__xAny ?l_list ?l_anyType)
         (if (<> ?*jexc* 0) then
             (break)
         )

@@ -56,7 +56,7 @@
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
-        (jm_paint_1__hO (jr_aget (PaintableLayerComposite__uget_paintableArray ?this) ?l_index) ?l_graphics)
+        (jm_paint_1__hO__xGraphics (jr_aget (PaintableLayerComposite__uget_paintableArray ?this) ?l_index) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -80,7 +80,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_paintThreed_1__hO ?l_paintableInterface ?l_graphics)
+        (jm_paintThreed_1__hO__xGraphics ?l_paintableInterface ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )

@@ -49,7 +49,7 @@
     (bind ?l_layerInterface ?p_layerInterface)
     (bind ?l_index ?p_index)
     (bind ?l_artificialIntelligenceCompositeInterface ?l_layerInterface)
-    (jm_processAI_1__hO (jm_getArtificialIntelligenceInterface_0 ?l_artificialIntelligenceCompositeInterface) ?l_allBinaryLayerManager)
+    (jm_processAI_1__hO__xAllBinaryLayerManager (jm_getArtificialIntelligenceInterface_0 ?l_artificialIntelligenceCompositeInterface) ?l_allBinaryLayerManager)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

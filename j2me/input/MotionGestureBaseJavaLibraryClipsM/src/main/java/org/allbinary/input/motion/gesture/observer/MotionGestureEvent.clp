@@ -76,7 +76,7 @@
     )
     (MotionGestureEvent__initFields ?this)
     (MotionGestureEvent__uset_id ?this ?l_id)
-    (jm_setMotionGesture_1__hO ?this ?l_motionGesture)
+    (jm_setMotionGesture_1__hO__xMotionGestureInput ?this ?l_motionGesture)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

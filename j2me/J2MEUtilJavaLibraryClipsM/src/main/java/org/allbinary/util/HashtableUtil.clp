@@ -73,18 +73,18 @@
     )
     (bind ?l_keyCanBeNull 0)
     (bind ?l_valueCanBeNull 0)
-    (while (<> (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
-        (bind ?l_keyCanBeNull (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration))
+    (while (<> (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
+        (bind ?l_keyCanBeNull (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_valueCanBeNull (jm_get_1__hO ?l_hashtable ?l_keyCanBeNull))
+        (bind ?l_valueCanBeNull (jm_get_1__hO__xAny ?l_hashtable ?l_keyCanBeNull))
         (if (<> ?*jexc* 0) then
             (break)
         )
         (if (= ?l_valueCanBeNull 0) then
         else
-            (jm_put_2__hOO ?l_hashtable ?l_keyCanBeNull ?l_valueCanBeNull)
+            (jm_put_2__hOO__xAny_Any ?l_hashtable ?l_keyCanBeNull ?l_valueCanBeNull)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -106,8 +106,8 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (while (<> (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
-        (jr_aset ?l_objectArray (progn (bind ?jtmp1 ?l_index) (bind ?l_index (ji (+ ?l_index 1))) ?jtmp1) (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration))
+    (while (<> (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
+        (jr_aset ?l_objectArray (progn (bind ?jtmp1 ?l_index) (bind ?l_index (ji (+ ?l_index 1))) ?jtmp1) (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -128,8 +128,8 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (while (<> (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
-        (jm_add_1__hU ?l_list (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration))
+    (while (<> (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration) 0) do
+        (jm_add_1__hU ?l_list (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil ?this) ?l_enumeration))
         (if (<> ?*jexc* 0) then
             (break)
         )

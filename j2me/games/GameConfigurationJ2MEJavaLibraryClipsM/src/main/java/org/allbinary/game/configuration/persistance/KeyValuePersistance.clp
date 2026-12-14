@@ -52,7 +52,7 @@
 )
 (deffunction KeyValuePersistance__m_loadAll_1__pO (?this ?p_abeClientInformation)
     (bind ?l_abeClientInformation ?p_abeClientInformation)
-    (jm_loadAllSize_2__hOI ?this ?l_abeClientInformation 1)
+    (jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int ?this ?l_abeClientInformation 1)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -63,7 +63,7 @@
     (bind ?l_size ?p_size)
     (bind ?l_recordStore (NullRecordStore__sget_NULL_RECORD_STORE))
     (while TRUE do
-        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO ?this ?l_abeClientInformation) 1))
+        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation) 1))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -98,7 +98,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_recordAsBytes (jm_getRecord_2__hOI (KeyValuePersistance__uget_tsUtil ?this) ?l_recordStore ?l_id))
+            (bind ?l_recordAsBytes (jm_getRecord_2__hOI__xRecordStore_int (KeyValuePersistance__uget_tsUtil ?this) ?l_recordStore ?l_id))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -116,12 +116,12 @@
                     (break)
                 )
                 (bind ?l_index 0)
-                (bind ?jfirst_N72829 TRUE)
+                (bind ?jfirst_N72872 TRUE)
                 (while TRUE do
-                    (if (not ?jfirst_N72829) then
+                    (if (not ?jfirst_N72872) then
                         (bind ?l_index (ji (+ ?l_index 1)))
                     )
-                    (bind ?jfirst_N72829 FALSE)
+                    (bind ?jfirst_N72872 FALSE)
                     (if (not (< ?l_index ?l_size)) then
                         (break)
                     )
@@ -145,7 +145,7 @@
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_add_1__hO (KeyValuePersistance__uget_valueList ?this) ?l_hashtable)
+                (jm_add_1__hO__xABHashtable (KeyValuePersistance__uget_valueList ?this) ?l_hashtable)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -168,7 +168,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N71857 ?*jexc*)
+    (bind ?jsave_N71900 ?*jexc*)
     (bind ?*jexc* 0)
     (if (<> ?l_recordStore 0) then
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings ?this)) ?this (jgetf_LOAD_ALL (KeyValuePersistance__uget_persistanceStrings ?this)))
@@ -181,7 +181,7 @@
         )
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N71857)
+        (bind ?*jexc* ?jsave_N71900)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -193,11 +193,11 @@
     (bind ?l_hashtable ?p_hashtable)
     (bind ?l_recordStore (NullRecordStore__sget_NULL_RECORD_STORE))
     (while TRUE do
-        (jm_putF_3__hSOS (KeyValuePersistance__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_SAVING (KeyValuePersistance__uget_persistanceStrings ?this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_hashtable))) ?this (jgetf_SAVE (KeyValuePersistance__uget_commonStrings ?this)))
+        (jm_putF_3__hSOS (KeyValuePersistance__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_SAVING (KeyValuePersistance__uget_persistanceStrings ?this))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) ?l_hashtable))) ?this (jgetf_SAVE (KeyValuePersistance__uget_commonStrings ?this)))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO ?this ?l_abeClientInformation) 1))
+        (bind ?l_recordStore (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation) 1))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -214,23 +214,23 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_objectArray (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) ?l_hashtable))
+        (bind ?l_objectArray (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) ?l_hashtable))
         (if (<> ?*jexc* 0) then
             (break)
         )
         (bind ?l_anyType 0)
         (bind ?l_size (jr_alen ?l_objectArray))
         (bind ?l_index 0)
-        (bind ?jfirst_N73961 TRUE)
+        (bind ?jfirst_N74004 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N73961) then
+            (if (not ?jfirst_N74004) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N73961 FALSE)
+            (bind ?jfirst_N74004 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
-            (jm_writeUTF_1__hO ?l_outputStream (jr_aget ?l_objectArray ?l_index))
+            (jm_writeUTF_1__hO__xString ?l_outputStream (jr_aget ?l_objectArray ?l_index))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -242,7 +242,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_value (jm_get_1__hO ?l_hashtable ?l_anyType))
+            (bind ?l_value (jm_get_1__hO__xAny ?l_hashtable ?l_anyType))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -276,7 +276,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N73302 ?*jexc*)
+    (bind ?jsave_N73345 ?*jexc*)
     (bind ?*jexc* 0)
     (if (<> ?l_recordStore 0) then
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings ?this)) ?this (jgetf_SAVE (KeyValuePersistance__uget_commonStrings ?this)))
@@ -289,7 +289,7 @@
         )
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N73302)
+        (bind ?*jexc* ?jsave_N73345)
     )
     (if (<> ?*jexc* 0) then
         (return 0)

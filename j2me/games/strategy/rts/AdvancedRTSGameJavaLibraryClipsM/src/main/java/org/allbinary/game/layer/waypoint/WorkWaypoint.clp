@@ -74,9 +74,9 @@
         (bind ?l_geologicalGeographicMapCellPosition 0)
         (bind ?l_geologicalResource 0)
         (bind ?l_index (jm_size_0 ?l_occupyList))
-        (bind ?jfirst_N79331 TRUE)
+        (bind ?jfirst_N79346 TRUE)
         (while TRUE do
-            (bind ?jfirst_N79331 FALSE)
+            (bind ?jfirst_N79346 FALSE)
             (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
                 (break)
             )
@@ -129,12 +129,12 @@
                     (break)
                 )
                 (if (<> (jm_isDestroyed_0 ?l_rtsLayer) 0) then
-                    (jm_remove_1__hO (jm_getConnectedWaypointList_0 ?this) ?l_rtsLayer)
+                    (jm_remove_1__hO__xRTSLayer (jm_getConnectedWaypointList_0 ?this) ?l_rtsLayer)
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
                 else
-                    (jm_insertWaypoint_2__hIO ?l_unitWaypointBehavior 0 ?l_rtsLayer)
+                    (jm_insertWaypoint_2__hIO__xint_RTSLayer ?l_unitWaypointBehavior 0 ?l_rtsLayer)
                     (if (<> ?*jexc* 0) then
                         (break)
                     )

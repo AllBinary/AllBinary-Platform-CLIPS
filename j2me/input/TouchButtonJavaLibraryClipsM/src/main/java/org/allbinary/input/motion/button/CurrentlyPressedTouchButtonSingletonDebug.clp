@@ -159,7 +159,7 @@
 )
 (deffunction CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO (?this ?p_touchButtonInput)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
-    (jm_appendTouchButtonInput_2__hSO ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED ?this) ?l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED ?this) ?l_touchButtonInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -167,7 +167,7 @@
 )
 (deffunction CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO (?this ?p_touchButtonInput)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
-    (jm_appendTouchButtonInput_2__hSO ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 ?this) ?l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 ?this) ?l_touchButtonInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -175,7 +175,7 @@
 )
 (deffunction CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO (?this ?p_touchButtonInput)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
-    (jm_appendTouchButtonInput_2__hSO ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED ?this) ?l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED ?this) ?l_touchButtonInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -183,7 +183,7 @@
 )
 (deffunction CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO (?this ?p_touchButtonInput)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
-    (jm_appendTouchButtonInput_2__hSO ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED ?this) ?l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED ?this) ?l_touchButtonInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -191,7 +191,7 @@
 )
 (deffunction CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO (?this ?p_touchButtonInput)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
-    (jm_appendTouchButtonInput_2__hSO ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED ?this) ?l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ?this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED ?this) ?l_touchButtonInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -216,7 +216,7 @@
 )
 (deffunction CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (?this ?p_touchButtonInput)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
-    (bind ?l_isRemoved (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO ?this ?l_touchButtonInput))
+    (bind ?l_isRemoved (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput ?this ?l_touchButtonInput))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -233,7 +233,7 @@
 )
 (deffunction CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO (?this ?p_touchButtonInput)
     (bind ?l_touchButtonInput ?p_touchButtonInput)
-    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO ?this ?l_touchButtonInput)
+    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput ?this ?l_touchButtonInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

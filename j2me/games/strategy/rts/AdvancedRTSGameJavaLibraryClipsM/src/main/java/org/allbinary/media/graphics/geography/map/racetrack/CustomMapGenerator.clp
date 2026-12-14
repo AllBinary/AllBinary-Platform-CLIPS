@@ -83,22 +83,22 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen ?l_mapArray) 1)))
-    (bind ?jfirst_N77438 TRUE)
+    (bind ?jfirst_N77453 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77438) then
+        (if (not ?jfirst_N77453) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N77438 FALSE)
+        (bind ?jfirst_N77453 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
         (bind ?l_index2 ?l_startIndex2)
-        (bind ?jfirst_N77446 TRUE)
+        (bind ?jfirst_N77461 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N77446) then
+            (if (not ?jfirst_N77461) then
                 (bind ?l_index2 (ji (- ?l_index2 1)))
             )
-            (bind ?jfirst_N77446 FALSE)
+            (bind ?jfirst_N77461 FALSE)
             (if (not (>= ?l_index2 0)) then
                 (break)
             )
@@ -132,8 +132,8 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (<> (jm_isCellPositionWithDrop_1__hO (CustomMapGenerator__uget_dropCellPositionHistory ?this) ?l_cellPosition) 0) then
-        (bind ?l_layer (jm_getLayerInterface_1__hO (CustomMapGenerator__uget_dropCellPositionHistory ?this) ?l_cellPosition))
+    (if (<> (jm_isCellPositionWithDrop_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory ?this) ?l_cellPosition) 0) then
+        (bind ?l_layer (jm_getLayerInterface_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory ?this) ?l_cellPosition))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

@@ -71,7 +71,7 @@
 )
 (deffunction RTSLayerHudPaintable__m_updateMeasurement_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (SelectionHudPaintable__m_updateMeasurement_1__hO ?this ?l_graphics)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -109,18 +109,18 @@
 )
 (deffunction RTSLayerHudPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (SelectionHudPaintable__m_paint_1__hO ?this ?l_graphics)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_size (jr_alen (RTSLayerHudPaintable__uget_weaponProperties ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N77858 TRUE)
+    (bind ?jfirst_N77873 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77858) then
+        (if (not ?jfirst_N77873) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N77858 FALSE)
+        (bind ?jfirst_N77873 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

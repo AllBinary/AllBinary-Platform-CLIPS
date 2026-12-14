@@ -124,17 +124,17 @@
 )
 (deffunction MyCanvas__m_isCommand_1__pO (?this ?p_command)
     (bind ?l_command ?p_command)
-    (return (jm_contains_1__hO (MyCanvas__uget_commandStack ?this) ?l_command))
+    (return (jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack ?this) ?l_command))
     (return 0)
 )
 (deffunction MyCanvas__m_addCommand_1__pO (?this ?p_command)
     (bind ?l_command ?p_command)
-    (if (= (jm_contains_1__hO (MyCanvas__uget_commandStack ?this) ?l_command) 0) then
-        (jm_push_1__hO (MyCanvas__uget_commandStack ?this) ?l_command)
+    (if (= (jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack ?this) ?l_command) 0) then
+        (jm_push_1__hO__xCommand (MyCanvas__uget_commandStack ?this) ?l_command)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (Canvas__m_addCommand_1__hO ?this ?l_command)
+        (Canvas__m_addCommand_1__hO__xCommand ?this ?l_command)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -143,11 +143,11 @@
 )
 (deffunction MyCanvas__m_removeCommand_1__pO (?this ?p_command)
     (bind ?l_command ?p_command)
-    (jm_removeElement_1__hO (MyCanvas__uget_commandStack ?this) ?l_command)
+    (jm_removeElement_1__hO__xCommand (MyCanvas__uget_commandStack ?this) ?l_command)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (Canvas__m_removeCommand_1__hO ?this ?l_command)
+    (Canvas__m_removeCommand_1__hO__xCommand ?this ?l_command)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -159,16 +159,16 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N80596 TRUE)
+    (bind ?jfirst_N80708 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N80596) then
+        (if (not ?jfirst_N80708) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N80596 FALSE)
+        (bind ?jfirst_N80708 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (Canvas__m_removeCommand_1__hO ?this (jm_pop_0 (MyCanvas__uget_commandStack ?this)))
+        (Canvas__m_removeCommand_1__hO__xCommand ?this (jm_pop_0 (MyCanvas__uget_commandStack ?this)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -180,7 +180,7 @@
 )
 (deffunction MyCanvas__m_setCommandListener_1__pO (?this ?p_l)
     (bind ?l_l ?p_l)
-    (Canvas__m_setCommandListener_1__hO ?this ?l_l)
+    (Canvas__m_setCommandListener_1__hO__xCommandListener ?this ?l_l)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

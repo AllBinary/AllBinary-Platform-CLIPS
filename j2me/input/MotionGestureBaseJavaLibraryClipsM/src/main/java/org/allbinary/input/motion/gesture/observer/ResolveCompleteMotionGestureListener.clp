@@ -46,7 +46,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addListener_1__hO (CompleteMotionGestureInputEventHandler__s_getInstance_0) (GameKeyFromMotionGestureEventListener__new_0))
+    (jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener (CompleteMotionGestureInputEventHandler__s_getInstance_0) (GameKeyFromMotionGestureEventListener__new_0))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -89,12 +89,12 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (if (= (jm_isMotionGestureArrayEquals_1__hO ?l_association ?l_list) 1) then
+        (if (= (jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList ?l_association ?l_list) 1) then
             (bind ?l_completeMotionGestureInputEvent (jm_getCommandAction_0 ?l_association))
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_fireEvent_1__hO (CompleteMotionGestureInputEventHandler__s_getInstance_0) ?l_completeMotionGestureInputEvent)
+            (jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent (CompleteMotionGestureInputEventHandler__s_getInstance_0) ?l_completeMotionGestureInputEvent)
             (if (<> ?*jexc* 0) then
                 (break)
             )

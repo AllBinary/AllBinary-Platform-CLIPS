@@ -62,11 +62,11 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_initCommands_1__hO ?this ?l_commandListener)
+    (jm_initCommands_1__hO__xCommandListener ?this ?l_commandListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setItemStateListener_1__hO ?this (GameFeatureItemStateListener__new_1 ?this))
+    (jm_setItemStateListener_1__hO__xGameFeatureItemStateListener ?this (GameFeatureItemStateListener__new_1 ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -91,7 +91,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_save_1__hO ?this ?l_abeClientInformation)
+    (jm_save_1__hO__xAbeClientInformationInterface ?this ?l_abeClientInformation)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -132,23 +132,23 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_objectArray (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) ?l_hashtable))
+    (bind ?l_objectArray (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) ?l_hashtable))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_gameConfigurationTextInput 0)
     (bind ?l_textField 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N82421 TRUE)
+    (bind ?jfirst_N83527 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N82421) then
+        (if (not ?jfirst_N83527) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N82421 FALSE)
+        (bind ?jfirst_N83527 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (bind ?l_gameConfigurationTextInput (jm_get_1__hO ?l_hashtable (jr_aget ?l_objectArray ?l_index)))
+        (bind ?l_gameConfigurationTextInput (jm_get_1__hO__xAny ?l_hashtable (jr_aget ?l_objectArray ?l_index)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -188,12 +188,12 @@
     (bind ?l_gameConfiguration 0)
     (bind ?l_gauge 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N83059 TRUE)
+    (bind ?jfirst_N84165 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83059) then
+        (if (not ?jfirst_N84165) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N83059 FALSE)
+        (bind ?jfirst_N84165 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -213,11 +213,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_setDefaultCommand_1__hO ?l_gauge ?l_GAUGE_CHANGE)
+        (jm_setDefaultCommand_1__hO__xCommand ?l_gauge ?l_GAUGE_CHANGE)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_setItemCommandListener_1__hO ?l_gauge (GameFeatureItemCommandListener__new_1 ?this))
+        (jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener ?l_gauge (GameFeatureItemCommandListener__new_1 ?this))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -249,7 +249,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setCommandListener_1__hO ?this ?l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener ?this ?l_cmdListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -263,12 +263,12 @@
     )
     (bind ?l_item 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N83800 TRUE)
+    (bind ?jfirst_N84906 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83800) then
+        (if (not ?jfirst_N84906) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N83800 FALSE)
+        (bind ?jfirst_N84906 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -277,13 +277,13 @@
             (break)
         )
         (if (jisa (jclass ?l_item) ?*jcid_GameConfigurationGauge*) then
-            (jm_update_1__hO (GameConfigurationUtil__s_getInstance_0) ?l_item)
+            (jm_update_1__hO__xGameConfigurationGauge (GameConfigurationUtil__s_getInstance_0) ?l_item)
             (if (<> ?*jexc* 0) then
                 (break)
             )
         else
             (if (jisa (jclass ?l_item) ?*jcid_TextField*) then
-                (GameConfigurationTextInput__s_update_1__hO ?l_item)
+                (GameConfigurationTextInput__s_update_1__hO__xTextField ?l_item)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -317,7 +317,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_loadAll_1__hO ?l_keyValuePersistance ?l_abeClientInformation)
+    (jm_loadAll_1__hO__xAbeClientInformationInterface ?l_keyValuePersistance ?l_abeClientInformation)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -325,7 +325,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_save_2__hOO ?l_keyValuePersistance ?l_abeClientInformation ?l_hashtable)
+    (jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable ?l_keyValuePersistance ?l_abeClientInformation ?l_hashtable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -335,12 +335,12 @@
     )
     (bind ?l_integer 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N84577 TRUE)
+    (bind ?jfirst_N85683 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84577) then
+        (if (not ?jfirst_N85683) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N84577 FALSE)
+        (bind ?jfirst_N85683 FALSE)
         (if (not (< ?l_index ?l_size2)) then
             (break)
         )
@@ -348,7 +348,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_delete_2__hOI ?l_keyValuePersistance ?l_abeClientInformation (jm_intValue_0 ?l_integer))
+        (jm_delete_2__hOI__xAbeClientInformationInterface_int ?l_keyValuePersistance ?l_abeClientInformation (jm_intValue_0 ?l_integer))
         (if (<> ?*jexc* 0) then
             (break)
         )

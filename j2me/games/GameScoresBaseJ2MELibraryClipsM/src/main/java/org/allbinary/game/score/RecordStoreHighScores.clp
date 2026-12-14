@@ -101,7 +101,7 @@
     (bind ?l_heading ?p_heading)
     (bind ?l_columnTwoHeading ?p_columnTwoHeading)
     (bind ?l_recordComparatorInterface ?p_recordComparatorInterface)
-    (bind ?l_highScoresCanBeNull (jm_get_1__hO (RecordStoreHighScores__sget_hashTable) ?l_highScoreName))
+    (bind ?l_highScoresCanBeNull (jm_get_1__hO__xAny (RecordStoreHighScores__sget_hashTable) ?l_highScoreName))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -110,7 +110,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_put_2__hSO (RecordStoreHighScores__sget_hashTable) (jm_getName_0 ?l_highScores) ?l_highScores)
+        (jm_put_2__hSO__xString_HighScores (RecordStoreHighScores__sget_hashTable) (jm_getName_0 ?l_highScores) ?l_highScores)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -121,7 +121,7 @@
 )
 (deffunction RecordStoreHighScores__m_getRecordId_1__pO (?this ?p_abeClientInformation)
     (bind ?l_abeClientInformation ?p_abeClientInformation)
-    (return (jm_getRecordId_2__hOS (RecordStoreHighScores__uget_platformRecordIdUtil ?this) ?l_abeClientInformation (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_UNDERSCORE (CommonSeps__s_getInstance_0))) (jm_getName_0 ?this)) (RecordStoreHighScores__uget_RECORD_ID ?this)))))
+    (return (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (RecordStoreHighScores__uget_platformRecordIdUtil ?this) ?l_abeClientInformation (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_UNDERSCORE (CommonSeps__s_getInstance_0))) (jm_getName_0 ?this)) (RecordStoreHighScores__uget_RECORD_ID ?this)))))
     (return 0)
 )
 (deffunction RecordStoreHighScores__m_addHighScore_1__pO (?this ?p_newHighScore)
@@ -186,7 +186,7 @@
             )
         )
     )
-    (bind ?jsave_N74206 ?*jexc*)
+    (bind ?jsave_N74249 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -213,7 +213,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N74206)
+        (bind ?*jexc* ?jsave_N74249)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -244,7 +244,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_recordAsBytes (jm_getRecord_2__hOI (RecordStoreHighScores__uget_tsUtil ?this) ?l_recordStore ?l_id))
+            (bind ?l_recordAsBytes (jm_getRecord_2__hOI__xRecordStore_int (RecordStoreHighScores__uget_tsUtil ?this) ?l_recordStore ?l_id))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -306,7 +306,7 @@
             )
         )
     )
-    (bind ?jsave_N75288 ?*jexc*)
+    (bind ?jsave_N75331 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -333,7 +333,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N75288)
+        (bind ?*jexc* ?jsave_N75331)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -347,7 +347,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_setList_1__hO ?this (BasicArrayListD__new_0))
+        (jm_setList_1__hO__xBasicArrayListD ?this (BasicArrayListD__new_0))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -363,7 +363,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (bind ?l_recordAsBytes (jm_getRecord_2__hOI (RecordStoreHighScores__uget_tsUtil ?this) ?l_recordStore ?l_id))
+            (bind ?l_recordAsBytes (jm_getRecord_2__hOI__xRecordStore_int (RecordStoreHighScores__uget_tsUtil ?this) ?l_recordStore ?l_id))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -399,12 +399,12 @@
                     )
                     (bind ?l_lastIndex ?l_size)
                     (bind ?l_index 0)
-                    (bind ?jfirst_N77882 TRUE)
+                    (bind ?jfirst_N77925 TRUE)
                     (while TRUE do
-                        (if (not ?jfirst_N77882) then
+                        (if (not ?jfirst_N77925) then
                             (bind ?l_index (ji (+ ?l_index 1)))
                         )
-                        (bind ?jfirst_N77882 FALSE)
+                        (bind ?jfirst_N77925 FALSE)
                         (if (not (< ?l_index ?l_size)) then
                             (break)
                         )
@@ -420,7 +420,7 @@
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
-                    (jm_addAt_2__hIO ?l_list ?l_lastIndex ?l_newHighScore)
+                    (jm_addAt_2__hIO__xint_HighScore ?l_list ?l_lastIndex ?l_newHighScore)
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
@@ -483,7 +483,7 @@
             )
         )
     )
-    (bind ?jsave_N76851 ?*jexc*)
+    (bind ?jsave_N76894 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -510,7 +510,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N76851)
+        (bind ?*jexc* ?jsave_N76894)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -548,12 +548,12 @@
                 (break)
             )
             (bind ?l_index 0)
-            (bind ?jfirst_N79105 TRUE)
+            (bind ?jfirst_N79148 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N79105) then
+                (if (not ?jfirst_N79148) then
                     (bind ?l_index (ji (+ ?l_index 1)))
                 )
-                (bind ?jfirst_N79105 FALSE)
+                (bind ?jfirst_N79148 FALSE)
                 (if (not (< ?l_index ?l_size)) then
                     (break)
                 )
@@ -615,12 +615,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N79856 TRUE)
+    (bind ?jfirst_N79899 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N79856) then
+        (if (not ?jfirst_N79899) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N79856 FALSE)
+        (bind ?jfirst_N79899 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

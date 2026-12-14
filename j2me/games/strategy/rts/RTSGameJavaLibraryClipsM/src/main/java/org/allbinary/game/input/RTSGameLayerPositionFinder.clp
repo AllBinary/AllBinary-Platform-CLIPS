@@ -62,7 +62,7 @@
 )
 (deffunction RTSGameLayerPositionFinder__m_getLayerInterface_1__pO (?this ?p_geographicMapCellPosition)
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
-    (return (jm_getLayerInterface_1__hO (DropCellPositionHistory__s_getInstance_0) ?l_geographicMapCellPosition))
+    (return (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (DropCellPositionHistory__s_getInstance_0) ?l_geographicMapCellPosition))
     (return 0)
 )
 

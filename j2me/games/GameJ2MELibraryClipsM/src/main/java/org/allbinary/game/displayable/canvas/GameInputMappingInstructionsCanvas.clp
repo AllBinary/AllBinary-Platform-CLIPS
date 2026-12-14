@@ -114,7 +114,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setCommandListener_1__hO ?this ?l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener ?this ?l_cmdListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -122,11 +122,11 @@
 )
 (deffunction GameInputMappingInstructionsCanvas__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_process_1__hO (GameInputMappingInstructionsCanvas__uget_myFontProcessor ?this) ?l_graphics)
+    (jm_process_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_myFontProcessor ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (GameInputMappingInstructionsCanvas__uget_colorFillPaintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_colorFillPaintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -150,7 +150,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (GameCommandCanvas__m_paint_1__hO ?this ?l_graphics)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

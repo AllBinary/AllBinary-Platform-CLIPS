@@ -58,7 +58,7 @@
 )
 (deffunction RTSLayerInfoPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (RTSLayerInfoPaintable__uget_initUpdatePaintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (RTSLayerInfoPaintable__uget_initUpdatePaintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

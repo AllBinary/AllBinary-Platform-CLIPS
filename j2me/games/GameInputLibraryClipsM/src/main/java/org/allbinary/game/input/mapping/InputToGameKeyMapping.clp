@@ -93,12 +93,12 @@
 )
 (deffunction InputToGameKeyMapping__m_clear_0 (?this)
     (bind ?l_index (ji (- (jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping ?this)) 1)))
-    (bind ?jfirst_N75509 TRUE)
+    (bind ?jfirst_N75587 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75509) then
+        (if (not ?jfirst_N75587) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N75509 FALSE)
+        (bind ?jfirst_N75587 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -126,12 +126,12 @@
 (deffunction InputToGameKeyMapping__m_addMapping_1__pO (?this ?p_inputToGameKeyMapping)
     (bind ?l_inputToGameKeyMapping ?p_inputToGameKeyMapping)
     (bind ?l_index (ji (- (jm_getMaxMappable_0 ?l_inputToGameKeyMapping) 1)))
-    (bind ?jfirst_N75745 TRUE)
+    (bind ?jfirst_N75823 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75745) then
+        (if (not ?jfirst_N75823) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N75745 FALSE)
+        (bind ?jfirst_N75823 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -140,7 +140,7 @@
             (break)
         )
         (if (<> ?l_input (jgetf_NONE (InputToGameKeyMapping__uget_gameKeyFactory ?this))) then
-            (jm_addAll_2__hOU ?this ?l_input (jm_getMappedInput_1__hO ?l_inputToGameKeyMapping ?l_input))
+            (jm_addAll_2__hOU ?this ?l_input (jm_getMappedInput_1__hO__xInput ?l_inputToGameKeyMapping ?l_input))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -155,12 +155,12 @@
     (bind ?l_input ?p_input)
     (bind ?l_list ?p_list)
     (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-    (bind ?jfirst_N76064 TRUE)
+    (bind ?jfirst_N76142 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N76064) then
+        (if (not ?jfirst_N76142) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N76064 FALSE)
+        (bind ?jfirst_N76142 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -168,7 +168,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_add_2__hOO ?this ?l_input ?l_mappedToInput)
+        (jm_add_2__hOO__xInput_Input ?this ?l_input ?l_mappedToInput)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -181,11 +181,11 @@
 (deffunction InputToGameKeyMapping__m_add_2__pOO (?this ?p_input ?p_mappedToInput)
     (bind ?l_input ?p_input)
     (bind ?l_mappedToInput ?p_mappedToInput)
-    (InputMapping__m_add_2__hOO ?this ?l_input ?l_mappedToInput)
+    (InputMapping__m_add_2__hOO__xInput_Input ?this ?l_input ?l_mappedToInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_set_2__hOO ?this ?l_input ?l_mappedToInput)
+    (jm_set_2__hOO__xInput_Input ?this ?l_input ?l_mappedToInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -194,11 +194,11 @@
 (deffunction InputToGameKeyMapping__m_remove_2__pOO (?this ?p_input ?p_mappedToInput)
     (bind ?l_input ?p_input)
     (bind ?l_mappedToInput ?p_mappedToInput)
-    (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_input)) (jr_str " == ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_mappedToInput))) ?this (jr_str "InputToGameKeyMapping::remove"))
+    (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xInput (StringUtil__s_getInstance_0) ?l_input)) (jr_str " == ")) (jm_toString_1__hO__xInput (StringUtil__s_getInstance_0) ?l_mappedToInput))) ?this (jr_str "InputToGameKeyMapping::remove"))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (InputMapping__m_remove_2__hOO ?this ?l_input ?l_mappedToInput)
+    (InputMapping__m_remove_2__hOO__xInput_Input ?this ?l_input ?l_mappedToInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -238,12 +238,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N77178 TRUE)
+    (bind ?jfirst_N77256 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77178) then
+        (if (not ?jfirst_N77256) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N77178 FALSE)
+        (bind ?jfirst_N77256 FALSE)
         (if (not (< ?l_index (jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping ?this)))) then
             (break)
         )
@@ -253,7 +253,7 @@
                 (break)
             )
             (if (<> ?l_input 0) then
-                (jm_add_1__hO ?l_list ?l_input)
+                (jm_add_1__hO__xInput ?l_list ?l_input)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -300,9 +300,9 @@
     (bind ?l_nextKey 0)
     (bind ?l_smallestKey 0)
     (bind ?l_index (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys ?this)))
-    (bind ?jfirst_N78087 TRUE)
+    (bind ?jfirst_N78165 TRUE)
     (while TRUE do
-        (bind ?jfirst_N78087 FALSE)
+        (bind ?jfirst_N78165 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -327,7 +327,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_smallestKey (jm_getSmallestCanvasGameKeyCode_1__hO ?this ?l_canvas))
+        (bind ?l_smallestKey (jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas ?this ?l_canvas))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -341,9 +341,9 @@
                 (break)
             )
             (bind ?l_index (jr_alen ?l_negativePlatformToGameKeyMapping))
-            (bind ?jfirst_N78612 TRUE)
+            (bind ?jfirst_N78690 TRUE)
             (while TRUE do
-                (bind ?jfirst_N78612 FALSE)
+                (bind ?jfirst_N78690 FALSE)
                 (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
                     (break)
                 )
@@ -358,9 +358,9 @@
             (InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping ?this ?l_negativePlatformToGameKeyMapping)
         )
         (bind ?l_index (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys ?this)))
-        (bind ?jfirst_N78762 TRUE)
+        (bind ?jfirst_N78840 TRUE)
         (while TRUE do
-            (bind ?jfirst_N78762 FALSE)
+            (bind ?jfirst_N78840 FALSE)
             (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
                 (break)
             )

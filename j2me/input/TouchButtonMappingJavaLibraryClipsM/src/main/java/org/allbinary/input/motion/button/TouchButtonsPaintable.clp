@@ -71,9 +71,9 @@
     )
     (bind ?l_touchButton 0)
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N68955 TRUE)
+    (bind ?jfirst_N68982 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68955 FALSE)
+        (bind ?jfirst_N68982 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -81,7 +81,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_paint_1__hO ?l_touchButton ?l_graphics)
+        (jm_paint_1__hO__xGraphics ?l_touchButton ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -90,9 +90,9 @@
         (return 0)
     )
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N69114 TRUE)
+    (bind ?jfirst_N69141 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69114 FALSE)
+        (bind ?jfirst_N69141 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -100,7 +100,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_paintHint_1__hO ?l_touchButton ?l_graphics)
+        (jm_paintHint_1__hO__xGraphics ?l_touchButton ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )

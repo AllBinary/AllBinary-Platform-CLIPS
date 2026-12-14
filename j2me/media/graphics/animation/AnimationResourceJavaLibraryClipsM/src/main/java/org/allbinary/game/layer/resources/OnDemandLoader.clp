@@ -63,7 +63,7 @@
         (if (<> (jm_isInitialized_0 (OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory ?this)) 0) then
             (return 0)
         )
-        (jm_initAll_2__hOS ?this ?l_imageCache ?l_loadingString)
+        (jm_initAll_2__hOS__xImageCache_String ?this ?l_imageCache ?l_loadingString)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -73,7 +73,7 @@
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
-            (jm_initLevel_4__hOOIS ?this ?l_layerPlacementInterfaceBasicArrayListFactoryInterface ?l_imageCache ?l_level ?l_loadingString)
+            (jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String ?this ?l_layerPlacementInterfaceBasicArrayListFactoryInterface ?l_imageCache ?l_level ?l_loadingString)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -88,9 +88,9 @@
     (bind ?l_portion 120)
     (bind ?l_onDemandResources 0)
     (bind ?l_onDemandIndex (jm_size_0 (OnDemandLoader__uget_onDemandResourcesFactory ?this)))
-    (bind ?jfirst_N70714 TRUE)
+    (bind ?jfirst_N70819 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70714 FALSE)
+        (bind ?jfirst_N70819 FALSE)
         (if (not (>= (bind ?l_onDemandIndex (ji (- ?l_onDemandIndex 1))) 0)) then
             (break)
         )
@@ -131,9 +131,9 @@
     )
     (bind ?l_onDemandResources 0)
     (bind ?l_onDemandIndex (jr_alen ?l_onDemandArray))
-    (bind ?jfirst_N71338 TRUE)
+    (bind ?jfirst_N71443 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71338 FALSE)
+        (bind ?jfirst_N71443 FALSE)
         (if (not (>= (bind ?l_onDemandIndex (ji (- ?l_onDemandIndex 1))) 0)) then
             (break)
         )

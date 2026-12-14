@@ -84,7 +84,7 @@
     (bind ?l_abeClientInformation ?p_abeClientInformation)
     (bind ?l_portion ?p_portion)
     (if (<> (jm_isChangedFeature_1__hU (ChangedGameFeatureListener__s_getInstance_0) (jgetf_INPUT_MAPPING (InputFeatureFactory__s_getInstance_0))) 0) then
-        (jm_init_1__hO (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0)) ?l_abeClientInformation)
+        (jm_init_1__hO__xAbeClientInformationInterface (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0)) ?l_abeClientInformation)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -120,7 +120,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_initKeyMapping_2__hOI ?this ?l_abeClientInformation (jm_getPortion_0 ?this))
+        (jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int ?this ?l_abeClientInformation (jm_getPortion_0 ?this))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

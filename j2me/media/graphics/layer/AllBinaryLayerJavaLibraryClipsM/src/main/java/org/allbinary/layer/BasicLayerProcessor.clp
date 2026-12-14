@@ -66,8 +66,8 @@
 )
 (deffunction BasicLayerProcessor__m_add_1__pO (?this ?p_layerInterface)
     (bind ?l_layerInterface ?p_layerInterface)
-    (if (= (jm_contains_1__hO (BasicLayerProcessor__uget_list ?this) ?l_layerInterface) 0) then
-        (jm_add_1__hO (BasicLayerProcessor__uget_list ?this) ?l_layerInterface)
+    (if (= (jm_contains_1__hO__xAllBinaryLayer (BasicLayerProcessor__uget_list ?this) ?l_layerInterface) 0) then
+        (jm_add_1__hO__xAllBinaryLayer (BasicLayerProcessor__uget_list ?this) ?l_layerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

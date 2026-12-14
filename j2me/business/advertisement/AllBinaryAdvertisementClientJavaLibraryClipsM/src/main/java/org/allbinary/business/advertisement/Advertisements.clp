@@ -58,8 +58,8 @@
 )
 (deffunction Advertisements__m_addPage_1__pO (?this ?p_advertisementProcessorInterface)
     (bind ?l_advertisementProcessorInterface ?p_advertisementProcessorInterface)
-    (if (= (jm_contains_1__hO (Advertisements__uget_pageList ?this) ?l_advertisementProcessorInterface) 0) then
-        (jm_add_1__hO (Advertisements__uget_pageList ?this) ?l_advertisementProcessorInterface)
+    (if (= (jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList ?this) ?l_advertisementProcessorInterface) 0) then
+        (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList ?this) ?l_advertisementProcessorInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -134,8 +134,8 @@
 )
 (deffunction Advertisements__m_addBanner_1__pO (?this ?p_advertisementProcessorInterface)
     (bind ?l_advertisementProcessorInterface ?p_advertisementProcessorInterface)
-    (if (= (jm_contains_1__hO (Advertisements__uget_bannerList ?this) ?l_advertisementProcessorInterface) 0) then
-        (jm_add_1__hO (Advertisements__uget_bannerList ?this) ?l_advertisementProcessorInterface)
+    (if (= (jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList ?this) ?l_advertisementProcessorInterface) 0) then
+        (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList ?this) ?l_advertisementProcessorInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

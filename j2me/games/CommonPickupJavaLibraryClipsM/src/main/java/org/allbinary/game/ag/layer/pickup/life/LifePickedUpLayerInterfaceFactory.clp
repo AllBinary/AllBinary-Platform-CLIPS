@@ -79,7 +79,7 @@
 )
 (deffunction LifePickedUpLayerInterfaceFactory__m_process_1__pO (?this ?p_sourceLayerInterface)
     (bind ?l_sourceLayerInterface ?p_sourceLayerInterface)
-    (jm_visit_1__hO (LifePickedUpLayerInterfaceFactory__uget_pool ?this) ?l_sourceLayerInterface)
+    (jm_visit_1__hO__xAllBinaryLayer (LifePickedUpLayerInterfaceFactory__uget_pool ?this) ?l_sourceLayerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

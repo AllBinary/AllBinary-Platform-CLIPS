@@ -76,7 +76,7 @@
 (deffunction PathCacheFactory__m_add_2__pOO (?this ?p_pathId ?p_list)
     (bind ?l_pathId ?p_pathId)
     (bind ?l_list ?p_list)
-    (jm_put_2__hOO (PathCacheFactory__uget_hashtable ?this) ?l_pathId ?l_list)
+    (jm_put_2__hOO__xInteger_BasicArrayList (PathCacheFactory__uget_hashtable ?this) ?l_pathId ?l_list)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -84,7 +84,7 @@
 )
 (deffunction PathCacheFactory__m_remove_1__pO (?this ?p_pathId)
     (bind ?l_pathId ?p_pathId)
-    (jm_remove_1__hO (PathCacheFactory__uget_hashtable ?this) ?l_pathId)
+    (jm_remove_1__hO__xInteger (PathCacheFactory__uget_hashtable ?this) ?l_pathId)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -105,7 +105,7 @@
 )
 (deffunction PathCacheFactory__m_getOrCreate_1__pO (?this ?p_pathIdInteger)
     (bind ?l_pathIdInteger ?p_pathIdInteger)
-    (bind ?l_listCanBeNull (jm_get_1__hO (PathCacheFactory__uget_hashtable ?this) ?l_pathIdInteger))
+    (bind ?l_listCanBeNull (jm_get_1__hO__xInteger (PathCacheFactory__uget_hashtable ?this) ?l_pathIdInteger))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

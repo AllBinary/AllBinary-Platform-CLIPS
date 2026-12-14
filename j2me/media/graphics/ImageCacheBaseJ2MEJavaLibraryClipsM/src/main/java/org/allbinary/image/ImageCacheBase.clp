@@ -75,12 +75,12 @@
     )
     (ImageCacheBase__initFields ?this)
     (bind ?l_index (ji (- (jr_alen (ImageCacheBase__uget_listOfList ?this)) 1)))
-    (bind ?jfirst_N74824 TRUE)
+    (bind ?jfirst_N74894 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74824) then
+        (if (not ?jfirst_N74894) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N74824 FALSE)
+        (bind ?jfirst_N74894 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -93,12 +93,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (ImageCacheBase__uget_availableListOfList ?this)) 1)))
-    (bind ?jfirst_N74966 TRUE)
+    (bind ?jfirst_N75036 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74966) then
+        (if (not ?jfirst_N75036) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N74966 FALSE)
+        (bind ?jfirst_N75036 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -123,7 +123,7 @@
 )
 (deffunction ImageCacheBase__m_getImage_1__pO (?this ?p_resourceId)
     (bind ?l_resourceId ?p_resourceId)
-    (bind ?l_imageCanBeNull (jm_get_1__hO (ImageCacheBase__uget_hashtable ?this) ?l_resourceId))
+    (bind ?l_imageCanBeNull (jm_get_1__hO__xAny (ImageCacheBase__uget_hashtable ?this) ?l_resourceId))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -135,12 +135,12 @@
 )
 (deffunction ImageCacheBase__m_releaseAll_0 (?this)
     (bind ?l_index (ji (- (jr_alen (ImageCacheBase__uget_listOfList ?this)) 1)))
-    (bind ?jfirst_N75322 TRUE)
+    (bind ?jfirst_N75392 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75322) then
+        (if (not ?jfirst_N75392) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N75322 FALSE)
+        (bind ?jfirst_N75392 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -168,12 +168,12 @@
     (bind ?l_foundIndex -1)
     (bind ?l_size (jr_alen (ImageCacheBase__uget_widths ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N75701 TRUE)
+    (bind ?jfirst_N75771 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75701) then
+        (if (not ?jfirst_N75771) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75701 FALSE)
+        (bind ?jfirst_N75771 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -232,7 +232,7 @@
 (deffunction ImageCacheBase__m_createImageFromInputStream_2__pOO (?this ?p_key ?p_inputStream)
     (bind ?l_key ?p_key)
     (bind ?l_inputStream ?p_inputStream)
-    (return (jm_createImageFromInputStream_2__hOO (ImageCacheBase__uget_imageFactory ?this) ?l_key ?l_inputStream))
+    (return (jm_createImageFromInputStream_2__hOO__xAny_InputStream (ImageCacheBase__uget_imageFactory ?this) ?l_key ?l_inputStream))
     (return 0)
 )
 (deffunction ImageCacheBase__m_toString_0 (?this)
@@ -241,12 +241,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (ImageCacheBase__uget_nextIndex ?this) 1)))
-    (bind ?jfirst_N76842 TRUE)
+    (bind ?jfirst_N76912 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N76842) then
+        (if (not ?jfirst_N76912) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N76842 FALSE)
+        (bind ?jfirst_N76912 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

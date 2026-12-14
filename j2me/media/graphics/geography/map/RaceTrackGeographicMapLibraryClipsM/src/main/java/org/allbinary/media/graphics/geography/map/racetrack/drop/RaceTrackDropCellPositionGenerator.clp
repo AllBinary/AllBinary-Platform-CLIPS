@@ -78,7 +78,7 @@
 )
 (deffunction RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (?this ?p_geographicMapCellPosition)
     (bind ?l_geographicMapCellPosition ?p_geographicMapCellPosition)
-    (bind ?l_raceTrackGeographicMapCellType (jm_getCellTypeAt_1__hO (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap ?this) ?l_geographicMapCellPosition))
+    (bind ?l_raceTrackGeographicMapCellType (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap ?this) ?l_geographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -133,10 +133,10 @@
         )
         (bind ?l_total 0)
         (bind ?l_ahead ?l_index)
-        (while (<> (jm_isDropAllowedAt_1__hO ?this (jm_get_1__hI ?l_trackedList ?l_ahead)) 0) do
+        (while (<> (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition ?this (jm_get_1__hI ?l_trackedList ?l_ahead)) 0) do
             (bind ?l_total (ji (+ ?l_total 1)))
             (if (> ?l_total (RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY ?this)) then
-                (jm_add_1__hO (RaceTrackDropCellPositionGenerator__uget_list ?this) ?l_geographicMapCellPosition)
+                (jm_add_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_list ?this) ?l_geographicMapCellPosition)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -168,7 +168,7 @@
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_drop_2__hOI ?this ?l_allBinaryGameLayerManager ?l_index)
+        (jm_drop_2__hOI__xAllBinaryGameLayerManager_int ?this ?l_allBinaryGameLayerManager ?l_index)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -185,7 +185,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_drop_2__hOI ?this ?l_allBinaryLayerManager ?l_index)
+        (jm_drop_2__hOI__xAllBinaryLayerManager_int ?this ?l_allBinaryLayerManager ?l_index)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

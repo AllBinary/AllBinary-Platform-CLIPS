@@ -150,7 +150,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_svg (if (= ?l_svgValue 0) then ?l_root else (jm_asObject_2__hOS ?this ?l_svgValue (SVGAsJSONSimpleLoader__uget_KEY_SVG ?this))))
+        (bind ?l_svg (if (= ?l_svgValue 0) then ?l_root else (jm_asObject_2__hOS__xAny_String ?this ?l_svgValue (SVGAsJSONSimpleLoader__uget_KEY_SVG ?this))))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -164,12 +164,12 @@
         )
         (bind ?l_size (jr_alen ?l_objectArray))
         (bind ?l_index 0)
-        (bind ?jfirst_N70519 TRUE)
+        (bind ?jfirst_N71140 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70519) then
+            (if (not ?jfirst_N71140) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N70519 FALSE)
+            (bind ?jfirst_N71140 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -205,7 +205,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return (jm_toPoints_1__hO ?this ?l_pointVector))
+        (return (jm_toPoints_1__hO__xBasicArrayList ?this ?l_pointVector))
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_JSONException*)) then
@@ -232,12 +232,12 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N71414 TRUE)
+        (bind ?jfirst_N72035 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71414) then
+            (if (not ?jfirst_N72035) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71414 FALSE)
+            (bind ?jfirst_N72035 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -250,7 +250,7 @@
             (return 0)
         )
     else
-        (jm_addShape_3__hOOO ?this ?l_pointVector ?l_value ?l_shapeType)
+        (jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType ?this ?l_pointVector ?l_value ?l_shapeType)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -261,23 +261,23 @@
     (bind ?l_pointVector ?p_pointVector)
     (bind ?l_value ?p_value)
     (bind ?l_shapeType ?p_shapeType)
-    (bind ?l_shape (jm_asObject_2__hOS ?this ?l_value (jm_getName_0 ?l_shapeType)))
+    (bind ?l_shape (jm_asObject_2__hOS__xAny_String ?this ?l_value (jm_getName_0 ?l_shapeType)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?l_shapeType (jgetf_LINE (SVGAsJSONSimpleLoader__uget_shapeTypeFactory ?this))) then
-        (jm_addLine_2__hOO ?this ?l_pointVector ?l_shape)
+        (jm_addLine_2__hOO__xBasicArrayList_JSONObject ?this ?l_pointVector ?l_shape)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
     else
         (if (= ?l_shapeType (jgetf_CIRCLE (SVGAsJSONSimpleLoader__uget_shapeTypeFactory ?this))) then
-            (jm_addCircle_2__hOO ?this ?l_pointVector ?l_shape)
+            (jm_addCircle_2__hOO__xBasicArrayList_JSONObject ?this ?l_pointVector ?l_shape)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
         else
-            (jm_addRectangle_2__hOO ?this ?l_pointVector ?l_shape)
+            (jm_addRectangle_2__hOO__xBasicArrayList_JSONObject ?this ?l_pointVector ?l_shape)
             (if (<> ?*jexc* 0) then
                 (return 0)
             )
@@ -288,15 +288,15 @@
 (deffunction SVGAsJSONSimpleLoader__m_addLine_2__pOO (?this ?p_pointVector ?p_line)
     (bind ?l_pointVector ?p_pointVector)
     (bind ?l_line ?p_line)
-    (jm_addPoint_3__hOII ?this ?l_pointVector (jm_readInt_2__hOS ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_X1 ?this)) (jm_readInt_2__hOS ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_Y1 ?this)))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector (jm_readInt_2__hOS__xJSONObject_String ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_X1 ?this)) (jm_readInt_2__hOS__xJSONObject_String ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_Y1 ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addPoint_3__hOII ?this ?l_pointVector (jm_readInt_2__hOS ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_X2 ?this)) (jm_readInt_2__hOS ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_Y2 ?this)))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector (jm_readInt_2__hOS__xJSONObject_String ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_X2 ?this)) (jm_readInt_2__hOS__xJSONObject_String ?this ?l_line (SVGAsJSONSimpleLoader__uget_KEY_Y2 ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addSeparator_1__hO ?this ?l_pointVector)
+    (jm_addSeparator_1__hO__xBasicArrayList ?this ?l_pointVector)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -305,25 +305,25 @@
 (deffunction SVGAsJSONSimpleLoader__m_addCircle_2__pOO (?this ?p_pointVector ?p_circle)
     (bind ?l_pointVector ?p_pointVector)
     (bind ?l_circle ?p_circle)
-    (bind ?l_cx (jm_readInt_2__hOS ?this ?l_circle (SVGAsJSONSimpleLoader__uget_KEY_CX ?this)))
+    (bind ?l_cx (jm_readInt_2__hOS__xJSONObject_String ?this ?l_circle (SVGAsJSONSimpleLoader__uget_KEY_CX ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_cy (jm_readInt_2__hOS ?this ?l_circle (SVGAsJSONSimpleLoader__uget_KEY_CY ?this)))
+    (bind ?l_cy (jm_readInt_2__hOS__xJSONObject_String ?this ?l_circle (SVGAsJSONSimpleLoader__uget_KEY_CY ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_radius (jm_readInt_2__hOS ?this ?l_circle (SVGAsJSONSimpleLoader__uget_KEY_R ?this)))
+    (bind ?l_radius (jm_readInt_2__hOS__xJSONObject_String ?this ?l_circle (SVGAsJSONSimpleLoader__uget_KEY_R ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N72506 TRUE)
+    (bind ?jfirst_N73127 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72506) then
+        (if (not ?jfirst_N73127) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72506 FALSE)
+        (bind ?jfirst_N73127 FALSE)
         (if (not (<= ?l_index (SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS ?this))) then
             (break)
         )
@@ -336,7 +336,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_addPoint_3__hOII ?this ?l_pointVector ?l_x ?l_y)
+        (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector ?l_x ?l_y)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -344,7 +344,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addSeparator_1__hO ?this ?l_pointVector)
+    (jm_addSeparator_1__hO__xBasicArrayList ?this ?l_pointVector)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -353,43 +353,43 @@
 (deffunction SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (?this ?p_pointVector ?p_rectangle)
     (bind ?l_pointVector ?p_pointVector)
     (bind ?l_rectangle ?p_rectangle)
-    (bind ?l_x (jm_readInt_3__hOSI ?this ?l_rectangle (SVGAsJSONSimpleLoader__uget_KEY_X ?this) 0))
+    (bind ?l_x (jm_readInt_3__hOSI__xJSONObject_String_int ?this ?l_rectangle (SVGAsJSONSimpleLoader__uget_KEY_X ?this) 0))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_y (jm_readInt_3__hOSI ?this ?l_rectangle (SVGAsJSONSimpleLoader__uget_KEY_Y ?this) 0))
+    (bind ?l_y (jm_readInt_3__hOSI__xJSONObject_String_int ?this ?l_rectangle (SVGAsJSONSimpleLoader__uget_KEY_Y ?this) 0))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_width (jm_readInt_2__hOS ?this ?l_rectangle (jgetf_WIDTH (SVGAsJSONSimpleLoader__uget_graphicsStrings ?this))))
+    (bind ?l_width (jm_readInt_2__hOS__xJSONObject_String ?this ?l_rectangle (jgetf_WIDTH (SVGAsJSONSimpleLoader__uget_graphicsStrings ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_height (jm_readInt_2__hOS ?this ?l_rectangle (jgetf_HEIGHT (SVGAsJSONSimpleLoader__uget_graphicsStrings ?this))))
+    (bind ?l_height (jm_readInt_2__hOS__xJSONObject_String ?this ?l_rectangle (jgetf_HEIGHT (SVGAsJSONSimpleLoader__uget_graphicsStrings ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addPoint_3__hOII ?this ?l_pointVector ?l_x ?l_y)
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addPoint_3__hOII ?this ?l_pointVector (ji (+ ?l_x ?l_width)) ?l_y)
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector (ji (+ ?l_x ?l_width)) ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addPoint_3__hOII ?this ?l_pointVector (ji (+ ?l_x ?l_width)) (ji (+ ?l_y ?l_height)))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector (ji (+ ?l_x ?l_width)) (ji (+ ?l_y ?l_height)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addPoint_3__hOII ?this ?l_pointVector ?l_x (ji (+ ?l_y ?l_height)))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector ?l_x (ji (+ ?l_y ?l_height)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addPoint_3__hOII ?this ?l_pointVector ?l_x ?l_y)
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int ?this ?l_pointVector ?l_x ?l_y)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addSeparator_1__hO ?this ?l_pointVector)
+    (jm_addSeparator_1__hO__xBasicArrayList ?this ?l_pointVector)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -399,7 +399,7 @@
     (bind ?l_pointVector ?p_pointVector)
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
-    (jm_add_1__hA ?l_pointVector (jr_arrayOf (create$ ?l_x ?l_y)))
+    (jm_add_1__hA__xintA ?l_pointVector (jr_arrayOf (create$ ?l_x ?l_y)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -407,7 +407,7 @@
 )
 (deffunction SVGAsJSONSimpleLoader__m_addSeparator_1__pO (?this ?p_pointVector)
     (bind ?l_pointVector ?p_pointVector)
-    (jm_add_1__hA ?l_pointVector (jr_arrayOf (create$ (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ?this) 0) (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ?this) 1))))
+    (jm_add_1__hA__xintA ?l_pointVector (jr_arrayOf (create$ (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ?this) 0) (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ?this) 1))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -426,7 +426,7 @@
             (return 0)
         )
     )
-    (return (jm_toInt_2__hOS ?this ?l_value ?l_key))
+    (return (jm_toInt_2__hOS__xAny_String ?this ?l_value ?l_key))
     (return 0)
 )
 (deffunction SVGAsJSONSimpleLoader__m_readInt_3__pOSI (?this ?p_anyType ?p_key ?p_defaultValue)
@@ -439,7 +439,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (return (jm_toInt_2__hOS ?this ?l_value ?l_key))
+            (return (jm_toInt_2__hOS__xAny_String ?this ?l_value ?l_key))
         )
         (break)
     )
@@ -464,7 +464,7 @@
         (return (ji (Math__s_round_1 (jm_doubleValue_0 ?l_value))))
     )
     (if (jisa (jclass ?l_value) ?*jcid_String*) then
-        (return (ji (Math__s_round_1 (Double__s_parseDouble_1__hO ?l_value))))
+        (return (ji (Math__s_round_1 (Double__s_parseDouble_1__hO__xString ?l_value))))
     )
     (jthrow (IllegalArgumentException__new_1 (jr_concat (SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX ?this) ?l_key)))
     (if (<> ?*jexc* 0) then
@@ -494,12 +494,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N75136 TRUE)
+    (bind ?jfirst_N75757 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75136) then
+        (if (not ?jfirst_N75757) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75136 FALSE)
+        (bind ?jfirst_N75757 FALSE)
         (if (not (< ?l_index (jm_size_0 ?l_pointVector))) then
             (break)
         )
@@ -532,12 +532,12 @@
     )
     (bind ?l_size (jr_alen ?l_points))
     (bind ?l_index 0)
-    (bind ?jfirst_N75695 TRUE)
+    (bind ?jfirst_N76316 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75695) then
+        (if (not ?jfirst_N76316) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75695 FALSE)
+        (bind ?jfirst_N76316 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -546,12 +546,12 @@
             (break)
         )
         (bind ?l_index2 0)
-        (bind ?jfirst_N75761 TRUE)
+        (bind ?jfirst_N76382 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N75761) then
+            (if (not ?jfirst_N76382) then
                 (bind ?l_index2 (ji (+ ?l_index2 1)))
             )
-            (bind ?jfirst_N75761 FALSE)
+            (bind ?jfirst_N76382 FALSE)
             (if (not (< ?l_index2 ?l_size2)) then
                 (break)
             )

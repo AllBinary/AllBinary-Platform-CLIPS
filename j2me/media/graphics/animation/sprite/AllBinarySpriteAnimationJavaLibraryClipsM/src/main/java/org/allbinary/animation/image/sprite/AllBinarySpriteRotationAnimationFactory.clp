@@ -53,7 +53,7 @@
     (AllBinarySpriteRotationAnimationFactory__clinit)
     (bind ?l_image ?p_image)
     (bind ?l_animationBehaviorFactory ?p_animationBehaviorFactory)
-    (return (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO ?l_image 0 0 ?l_animationBehaviorFactory))
+    (return (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory ?l_image 0 0 ?l_animationBehaviorFactory))
     (return 0)
 )
 (deffunction AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO (?p_image ?p_dx ?p_dy ?p_animationBehaviorFactory)

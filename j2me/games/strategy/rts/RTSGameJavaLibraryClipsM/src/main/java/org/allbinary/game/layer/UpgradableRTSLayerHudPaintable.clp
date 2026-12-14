@@ -75,7 +75,7 @@
 )
 (deffunction UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (SelectionHudPaintable__m_updateMeasurement_1__hO ?this ?l_graphics)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -87,7 +87,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (UpgradableRTSLayerHudPaintable__uset_charWidth ?this (MyFontProcessor__s_defaultCharWidth_1__hO ?l_font))
+    (UpgradableRTSLayerHudPaintable__uset_charWidth ?this (MyFontProcessor__s_defaultCharWidth_1__hO__xFont ?l_font))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -127,7 +127,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_update_1__hO (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ?this) ?l_rtsLayer)
+    (jm_update_1__hO__xRTSLayer (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ?this) ?l_rtsLayer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -171,11 +171,11 @@
 )
 (deffunction UpgradableRTSLayerHudPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (SelectionHudPaintable__m_paint_1__hO ?this ?l_graphics)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_1__hO (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

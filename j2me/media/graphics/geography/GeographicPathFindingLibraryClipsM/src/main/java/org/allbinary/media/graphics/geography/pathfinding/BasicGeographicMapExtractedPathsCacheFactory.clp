@@ -61,7 +61,7 @@
             (if (not (>= ?l_index (BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths ?this))) then
                 (break)
             )
-            (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list ?this) (BasicArrayListS__new_1 ?l_maxPaths))
+            (jm_add_1__hO__xBasicArrayListS (BasicGeographicMapExtractedPathsCacheFactory__uget_list ?this) (BasicArrayListS__new_1 ?l_maxPaths))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -94,7 +94,7 @@
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_release_1__hO (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (jm_get_1__hI ?l_list ?l_index))
+        (jm_release_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (jm_get_1__hI ?l_list ?l_index))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -106,7 +106,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list ?this) ?l_list)
+    (jm_add_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathsCacheFactory__uget_list ?this) ?l_list)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- Clips: AndroidUtil of J2MEForJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: AndroidUtil of J2MEForJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryClips</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: Features of GameConfigurationJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: Features of GameConfigurationJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryClips</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: HardwareFactory of NoHardwareJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: HardwareFactory of NoHardwareJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryClips</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: LogFormatUtil of LogJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: LogFormatUtil of LogJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryClips</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: Memory of ApplicationStatisticsJ2MELibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: Memory of ApplicationStatisticsJ2MELibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryClips</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryClips</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: OperatingSystemFactory of NoSystemJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: OperatingSystemFactory of NoSystemJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryClips</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: ThreadObjectUtil of ThreadJ2MELibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: ThreadObjectUtil of ThreadJ2MELibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryClips</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: ABCustomGaugeItem of NullCustomUIPreJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: ABCustomGaugeItem of NullCustomUIPreJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryClips</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: ImageCache of ImageCacheJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: ImageCache of ImageCacheJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryClips</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryClips</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: MIDPUtil of J2MEOnlyJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: MIDPUtil of J2MEOnlyJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryClips</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: MultiPlayerGameFeatureFactory of TempJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: MultiPlayerGameFeatureFactory of TempJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryClips</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: TouchJ2ME of TouchJ2MENoneJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: TouchJ2ME of TouchJ2MENoneJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryClips</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: GDResources of GameResourceNoneJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: GDResources of GameResourceNoneJavaLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryClips</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Clips: ResourceUtil of PCResourceLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the Clips check of a module requires every file of its dependencies) -->
+        <!-- CLIPS: ResourceUtil of PCResourceLibraryClips is used by a dependency (an optional dependency of a dependency is not transitive, and the CLIPS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryClips</artifactId>

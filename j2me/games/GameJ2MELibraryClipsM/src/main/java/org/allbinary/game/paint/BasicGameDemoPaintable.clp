@@ -83,7 +83,7 @@
 )
 (deffunction BasicGameDemoPaintable__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (jm_getCurrentStatePaintable_0 ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (jm_getCurrentStatePaintable_0 ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

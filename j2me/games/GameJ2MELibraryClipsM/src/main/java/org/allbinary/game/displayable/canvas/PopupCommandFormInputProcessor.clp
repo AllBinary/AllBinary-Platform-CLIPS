@@ -56,7 +56,7 @@
 )
 (deffunction PopupCommandFormInputProcessor__m_processMotionInput_1__pO (?this ?p_motionGestureEvent)
     (bind ?l_motionGestureEvent ?p_motionGestureEvent)
-    (CommandFormInputProcessor__m_processMotionInput_1__hO ?this ?l_motionGestureEvent)
+    (CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent ?this ?l_motionGestureEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

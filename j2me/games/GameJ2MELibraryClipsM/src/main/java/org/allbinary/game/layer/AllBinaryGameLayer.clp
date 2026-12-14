@@ -139,7 +139,7 @@
 )
 (deffunction AllBinaryGameLayer__m_paintFirst_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (AllBinaryGameLayer__uget_paintable ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameLayer__uget_paintable ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -45,10 +45,10 @@
 )
 (deffunction ComparableObject__m_compareTo_1__pO (?this ?p_anyType)
     (bind ?l_anyType ?p_anyType)
-    (if (< (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?l_anyType)) then
+    (if (< (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this) (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) ?l_anyType)) then
         (return -1)
     else
-        (if (> (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?l_anyType)) then
+        (if (> (jm_hashCode_1__hO (TsUtil__s_getInstance_0) ?this) (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) ?l_anyType)) then
             (return 1)
         )
     )

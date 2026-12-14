@@ -67,7 +67,7 @@
 )
 (deffunction MultiSelectPaintable__m_updateMeasurement_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (SelectionHudPaintable__m_updateMeasurement_1__hO ?this ?l_graphics)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -100,12 +100,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-    (bind ?jfirst_N77804 TRUE)
+    (bind ?jfirst_N77819 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77804) then
+        (if (not ?jfirst_N77819) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N77804 FALSE)
+        (bind ?jfirst_N77819 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -132,12 +132,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jm_size_0 (MultiSelectPaintable__uget_rootNameList ?this)) 1)))
-    (bind ?jfirst_N78161 TRUE)
+    (bind ?jfirst_N78176 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N78161) then
+        (if (not ?jfirst_N78176) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N78161 FALSE)
+        (bind ?jfirst_N78176 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

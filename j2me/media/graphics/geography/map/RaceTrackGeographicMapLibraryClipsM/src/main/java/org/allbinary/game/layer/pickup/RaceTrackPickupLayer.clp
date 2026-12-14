@@ -66,11 +66,11 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setTiledLayer_1__hO ?l_viewPosition ?l_tiledLayer)
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer ?l_viewPosition ?l_tiledLayer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addListener_1__hO (RaceTrackPickupLayer__uget_viewPositionEventHandler ?this) ?this)
+    (jm_addListener_1__hO__xAllBinaryLayer (RaceTrackPickupLayer__uget_viewPositionEventHandler ?this) ?this)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

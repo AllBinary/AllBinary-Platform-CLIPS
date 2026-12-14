@@ -59,7 +59,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_size (jm_getSize_1__hO ?l_vectorUtil ?l_vector))
+    (bind ?l_size (jm_getSize_1__hO__xAny ?l_vectorUtil ?l_vector))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -82,21 +82,21 @@
     )
     (bind ?l_command 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N73682 TRUE)
+    (bind ?jfirst_N73899 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73682) then
+        (if (not ?jfirst_N73899) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73682 FALSE)
+        (bind ?jfirst_N73899 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (bind ?l_command (jm_elementAt_2__hOI ?l_vectorUtil ?l_vector ?l_index))
+        (bind ?l_command (jm_elementAt_2__hOI__xAny_int ?l_vectorUtil ?l_vector ?l_index))
         (if (<> ?*jexc* 0) then
             (break)
         )
         (if (< (jm_getPriority_0 ?l_command) ?l_priorityLimit) then
-            (bind ?l_aBoolean (jm_visit_1__hO (CommandTextItemArrayFactory__uget_visitorInterface ?this) ?l_command))
+            (bind ?l_aBoolean (jm_visit_1__hO__xCommand (CommandTextItemArrayFactory__uget_visitorInterface ?this) ?l_command))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -105,7 +105,7 @@
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (jm_add_1__hO (CommandTextItemArrayFactory__uget_list ?this) ?l_textItem)
+                (jm_add_1__hO__xCommandTextItem (CommandTextItemArrayFactory__uget_list ?this) ?l_textItem)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -121,12 +121,12 @@
     )
     (bind ?l_size2 (jr_alen ?l_textItemArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N74217 TRUE)
+    (bind ?jfirst_N74434 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74217) then
+        (if (not ?jfirst_N74434) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74217 FALSE)
+        (bind ?jfirst_N74434 FALSE)
         (if (not (< ?l_index ?l_size2)) then
             (break)
         )

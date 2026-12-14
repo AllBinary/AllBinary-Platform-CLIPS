@@ -54,7 +54,7 @@
 (deffunction TerrainEventHandler__s_getInstance_1__pO (?p_anyType)
     (TerrainEventHandler__clinit)
     (bind ?l_anyType ?p_anyType)
-    (bind ?l_eventHandlerCanBeNull (jm_get_1__hO (TerrainEventHandler__sget_hashtable) ?l_anyType))
+    (bind ?l_eventHandlerCanBeNull (jm_get_1__hO__xAny (TerrainEventHandler__sget_hashtable) ?l_anyType))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -63,7 +63,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_put_2__hOO (TerrainEventHandler__sget_hashtable) ?l_anyType ?l_eventHandlerCanBeNull)
+        (jm_put_2__hOO__xAny_Any (TerrainEventHandler__sget_hashtable) ?l_anyType ?l_eventHandlerCanBeNull)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -90,8 +90,8 @@
 )
 (deffunction TerrainEventHandler__m_addListener_1__pO (?this ?p_terrainEventListener)
     (bind ?l_terrainEventListener ?p_terrainEventListener)
-    (if (= (jm_contains_1__hO (TerrainEventHandler__uget_list ?this) ?l_terrainEventListener) 0) then
-        (jm_add_1__hO (TerrainEventHandler__uget_list ?this) ?l_terrainEventListener)
+    (if (= (jm_contains_1__hO__xTerrainEventListener (TerrainEventHandler__uget_list ?this) ?l_terrainEventListener) 0) then
+        (jm_add_1__hO__xTerrainEventListener (TerrainEventHandler__uget_list ?this) ?l_terrainEventListener)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -111,11 +111,11 @@
 )
 (deffunction TerrainEventHandler__m_removeListener_1__pO (?this ?p_eventListenerInterface)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
-    (jm_remove_1__hO (TerrainEventHandler__uget_list ?this) ?l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (TerrainEventHandler__uget_list ?this) ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_removeListener_1__hO ?this ?l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ?this ?l_eventListenerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -124,9 +124,9 @@
 (deffunction TerrainEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (TerrainEventHandler__uget_list ?this)))
-    (bind ?jfirst_N69420 TRUE)
+    (bind ?jfirst_N69463 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69420 FALSE)
+        (bind ?jfirst_N69463 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -135,7 +135,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_onTerrainEvent_1__hO ?l_terrainEventListener ?l_eventObject)
+            (jm_onTerrainEvent_1__hO__xTerrainEvent ?l_terrainEventListener ?l_eventObject)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -156,7 +156,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (BasicEventHandler__m_fireEvent_1__hO ?this ?l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ?this ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -166,7 +166,7 @@
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_eventListenerInterface ?p_eventListenerInterface)
     (bind ?l_terrainEventListenerInterface ?l_eventListenerInterface)
-    (jm_onTerrainEvent_1__hO ?l_terrainEventListenerInterface ?l_eventObject)
+    (jm_onTerrainEvent_1__hO__xTerrainEvent ?l_terrainEventListenerInterface ?l_eventObject)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -78,12 +78,12 @@
     (bind ?l_gl ?p_gl)
     (OpenGLImageCache__uset_gl ?this ?l_gl)
     (bind ?l_index (ji (- (jm_size_0 (OpenGLImageCache__uget_list ?this)) 1)))
-    (bind ?jfirst_N77471 TRUE)
+    (bind ?jfirst_N77576 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77471) then
+        (if (not ?jfirst_N77576) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N77471 FALSE)
+        (bind ?jfirst_N77576 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -92,7 +92,7 @@
             (break)
         )
         (if (<> ?l_openGLESImage (OpenGLESImage__sget_NULL_OPENGL_IMAGE)) then
-            (jm_set_1__hO ?l_openGLESImage ?l_gl)
+            (jm_set_1__hO__xGL10 ?l_openGLESImage ?l_gl)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -120,12 +120,12 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_image (jm_encapsulate_1__hO (OpenGLImageCache__uget_preResourceImageUtil ?this) ?l_image2))
+    (bind ?l_image (jm_encapsulate_1__hO__xImage (OpenGLImageCache__uget_preResourceImageUtil ?this) ?l_image2))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (<> ?l_image (NullImage__sget_NULL_IMAGE)) then
-        (jm_add_1__hO (OpenGLImageCache__uget_list ?this) ?l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list ?this) ?l_image)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -136,16 +136,16 @@
 (deffunction OpenGLImageCache__m_createImageFromInputStream_2__pOO (?this ?p_key ?p_inputStream)
     (bind ?l_key ?p_key)
     (bind ?l_inputStream ?p_inputStream)
-    (bind ?l_cachedImage (jm_getWithKey_1__hO (OpenGLImageCache__uget_imageCache ?this) ?l_key))
+    (bind ?l_cachedImage (jm_getWithKey_1__hO__xAny (OpenGLImageCache__uget_imageCache ?this) ?l_key))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_image (jm_encapsulate_1__hO (OpenGLImageCache__uget_preResourceImageUtil ?this) ?l_cachedImage))
+    (bind ?l_image (jm_encapsulate_1__hO__xImage (OpenGLImageCache__uget_preResourceImageUtil ?this) ?l_cachedImage))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (<> ?l_image (NullImage__sget_NULL_IMAGE)) then
-        (jm_add_1__hO (OpenGLImageCache__uget_list ?this) ?l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list ?this) ?l_image)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -160,17 +160,17 @@
 (deffunction OpenGLImageCache__m_init_1__pO (?this ?p_image)
     (bind ?l_image ?p_image)
     (while TRUE do
-        (if (<> (jm_contains_1__hO (OpenGLImageCache__uget_list ?this) ?l_image) 0) then
+        (if (<> (jm_contains_1__hO__xImage (OpenGLImageCache__uget_list ?this) ?l_image) 0) then
             (jthrow (RuntimeException__new_0))
             (if (<> ?*jexc* 0) then
                 (break)
             )
         )
-        (jm_add_1__hO (OpenGLImageCache__uget_list ?this) ?l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list ?this) ?l_image)
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_add_1__hO (OpenGLImageCache__uget_renderer ?this) ?l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_renderer ?this) ?l_image)
         (if (<> ?*jexc* 0) then
             (break)
         )

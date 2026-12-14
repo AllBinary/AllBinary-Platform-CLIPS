@@ -63,12 +63,12 @@
 )
 (deffunction LayerManager__m_contains_1__pO (?this ?p_layerInterface)
     (bind ?l_layerInterface ?p_layerInterface)
-    (return (jm_contains_1__hO (LayerManager__uget_list ?this) ?l_layerInterface))
+    (return (jm_contains_1__hO__xAllBinaryLayer (LayerManager__uget_list ?this) ?l_layerInterface))
     (return 0)
 )
 (deffunction LayerManager__m_update_1__pO (?this ?p_layerInterface)
     (bind ?l_layerInterface ?p_layerInterface)
-    (bind ?l_had (jm_remove_1__hO (LayerManager__uget_list ?this) ?l_layerInterface))
+    (bind ?l_had (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_list ?this) ?l_layerInterface))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -79,12 +79,12 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N71513 TRUE)
+        (bind ?jfirst_N71528 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71513) then
+            (if (not ?jfirst_N71528) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71513 FALSE)
+            (bind ?jfirst_N71528 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -93,7 +93,7 @@
                 (break)
             )
             (if (> (jm_getZP_0 ?l_layerInterface) (jm_getZP_0 ?l_nextLayerInterface)) then
-                (jm_addAt_2__hIO (LayerManager__uget_list ?this) ?l_index ?l_layerInterface)
+                (jm_addAt_2__hIO__xint_AllBinaryLayer (LayerManager__uget_list ?this) ?l_index ?l_layerInterface)
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
@@ -103,7 +103,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_add_1__hO (LayerManager__uget_list ?this) ?l_layerInterface)
+        (jm_add_1__hO__xAllBinaryLayer (LayerManager__uget_list ?this) ?l_layerInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -118,12 +118,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71915 TRUE)
+    (bind ?jfirst_N71930 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71915) then
+        (if (not ?jfirst_N71930) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71915 FALSE)
+        (bind ?jfirst_N71930 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -132,7 +132,7 @@
             (break)
         )
         (if (> (jm_getZP_0 ?l_layerInterface) (jm_getZP_0 ?l_nextLayerInterface)) then
-            (jm_appendAt_2__hOI ?this ?l_layerInterface ?l_index)
+            (jm_appendAt_2__hOI__xAllBinaryLayer_int ?this ?l_layerInterface ?l_index)
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -142,7 +142,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hO ?this ?l_layerInterface)
+    (jm_append_1__hO__xAllBinaryLayer ?this ?l_layerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -150,11 +150,11 @@
 )
 (deffunction LayerManager__m_append_1__pO (?this ?p_layerInterface)
     (bind ?l_layerInterface ?p_layerInterface)
-    (jm_append_1__hO (LayerManager__uget_layerManagerLogging ?this) ?l_layerInterface)
+    (jm_append_1__hO__xAllBinaryLayer (LayerManager__uget_layerManagerLogging ?this) ?l_layerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_add_1__hO (LayerManager__uget_list ?this) ?l_layerInterface)
+    (jm_add_1__hO__xAllBinaryLayer (LayerManager__uget_list ?this) ?l_layerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -163,11 +163,11 @@
 (deffunction LayerManager__m_appendAt_2__pOI (?this ?p_layerInterface ?p_index)
     (bind ?l_layerInterface ?p_layerInterface)
     (bind ?l_index ?p_index)
-    (jm_appendAt_2__hOI (LayerManager__uget_layerManagerLogging ?this) ?l_layerInterface ?l_index)
+    (jm_appendAt_2__hOI__xAllBinaryLayer_int (LayerManager__uget_layerManagerLogging ?this) ?l_layerInterface ?l_index)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_addAt_2__hIO (LayerManager__uget_list ?this) ?l_index ?l_layerInterface)
+    (jm_addAt_2__hIO__xint_AllBinaryLayer (LayerManager__uget_list ?this) ?l_index ?l_layerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -175,11 +175,11 @@
 )
 (deffunction LayerManager__m_remove_1__pO (?this ?p_layerInterface)
     (bind ?l_layerInterface ?p_layerInterface)
-    (jm_remove_1__hO (LayerManager__uget_layerManagerLogging ?this) ?l_layerInterface)
+    (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_layerManagerLogging ?this) ?l_layerInterface)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_result (jm_remove_1__hO (LayerManager__uget_list ?this) ?l_layerInterface))
+    (bind ?l_result (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_list ?this) ?l_layerInterface))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -223,9 +223,9 @@
     (bind ?l_y ?p_y)
     (bind ?l_comp 0)
     (bind ?l_index (jm_size_0 (LayerManager__uget_list ?this)))
-    (bind ?jfirst_N73086 TRUE)
+    (bind ?jfirst_N73101 TRUE)
     (while TRUE do
-        (bind ?jfirst_N73086 FALSE)
+        (bind ?jfirst_N73101 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -234,7 +234,7 @@
             (break)
         )
         (if (and (<> ?l_comp 0) (<> (jm_isVisible_0 ?l_comp) 0)) then
-            (jm_paint_1__hO ?l_comp ?l_g)
+            (jm_paint_1__hO__xGraphics ?l_comp ?l_g)
             (if (<> ?*jexc* 0) then
                 (break)
             )

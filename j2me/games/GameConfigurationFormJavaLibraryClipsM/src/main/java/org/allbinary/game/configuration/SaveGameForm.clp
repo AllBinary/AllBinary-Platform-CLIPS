@@ -83,7 +83,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_initCommands_1__hO ?this ?l_commandListener)
+    (jm_initCommands_1__hO__xCommandListener ?this ?l_commandListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -116,7 +116,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setCommandListener_1__hO ?this ?l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener ?this ?l_cmdListener)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

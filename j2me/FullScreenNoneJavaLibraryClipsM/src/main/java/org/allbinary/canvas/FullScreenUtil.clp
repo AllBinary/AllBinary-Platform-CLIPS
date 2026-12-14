@@ -63,7 +63,7 @@
     (bind ?l_fullScreenInterface ?p_fullScreenInterface)
     (bind ?l_commandListener ?p_commandListener)
     (if (<> ?l_commandListener 0) then
-        (jm_init_1__hO ?this ?l_fullScreenInterface)
+        (jm_init_1__hO__xCanvas ?this ?l_fullScreenInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

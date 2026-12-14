@@ -99,7 +99,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO ?l_stringUtil ?l_input))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xInput ?l_stringUtil ?l_input))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -107,7 +107,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO ?l_stringUtil ?l_mappedToInput))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xInput ?l_stringUtil ?l_mappedToInput))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -115,16 +115,16 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_list (jm_getMappedInput_1__hO ?this ?l_input))
+    (bind ?l_list (jm_getMappedInput_1__hO__xInput ?this ?l_input))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (<> (jm_contains_1__hO ?l_list ?l_mappedToInput) 0) then
-        (jm_remove_1__hO ?l_list ?l_mappedToInput)
+    (if (<> (jm_contains_1__hO__xInput ?l_list ?l_mappedToInput) 0) then
+        (jm_remove_1__hO__xInput ?l_list ?l_mappedToInput)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_remove_1__hO (InputMapping__uget_mappedList ?this) ?l_mappedToInput)
+        (jm_remove_1__hO__xInput (InputMapping__uget_mappedList ?this) ?l_mappedToInput)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -136,7 +136,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO ?l_stringUtil ?l_input))
+        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xInput ?l_stringUtil ?l_input))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -144,7 +144,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO ?l_stringUtil ?l_mappedToInput))
+        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xInput ?l_stringUtil ?l_mappedToInput))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -161,7 +161,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO ?l_stringUtil ?l_input))
+        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xInput ?l_stringUtil ?l_input))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -169,7 +169,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO ?l_stringUtil ?l_mappedToInput))
+        (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xInput ?l_stringUtil ?l_mappedToInput))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -191,16 +191,16 @@
 (deffunction InputMapping__m_add_2__pOO (?this ?p_input ?p_mappedToInput)
     (bind ?l_input ?p_input)
     (bind ?l_mappedToInput ?p_mappedToInput)
-    (bind ?l_list (jm_getMappedInput_1__hO ?this ?l_input))
+    (bind ?l_list (jm_getMappedInput_1__hO__xInput ?this ?l_input))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (= (jm_contains_1__hO ?l_list ?l_mappedToInput) 0) then
-        (jm_add_1__hO ?l_list ?l_mappedToInput)
+    (if (= (jm_contains_1__hO__xInput ?l_list ?l_mappedToInput) 0) then
+        (jm_add_1__hO__xInput ?l_list ?l_mappedToInput)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_add_1__hO (InputMapping__uget_mappedList ?this) ?l_mappedToInput)
+        (jm_add_1__hO__xInput (InputMapping__uget_mappedList ?this) ?l_mappedToInput)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -209,12 +209,12 @@
 )
 (deffunction InputMapping__m_isMapped_1__pO (?this ?p_input)
     (bind ?l_input ?p_input)
-    (return (jm_contains_1__hO (InputMapping__uget_mappedList ?this) ?l_input))
+    (return (jm_contains_1__hO__xInput (InputMapping__uget_mappedList ?this) ?l_input))
     (return 0)
 )
 (deffunction InputMapping__m_getMappedInput_1__pO (?this ?p_id)
     (bind ?l_id ?p_id)
-    (bind ?l_mappingInputCanBeNullList (jm_get_1__hO (InputMapping__uget_hashtable ?this) ?l_id))
+    (bind ?l_mappingInputCanBeNullList (jm_get_1__hO__xInput (InputMapping__uget_hashtable ?this) ?l_id))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -223,7 +223,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_put_2__hOO (InputMapping__uget_hashtable ?this) ?l_id ?l_list)
+        (jm_put_2__hOO__xInput_BasicArrayList (InputMapping__uget_hashtable ?this) ?l_id ?l_list)
         (if (<> ?*jexc* 0) then
             (return 0)
         )

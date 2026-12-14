@@ -100,7 +100,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_index (jm_indexOf_1__hO (MiniMapLayer__uget_list ?this) ?l_colorCompositeInterface))
+    (bind ?l_index (jm_indexOf_1__hO__xColorCompositeInterface (MiniMapLayer__uget_list ?this) ?l_colorCompositeInterface))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -133,12 +133,12 @@
     )
     (bind ?l_nextColorCompositeInterface 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N73839 TRUE)
+    (bind ?jfirst_N73866 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73839) then
+        (if (not ?jfirst_N73866) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73839 FALSE)
+        (bind ?jfirst_N73866 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -163,7 +163,7 @@
         (return 0)
     )
     (if (= ?l_layerIndex -1) then
-        (jm_add_1__hO (MiniMapLayer__uget_list ?this) ?l_colorCompositeInterface)
+        (jm_add_1__hO__xColorCompositeInterface (MiniMapLayer__uget_list ?this) ?l_colorCompositeInterface)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -171,11 +171,11 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_add_1__hO (MiniMapLayer__uget_basicColorList ?this) ?l_basicColor)
+        (jm_add_1__hO__xBasicColor (MiniMapLayer__uget_basicColorList ?this) ?l_basicColor)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_add_1__hO (MiniMapLayer__uget_positionList ?this) ?l_point)
+        (jm_add_1__hO__xGPoint (MiniMapLayer__uget_positionList ?this) ?l_point)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -184,7 +184,7 @@
             (return 0)
         )
     else
-        (jm_set_2__hIO (MiniMapLayer__uget_positionList ?this) ?l_layerIndex ?l_point)
+        (jm_set_2__hIO__xint_GPoint (MiniMapLayer__uget_positionList ?this) ?l_layerIndex ?l_point)
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -202,9 +202,9 @@
     (bind ?l_point 0)
     (bind ?l_basicColor 0)
     (bind ?l_index ?l_length)
-    (bind ?jfirst_N74695 TRUE)
+    (bind ?jfirst_N74722 TRUE)
     (while TRUE do
-        (bind ?jfirst_N74695 FALSE)
+        (bind ?jfirst_N74722 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -220,7 +220,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_setBasicColorP_1__hO (MiniMapLayer__uget_animationInterface ?this) ?l_basicColor)
+        (jm_setBasicColorP_1__hO__xBasicColor (MiniMapLayer__uget_animationInterface ?this) ?l_basicColor)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -236,11 +236,11 @@
 )
 (deffunction MiniMapLayer__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
-    (jm_paint_1__hO (MiniMapLayer__uget_allBinaryTiledLayer ?this) ?l_graphics)
+    (jm_paint_1__hO__xGraphics (MiniMapLayer__uget_allBinaryTiledLayer ?this) ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paintDots_1__hO ?this ?l_graphics)
+    (jm_paintDots_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

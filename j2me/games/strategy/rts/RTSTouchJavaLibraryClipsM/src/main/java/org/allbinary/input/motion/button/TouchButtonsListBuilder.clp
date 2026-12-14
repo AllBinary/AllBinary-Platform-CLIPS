@@ -81,7 +81,7 @@
 )
 (deffunction TouchButtonsListBuilder__m_add_1__pO (?this ?p_baseTouchInput)
     (bind ?l_baseTouchInput ?p_baseTouchInput)
-    (jm_add_1__hO (TouchButtonsListBuilder__uget_baseTouchInputList ?this) ?l_baseTouchInput)
+    (jm_add_1__hO__xBaseTouchInput (TouchButtonsListBuilder__uget_baseTouchInputList ?this) ?l_baseTouchInput)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

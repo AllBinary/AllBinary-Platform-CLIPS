@@ -107,9 +107,9 @@
     (bind ?l_size (jr_alen ?l_partInterfaceArray))
     (bind ?l_partInterface 0)
     (bind ?l_index ?l_size)
-    (bind ?jfirst_N80758 TRUE)
+    (bind ?jfirst_N80816 TRUE)
     (while TRUE do
-        (bind ?jfirst_N80758 FALSE)
+        (bind ?jfirst_N80816 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -144,9 +144,9 @@
     (bind ?l_size (jr_alen ?l_partInterfaceArray))
     (bind ?l_partInterface 0)
     (bind ?l_index ?l_size)
-    (bind ?jfirst_N81212 TRUE)
+    (bind ?jfirst_N81270 TRUE)
     (while TRUE do
-        (bind ?jfirst_N81212 FALSE)
+        (bind ?jfirst_N81270 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -197,12 +197,12 @@
     (bind ?l_partInterface 0)
     (bind ?l_weaponProperties 0)
     (bind ?l_index (ji (- ?l_size 1)))
-    (bind ?jfirst_N82102 TRUE)
+    (bind ?jfirst_N82160 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N82102) then
+        (if (not ?jfirst_N82160) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N82102 FALSE)
+        (bind ?jfirst_N82160 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -214,7 +214,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_total (ji (+ ?l_total (jm_getWeaponPropertiesCost_1__hO ?this ?l_weaponProperties))))
+        (bind ?l_total (ji (+ ?l_total (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ?this ?l_weaponProperties))))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -238,12 +238,12 @@
     (bind ?l_downgradeWeaponCost 0)
     (bind ?l_currentWeaponCost 0)
     (bind ?l_index (ji (- ?l_size 1)))
-    (bind ?jfirst_N82592 TRUE)
+    (bind ?jfirst_N82650 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N82592) then
+        (if (not ?jfirst_N82650) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N82592 FALSE)
+        (bind ?jfirst_N82650 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -255,11 +255,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_downgradeWeaponCost (jm_getWeaponPropertiesCost_1__hO ?this (jm_createWeaponProperties_3__hOII ?this ?l_weaponProperties (ji (- (jm_getLevel_0 ?l_rtsLayer) 1)) (jm_getLevel_0 ?l_rtsLayer))))
+        (bind ?l_downgradeWeaponCost (jm_getWeaponPropertiesCost_1__hO ?this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int ?this ?l_weaponProperties (ji (- (jm_getLevel_0 ?l_rtsLayer) 1)) (jm_getLevel_0 ?l_rtsLayer))))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_currentWeaponCost (jm_getWeaponPropertiesCost_1__hO ?this ?l_weaponProperties))
+        (bind ?l_currentWeaponCost (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ?this ?l_weaponProperties))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -289,12 +289,12 @@
     (bind ?l_upgradedWeaponCost 0)
     (bind ?l_currentWeaponCost 0)
     (bind ?l_index (ji (- ?l_size 1)))
-    (bind ?jfirst_N83355 TRUE)
+    (bind ?jfirst_N83413 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83355) then
+        (if (not ?jfirst_N83413) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N83355 FALSE)
+        (bind ?jfirst_N83413 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -306,11 +306,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_upgradedWeaponCost (jm_getWeaponPropertiesCost_1__hO ?this (jm_createWeaponProperties_3__hOII ?this ?l_weaponProperties (ji (+ (jm_getLevel_0 ?l_rtsLayer) 1)) (jm_getLevel_0 ?l_rtsLayer))))
+        (bind ?l_upgradedWeaponCost (jm_getWeaponPropertiesCost_1__hO ?this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int ?this ?l_weaponProperties (ji (+ (jm_getLevel_0 ?l_rtsLayer) 1)) (jm_getLevel_0 ?l_rtsLayer))))
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_currentWeaponCost (jm_getWeaponPropertiesCost_1__hO ?this ?l_weaponProperties))
+        (bind ?l_currentWeaponCost (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ?this ?l_weaponProperties))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -330,12 +330,12 @@
     (bind ?l_list ?p_list)
     (bind ?l_rtsLayer 0)
     (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-    (bind ?jfirst_N83874 TRUE)
+    (bind ?jfirst_N83932 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83874) then
+        (if (not ?jfirst_N83932) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N83874 FALSE)
+        (bind ?jfirst_N83932 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -367,7 +367,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setGeographicMapInterface_1__hA ?l_layerManager (jr_arrayOf (create$ ?l_baseRaceTrackGeographicMap)))
+    (jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA ?l_layerManager (jr_arrayOf (create$ ?l_baseRaceTrackGeographicMap)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

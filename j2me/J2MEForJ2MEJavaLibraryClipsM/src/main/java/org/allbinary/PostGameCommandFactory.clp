@@ -61,7 +61,7 @@
 )
 (deffunction PostGameCommandFactory__m_addCommands_1__pO (?this ?p_canvas)
     (bind ?l_canvas ?p_canvas)
-    (jm_addCommands_1__hO (MultiPlayerGameFeatureFactory__s_getInstance_0) ?l_canvas)
+    (jm_addCommands_1__hO__xMyCanvas (MultiPlayerGameFeatureFactory__s_getInstance_0) ?l_canvas)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -66,7 +66,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_scaledImage (jm_addImage_1__hO ?l_openGLUtil ?l_scaledImage))
+    (bind ?l_scaledImage (jm_addImage_1__hO__xImage ?l_openGLUtil ?l_scaledImage))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

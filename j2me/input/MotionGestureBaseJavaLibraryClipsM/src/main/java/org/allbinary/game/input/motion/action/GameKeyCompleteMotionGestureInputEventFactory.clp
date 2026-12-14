@@ -70,7 +70,7 @@
 )
 (deffunction GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO (?this ?p_gameKeyCompleteMotionGestureInputEvent)
     (bind ?l_gameKeyCompleteMotionGestureInputEvent ?p_gameKeyCompleteMotionGestureInputEvent)
-    (jm_add_1__hO (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList ?this) ?l_gameKeyCompleteMotionGestureInputEvent)
+    (jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList ?this) ?l_gameKeyCompleteMotionGestureInputEvent)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -66,7 +66,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (SpriteIndexedAnimation__m_paint_1__hO ?this ?l_graphics)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics ?this ?l_graphics)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -80,7 +80,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (SpriteIndexedAnimation__m_paint_1__hO ?this ?l_g)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics ?this ?l_g)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -92,7 +92,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (SpriteIndexedAnimation__m_paint_1__hO ?this ?l_g)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics ?this ?l_g)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

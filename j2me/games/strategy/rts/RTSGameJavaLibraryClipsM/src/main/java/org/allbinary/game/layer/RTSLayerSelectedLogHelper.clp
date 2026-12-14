@@ -103,7 +103,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_pathsList))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0) ?l_pathsList))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -131,7 +131,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) ?l_nextUnvisitedPathGeographicMapCellPosition))
+    (jm_append_1__hS ?l_stringBuffer (jm_toString_1__hO__xGeographicMapCellPosition (StringUtil__s_getInstance_0) ?l_nextUnvisitedPathGeographicMapCellPosition))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -368,7 +368,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 ?l_associatedAdvancedRTSGameLayer)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_getTotalVisited_0 ?l_geographicMapCellHistory)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_toString_1__hO ?l_stringUtil ?l_currentGeographicMapCellPosition)) (jr_str " - trying to move but not on path: ")) (jm_toString_1__hO ?l_stringUtil ?l_pathList))) ?this (jr_str "turnTo"))
+    (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 ?l_associatedAdvancedRTSGameLayer)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_getTotalVisited_0 ?l_geographicMapCellHistory)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xGeographicMapCellPosition ?l_stringUtil ?l_currentGeographicMapCellPosition)) (jr_str " - trying to move but not on path: ")) (jm_toString_1__hO__xBasicArrayList ?l_stringUtil ?l_pathList))) ?this (jr_str "turnTo"))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

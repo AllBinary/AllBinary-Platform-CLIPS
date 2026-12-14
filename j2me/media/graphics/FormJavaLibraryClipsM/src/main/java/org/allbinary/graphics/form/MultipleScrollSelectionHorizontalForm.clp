@@ -51,7 +51,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_init_2__hOO ?l_scrollSelectionForm ?l_rectangle ?l_formType)
+    (jm_init_2__hOO__xRectangle_FormType ?l_scrollSelectionForm ?l_rectangle ?l_formType)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -103,7 +103,7 @@
 (deffunction MultipleScrollSelectionHorizontalForm__m_init_2__pOO (?this ?p_rectangle ?p_formType)
     (bind ?l_rectangle ?p_rectangle)
     (bind ?l_formType ?p_formType)
-    (ScrollSelectionForm__m_init_2__hOO ?this ?l_rectangle ?l_formType)
+    (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType ?this ?l_rectangle ?l_formType)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -156,11 +156,11 @@
     (bind ?l_item ?p_item)
     (bind ?l_dx ?p_dx)
     (bind ?l_dy ?p_dy)
-    (bind ?l_dx2 (ji (+ (jm_paintItem_5__hOIOII ?this ?l_graphics ?l_index ?l_item ?l_dx ?l_dy) (MultipleScrollSelectionHorizontalForm__uget_border ?this))))
+    (bind ?l_dx2 (ji (+ (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ?this ?l_graphics ?l_index ?l_item ?l_dx ?l_dy) (MultipleScrollSelectionHorizontalForm__uget_border ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable ?this) ?l_graphics ?l_index ?l_dx ?l_dy)
+    (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable ?this) ?l_graphics ?l_index ?l_dx ?l_dy)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -174,11 +174,11 @@
     (bind ?l_item ?p_item)
     (bind ?l_dx ?p_dx)
     (bind ?l_dy ?p_dy)
-    (jm_paintItem_5__hOIOII ?this ?l_graphics ?l_index ?l_item ?l_dx ?l_dy)
+    (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ?this ?l_graphics ?l_index ?l_item ?l_dx ?l_dy)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable ?this) ?l_graphics ?l_index ?l_dx ?l_dy)
+    (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable ?this) ?l_graphics ?l_index ?l_dx ?l_dy)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -192,7 +192,7 @@
 (deffunction MultipleScrollSelectionHorizontalForm__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
     (while TRUE do
-        (jm_process_1__hO (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor ?this) ?l_graphics)
+        (jm_process_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor ?this) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -206,7 +206,7 @@
         )
         (bind ?l_dx (MultipleScrollSelectionHorizontalForm__uget_x ?this))
         (bind ?l_dy (MultipleScrollSelectionHorizontalForm__uget_y ?this))
-        (jm_paint_1__hO (MultipleScrollSelectionHorizontalForm__uget_rectPaintable ?this) ?l_graphics)
+        (jm_paint_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_rectPaintable ?this) ?l_graphics)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -216,12 +216,12 @@
         )
         (bind ?l_item 0)
         (bind ?l_index ?l_start)
-        (bind ?jfirst_N77537 TRUE)
+        (bind ?jfirst_N77557 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N77537) then
+            (if (not ?jfirst_N77557) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N77537 FALSE)
+            (bind ?jfirst_N77557 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -239,7 +239,7 @@
                     )
                 )
             )
-            (bind ?l_dx (jm_paint_5__hOIOII (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable ?this) ?l_graphics ?l_index ?l_item ?l_dx ?l_dy))
+            (bind ?l_dx (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable ?this) ?l_graphics ?l_index ?l_item ?l_dx ?l_dy))
             (if (<> ?*jexc* 0) then
                 (break)
             )

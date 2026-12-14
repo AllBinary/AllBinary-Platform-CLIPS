@@ -124,12 +124,12 @@
         )
         (bind ?l_licenseServerCrypted 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N71528 TRUE)
+        (bind ?jfirst_N71648 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71528) then
+            (if (not ?jfirst_N71648) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71528 FALSE)
+            (bind ?jfirst_N71648 FALSE)
             (if (not (< ?l_index ?l_numberOfLicenseServers)) then
                 (break)
             )
@@ -225,12 +225,12 @@
             )
             (bind ?l_licenseServerDecoded 0)
             (bind ?l_index 0)
-            (bind ?jfirst_N72911 TRUE)
+            (bind ?jfirst_N73031 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N72911) then
+                (if (not ?jfirst_N73031) then
                     (bind ?l_index (ji (+ ?l_index 1)))
                 )
-                (bind ?jfirst_N72911 FALSE)
+                (bind ?jfirst_N73031 FALSE)
                 (if (not (< ?l_index ?l_numberOfLicenseServers)) then
                     (break)
                 )
