@@ -93,12 +93,12 @@
     )
     (bind ?l_word 0)
     (bind ?l_i 0)
-    (bind ?jfirst_N69269 TRUE)
+    (bind ?jfirst_N67233 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69269) then
+        (if (not ?jfirst_N67233) then
             (bind ?l_i (ji (+ ?l_i 1)))
         )
-        (bind ?jfirst_N69269 FALSE)
+        (bind ?jfirst_N67233 FALSE)
         (if (not (< ?l_i ?l_size)) then
             (break)
         )
@@ -106,7 +106,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_word (if (<> (jm_isEmpty_1__hS ?l_stringValidationUtil ?l_word) 0) then ?l_word else (jm_toString_0 (jm_append_1__hS (jm_appendchar_1__hS (StringMaker__new_0) (Character__s_toUpperCase_1__hC (jm_charAt_1__hI ?l_word 0))) (jm_toLowerCase_0 (jm_substring_1__hI ?l_word 1))))))
+        (bind ?l_word (if (<> (jm_isEmpty_1__hS ?l_stringValidationUtil ?l_word) 0) then ?l_word else (jm_toString_0 (jm_append_1__hS (jm_appendchar_1__hS (StringMaker__new_0) (Character__s_toUpperCase_1__hU (jm_charAt_1__hI ?l_word 0))) (jm_toLowerCase_0 (jm_substring_1__hI ?l_word 1))))))
         (if (<> ?*jexc* 0) then
             (break)
         )

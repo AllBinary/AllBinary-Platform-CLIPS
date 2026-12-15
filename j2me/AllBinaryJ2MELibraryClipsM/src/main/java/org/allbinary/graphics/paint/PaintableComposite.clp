@@ -50,12 +50,12 @@
 (deffunction PaintableComposite__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
     (bind ?l_index (ji (- (jr_alen (PaintableComposite__uget_paintableArray ?this)) 1)))
-    (bind ?jfirst_N66519 TRUE)
+    (bind ?jfirst_N66464 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66519) then
+        (if (not ?jfirst_N66464) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N66519 FALSE)
+        (bind ?jfirst_N66464 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -72,12 +72,12 @@
 (deffunction PaintableComposite__m_paintThreed_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
     (bind ?l_index (ji (- (jr_alen (PaintableComposite__uget_paintableArray ?this)) 1)))
-    (bind ?jfirst_N66722 TRUE)
+    (bind ?jfirst_N66667 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66722) then
+        (if (not ?jfirst_N66667) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N66722 FALSE)
+        (bind ?jfirst_N66667 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

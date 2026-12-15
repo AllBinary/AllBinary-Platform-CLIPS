@@ -132,9 +132,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CombatGameCanvas__sget_basicLayerProcessor)))
-    (bind ?jfirst_N84503 TRUE)
+    (bind ?jfirst_N90463 TRUE)
     (while TRUE do
-        (bind ?jfirst_N84503 FALSE)
+        (bind ?jfirst_N90463 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -154,9 +154,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CombatGameCanvas__sget_basicLayerProcessor)))
-    (bind ?jfirst_N84698 TRUE)
+    (bind ?jfirst_N90658 TRUE)
     (while TRUE do
-        (bind ?jfirst_N84698 FALSE)
+        (bind ?jfirst_N90658 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

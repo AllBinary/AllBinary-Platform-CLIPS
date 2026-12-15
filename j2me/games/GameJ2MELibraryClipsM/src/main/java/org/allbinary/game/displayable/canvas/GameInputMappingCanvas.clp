@@ -204,7 +204,7 @@
     (bind ?l_keyCode ?p_keyCode)
     (bind ?l_repeated ?p_repeated)
     (while TRUE do
-        (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Raw Device Key Code: ")) (Integer__s_toHexString_1__hI ?l_keyCode))) ?this (jgetf_ADD_KEY_EVENT (GameInputMappingCanvas__uget_gameInputStrings ?this)))
+        (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hU (jm_append_1__hS (StringMaker__new_0) (jr_str "Raw Device Key Code: ")) (Integer__s_toHexString_1__hI ?l_keyCode))) ?this (jgetf_ADD_KEY_EVENT (GameInputMappingCanvas__uget_gameInputStrings ?this)))
         (if (<> ?*jexc* 0) then
             (break)
         )

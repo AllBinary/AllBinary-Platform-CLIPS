@@ -98,12 +98,12 @@
     (bind ?l_anyScores 0)
     (bind ?l_highScores 0)
     (bind ?l_index (ji (- (jr_alen (HighScoresHelper__uget_highScoresArrayP ?this)) 1)))
-    (bind ?jfirst_N67266 TRUE)
+    (bind ?jfirst_N66933 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67266) then
+        (if (not ?jfirst_N66933) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67266 FALSE)
+        (bind ?jfirst_N66933 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

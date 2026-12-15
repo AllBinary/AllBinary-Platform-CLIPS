@@ -91,12 +91,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N67412 TRUE)
+    (bind ?jfirst_N67013 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67412) then
+        (if (not ?jfirst_N67013) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N67412 FALSE)
+        (bind ?jfirst_N67013 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -179,7 +179,11 @@
                 (break)
             )
         )
-        (return ?l_pointsBasicArrayList)
+        (bind ?jreturn_N68236 ?l_pointsBasicArrayList)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N68236)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -239,12 +243,12 @@
             (break)
         )
         (bind ?l_index2 0)
-        (bind ?jfirst_N69374 TRUE)
+        (bind ?jfirst_N68975 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69374) then
+            (if (not ?jfirst_N68975) then
                 (bind ?l_index2 (ji (+ ?l_index2 1)))
             )
-            (bind ?jfirst_N69374 FALSE)
+            (bind ?jfirst_N68975 FALSE)
             (if (not (< ?l_index2 ?l_size)) then
                 (break)
             )
@@ -291,12 +295,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N70022 TRUE)
+    (bind ?jfirst_N69623 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70022) then
+        (if (not ?jfirst_N69623) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70022 FALSE)
+        (bind ?jfirst_N69623 FALSE)
         (if (not (< ?l_index (jr_alen ?l_points))) then
             (break)
         )

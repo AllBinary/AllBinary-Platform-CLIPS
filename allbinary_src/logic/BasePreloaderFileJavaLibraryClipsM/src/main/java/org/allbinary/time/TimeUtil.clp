@@ -144,27 +144,27 @@
     (bind ?l_hoursString ?p_hoursString)
     (bind ?l_minutesString ?p_minutesString)
     (bind ?l_secondsString ?p_secondsString)
-    (bind ?l_year (ji (+ (jm_get_1__hI ?l_calendar (Calendar__sget_YEAR)) (jm_intValue_0 (Integer__new_1 ?l_yearsString)))))
+    (bind ?l_year (+ (jm_get_1__hU ?l_calendar (Calendar__sget_YEAR)) (jm_intValue_0 (Integer__new_1 ?l_yearsString))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_month (ji (+ (jm_get_1__hI ?l_calendar (Calendar__sget_MONTH)) (jm_intValue_0 (Integer__new_1 ?l_monthsString)))))
+    (bind ?l_month (+ (jm_get_1__hU ?l_calendar (Calendar__sget_MONTH)) (jm_intValue_0 (Integer__new_1 ?l_monthsString))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_day (ji (+ (jm_get_1__hI ?l_calendar (Calendar__sget_DAY_OF_MONTH)) (jm_intValue_0 (Integer__new_1 ?l_daysString)))))
+    (bind ?l_day (+ (jm_get_1__hU ?l_calendar (Calendar__sget_DAY_OF_MONTH)) (jm_intValue_0 (Integer__new_1 ?l_daysString))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_hour (ji (+ (jm_get_1__hI ?l_calendar (Calendar__sget_HOUR)) (jm_intValue_0 (Integer__new_1 ?l_hoursString)))))
+    (bind ?l_hour (+ (jm_get_1__hU ?l_calendar (Calendar__sget_HOUR)) (jm_intValue_0 (Integer__new_1 ?l_hoursString))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_minute (ji (+ (jm_get_1__hI ?l_calendar (Calendar__sget_MINUTE)) (jm_intValue_0 (Integer__new_1 ?l_minutesString)))))
+    (bind ?l_minute (+ (jm_get_1__hU ?l_calendar (Calendar__sget_MINUTE)) (jm_intValue_0 (Integer__new_1 ?l_minutesString))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_second (ji (+ (jm_get_1__hI ?l_calendar (Calendar__sget_SECOND)) (jm_intValue_0 (Integer__new_1 ?l_secondsString)))))
+    (bind ?l_second (+ (jm_get_1__hU ?l_calendar (Calendar__sget_SECOND)) (jm_intValue_0 (Integer__new_1 ?l_secondsString))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

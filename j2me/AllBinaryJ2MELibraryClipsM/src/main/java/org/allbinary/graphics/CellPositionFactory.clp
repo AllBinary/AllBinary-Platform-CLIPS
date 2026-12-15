@@ -111,22 +111,22 @@
     (CellPositionFactory__uset_columns ?this ?l_columns)
     (CellPositionFactory__uset_rows ?this ?l_rows)
     (bind ?l_column 0)
-    (bind ?jfirst_N68153 TRUE)
+    (bind ?jfirst_N67145 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68153) then
+        (if (not ?jfirst_N67145) then
             (bind ?l_column (ji (+ ?l_column 1)))
         )
-        (bind ?jfirst_N68153 FALSE)
+        (bind ?jfirst_N67145 FALSE)
         (if (not (< ?l_column ?l_columns)) then
             (break)
         )
         (bind ?l_row 0)
-        (bind ?jfirst_N68161 TRUE)
+        (bind ?jfirst_N67153 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N68161) then
+            (if (not ?jfirst_N67153) then
                 (bind ?l_row (ji (+ ?l_row 1)))
             )
-            (bind ?jfirst_N68161 FALSE)
+            (bind ?jfirst_N67153 FALSE)
             (if (not (< ?l_row ?l_rows)) then
                 (break)
             )
@@ -148,7 +148,11 @@
     (bind ?l_i_column ?p_i_column)
     (bind ?l_i_row ?p_i_row)
     (while TRUE do
-        (return (jr_aget (jr_aget (CellPositionFactory__uget_cellPositionArray ?this) ?l_i_column) ?l_i_row))
+        (bind ?jreturn_N67397 (jr_aget (jr_aget (CellPositionFactory__uget_cellPositionArray ?this) ?l_i_column) ?l_i_row))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67397)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

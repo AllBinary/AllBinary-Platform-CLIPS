@@ -146,7 +146,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1 ?l_osBuffer (jr_strOf (jm_getArch_0 ?this)))
+    (jm_append_1__hO ?l_osBuffer (jm_getArch_0 ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -154,7 +154,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1 ?l_osBuffer (jr_strOf (jm_getVersion_0 ?this)))
+    (jm_append_1__hO ?l_osBuffer (jm_getVersion_0 ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

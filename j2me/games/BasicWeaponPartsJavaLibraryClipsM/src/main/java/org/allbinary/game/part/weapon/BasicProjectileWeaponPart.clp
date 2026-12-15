@@ -69,7 +69,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1 ?l_allbinaryLayerManager (jr_strOf ?l_weaponLayer))
+    (jm_append_1__hO__xWeaponLayer ?l_allbinaryLayerManager ?l_weaponLayer)
     (if (<> ?*jexc* 0) then
         (return 0)
     )

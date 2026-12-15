@@ -52,12 +52,12 @@
             (break)
         )
         (bind ?l_index (ji (- (jr_alen ?l_files) 1)))
-        (bind ?jfirst_N67319 TRUE)
+        (bind ?jfirst_N66317 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N67319) then
+            (if (not ?jfirst_N66317) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N67319 FALSE)
+            (bind ?jfirst_N66317 FALSE)
             (if (not (>= ?l_index 0)) then
                 (break)
             )
@@ -69,7 +69,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_abFileArray)
+        (bind ?jreturn_N66484 ?l_abFileArray)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N66484)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -90,7 +94,11 @@
     (FileWrapperUtil__clinit)
     (bind ?l_file ?p_file)
     (while TRUE do
-        (return (AbFile__new_1 ?l_file))
+        (bind ?jreturn_N66676 (AbFile__new_1 ?l_file))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N66676)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

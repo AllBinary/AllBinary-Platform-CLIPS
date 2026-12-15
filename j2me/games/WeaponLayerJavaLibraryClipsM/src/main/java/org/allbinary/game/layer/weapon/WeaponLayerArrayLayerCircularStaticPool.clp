@@ -82,12 +82,12 @@
 )
 (deffunction WeaponLayerArrayLayerCircularStaticPool__m_init_0 (?this)
     (bind ?l_index 0)
-    (bind ?jfirst_N72132 TRUE)
+    (bind ?jfirst_N73676 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72132) then
+        (if (not ?jfirst_N73676) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72132 FALSE)
+        (bind ?jfirst_N73676 FALSE)
         (if (not (< ?l_index (WeaponLayerArrayLayerCircularStaticPool__uget_MAX ?this))) then
             (break)
         )

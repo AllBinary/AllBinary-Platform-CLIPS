@@ -105,7 +105,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return (DatabaseEncoder__s_encode_1__hA ?l_crypted))
+        (bind ?jreturn_N67172 (DatabaseEncoder__s_encode_1__hA ?l_crypted))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67172)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -129,7 +133,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return (jr_newString1 ?l_decrypted))
+        (bind ?jreturn_N67465 (jr_newString1 ?l_decrypted))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67465)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

@@ -112,9 +112,9 @@
 )
 (deffunction Advertisements__m_stopAllPage_0 (?this)
     (bind ?l_index (jm_size_0 (Advertisements__uget_pageList ?this)))
-    (bind ?jfirst_N67521 TRUE)
+    (bind ?jfirst_N67133 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67521 FALSE)
+        (bind ?jfirst_N67133 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -144,9 +144,9 @@
 )
 (deffunction Advertisements__m_startAll_0 (?this)
     (bind ?l_index (jm_size_0 (Advertisements__uget_bannerList ?this)))
-    (bind ?jfirst_N67835 TRUE)
+    (bind ?jfirst_N67447 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67835 FALSE)
+        (bind ?jfirst_N67447 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -166,9 +166,9 @@
 )
 (deffunction Advertisements__m_stopAllBanner_0 (?this)
     (bind ?l_index (jm_size_0 (Advertisements__uget_bannerList ?this)))
-    (bind ?jfirst_N68024 TRUE)
+    (bind ?jfirst_N67636 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68024 FALSE)
+        (bind ?jfirst_N67636 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

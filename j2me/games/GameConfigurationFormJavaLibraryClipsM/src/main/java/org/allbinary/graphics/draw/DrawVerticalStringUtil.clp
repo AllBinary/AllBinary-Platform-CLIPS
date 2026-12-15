@@ -109,12 +109,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- ?l_size 1)))
-    (bind ?jfirst_N69181 TRUE)
+    (bind ?jfirst_N68277 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69181) then
+        (if (not ?jfirst_N68277) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N69181 FALSE)
+        (bind ?jfirst_N68277 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -147,12 +147,12 @@
     )
     (bind ?l_aChar 0)
     (bind ?l_index (ji (- ?l_size 1)))
-    (bind ?jfirst_N69573 TRUE)
+    (bind ?jfirst_N68669 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69573) then
+        (if (not ?jfirst_N68669) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N69573 FALSE)
+        (bind ?jfirst_N68669 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -209,12 +209,12 @@
     (bind ?l_y ?p_y)
     (bind ?l_extraLines 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N70517 TRUE)
+    (bind ?jfirst_N69613 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70517) then
+        (if (not ?jfirst_N69613) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70517 FALSE)
+        (bind ?jfirst_N69613 FALSE)
         (if (not (< ?l_index (jr_alen ?l_stringArray))) then
             (break)
         )

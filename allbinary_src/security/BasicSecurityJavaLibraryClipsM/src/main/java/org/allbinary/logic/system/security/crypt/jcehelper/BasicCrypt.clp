@@ -80,7 +80,11 @@
 (deffunction BasicCrypt__m_encrypt_1__pA (?this ?p_array)
     (bind ?l_array ?p_array)
     (while TRUE do
-        (return (jm_mutilate_1__hA ?this ?l_array))
+        (bind ?jreturn_N66872 (jm_mutilate_1__hA ?this ?l_array))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N66872)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -100,7 +104,11 @@
 (deffunction BasicCrypt__m_decrypt_1__pA (?this ?p_array)
     (bind ?l_array ?p_array)
     (while TRUE do
-        (return (jm_mutilate_1__hA ?this ?l_array))
+        (bind ?jreturn_N67088 (jm_mutilate_1__hA ?this ?l_array))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67088)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -121,12 +129,12 @@
     (bind ?l_array ?p_array)
     (bind ?l_value 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N67760 TRUE)
+    (bind ?jfirst_N67319 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67760) then
+        (if (not ?jfirst_N67319) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N67760 FALSE)
+        (bind ?jfirst_N67319 FALSE)
         (if (not (< ?l_index (jr_alen (BasicCrypt__uget_key ?this)))) then
             (break)
         )

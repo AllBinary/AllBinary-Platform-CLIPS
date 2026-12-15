@@ -189,9 +189,9 @@
 (deffunction CompoundIndexedAnimation__m_set_1__pO (?this ?p_gl)
     (bind ?l_gl ?p_gl)
     (bind ?l_index (jr_alen (CompoundIndexedAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N70214 TRUE)
+    (bind ?jfirst_N69623 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70214 FALSE)
+        (bind ?jfirst_N69623 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

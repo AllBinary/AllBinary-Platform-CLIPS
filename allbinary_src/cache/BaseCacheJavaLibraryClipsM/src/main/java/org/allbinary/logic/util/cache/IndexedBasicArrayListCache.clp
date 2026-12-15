@@ -79,12 +79,12 @@
             (return 0)
         )
         (bind ?l_index (ji (- ?l_size 1)))
-        (bind ?jfirst_N67157 TRUE)
+        (bind ?jfirst_N66729 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N67157) then
+            (if (not ?jfirst_N66729) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N67157 FALSE)
+            (bind ?jfirst_N66729 FALSE)
             (if (not (>= ?l_index (IndexedBasicArrayListCache__uget_size ?this))) then
                 (break)
             )

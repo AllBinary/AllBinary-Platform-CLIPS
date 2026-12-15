@@ -135,12 +135,12 @@
     )
     (bind ?l_size (jr_alen (TextAnimation__uget_textArrayP ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N77363 TRUE)
+    (bind ?jfirst_N69981 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77363) then
+        (if (not ?jfirst_N69981) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N77363 FALSE)
+        (bind ?jfirst_N69981 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -210,12 +210,12 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N78436 TRUE)
+        (bind ?jfirst_N71054 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N78436) then
+            (if (not ?jfirst_N71054) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N78436 FALSE)
+            (bind ?jfirst_N71054 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

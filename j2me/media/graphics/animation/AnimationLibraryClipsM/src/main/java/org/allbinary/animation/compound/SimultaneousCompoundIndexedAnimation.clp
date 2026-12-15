@@ -52,9 +52,9 @@
     (bind ?l_frameIndex ?p_frameIndex)
     (bind ?l_indexedAnimation 0)
     (bind ?l_index (jr_alen (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N68138 TRUE)
+    (bind ?jfirst_N67547 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68138 FALSE)
+        (bind ?jfirst_N67547 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -91,9 +91,9 @@
 (deffunction SimultaneousCompoundIndexedAnimation__m_previousFrame_0 (?this)
     (bind ?l_indexedAnimation 0)
     (bind ?l_index (jr_alen (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N68625 TRUE)
+    (bind ?jfirst_N68034 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68625 FALSE)
+        (bind ?jfirst_N68034 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -121,9 +121,9 @@
 )
 (deffunction SimultaneousCompoundIndexedAnimation__m_nextFrame_0 (?this)
     (bind ?l_index (jr_alen (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N68929 TRUE)
+    (bind ?jfirst_N68338 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68929 FALSE)
+        (bind ?jfirst_N68338 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -143,12 +143,12 @@
     (bind ?l_y ?p_y)
     (bind ?l_size (jr_alen (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N69127 TRUE)
+    (bind ?jfirst_N68536 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69127) then
+        (if (not ?jfirst_N68536) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69127 FALSE)
+        (bind ?jfirst_N68536 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -169,12 +169,12 @@
     (bind ?l_z ?p_z)
     (bind ?l_size (jr_alen (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N69408 TRUE)
+    (bind ?jfirst_N68817 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69408) then
+        (if (not ?jfirst_N68817) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69408 FALSE)
+        (bind ?jfirst_N68817 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

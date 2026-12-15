@@ -148,12 +148,12 @@
     )
     (bind ?l_beginWidth 0)
     (bind ?l_index (ji (- (jr_alen (StartIntermissionPaintable__uget_lineYOffsetArray ?this)) 1)))
-    (bind ?jfirst_N83800 TRUE)
+    (bind ?jfirst_N89673 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83800) then
+        (if (not ?jfirst_N89673) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N83800 FALSE)
+        (bind ?jfirst_N89673 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -192,12 +192,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (StartIntermissionPaintable__uget_stringArray ?this)) 1)))
-    (bind ?jfirst_N84546 TRUE)
+    (bind ?jfirst_N90419 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84546) then
+        (if (not ?jfirst_N90419) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N84546 FALSE)
+        (bind ?jfirst_N90419 FALSE)
         (if (not (>= ?l_index 1)) then
             (break)
         )

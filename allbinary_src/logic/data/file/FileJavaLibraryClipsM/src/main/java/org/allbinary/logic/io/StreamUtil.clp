@@ -100,7 +100,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return (jm_toByteArray_0 ?l_outputStream))
+        (bind ?jreturn_N67967 (jm_toByteArray_0 ?l_outputStream))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67967)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -111,14 +115,14 @@
             (return 0)
         )
     )
-    (bind ?jsave_N69233 ?*jexc*)
+    (bind ?jsave_N67884 ?*jexc*)
     (bind ?*jexc* 0)
     (jm_close_1__hO__xByteArrayOutputStream ?this ?l_outputStream)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N69233)
+        (bind ?*jexc* ?jsave_N67884)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -134,7 +138,11 @@
                 (break)
             )
         )
-        (return 1)
+        (bind ?jreturn_N68214 1)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N68214)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

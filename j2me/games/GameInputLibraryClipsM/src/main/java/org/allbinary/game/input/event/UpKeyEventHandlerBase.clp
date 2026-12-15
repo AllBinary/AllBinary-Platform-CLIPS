@@ -119,9 +119,9 @@
 (deffunction UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (UpKeyEventHandlerBase__uget_list ?this)))
-    (bind ?jfirst_N68218 TRUE)
+    (bind ?jfirst_N67669 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68218 FALSE)
+        (bind ?jfirst_N67669 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -211,12 +211,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69328 TRUE)
+    (bind ?jfirst_N68779 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69328) then
+        (if (not ?jfirst_N68779) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69328 FALSE)
+        (bind ?jfirst_N68779 FALSE)
         (if (not (< ?l_index (jm_size_0 (UpKeyEventHandlerBase__uget_list ?this)))) then
             (break)
         )

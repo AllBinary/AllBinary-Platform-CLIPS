@@ -91,12 +91,12 @@
 (deffunction ResourceLoadingLevelFactory__m_getLevelString_1__pI (?this ?p_level)
     (bind ?l_level ?p_level)
     (bind ?l_index 0)
-    (bind ?jfirst_N66737 TRUE)
+    (bind ?jfirst_N66345 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66737) then
+        (if (not ?jfirst_N66345) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N66737 FALSE)
+        (bind ?jfirst_N66345 FALSE)
         (if (not (< ?l_index (jr_alen (ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY ?this)))) then
             (break)
         )

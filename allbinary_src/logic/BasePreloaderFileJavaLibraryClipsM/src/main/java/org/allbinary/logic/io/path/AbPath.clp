@@ -82,7 +82,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return (AbPath__new_2 ?l_EMPTY_STRING ?l_EMPTY_STRING))
+        (bind ?jreturn_N66720 (AbPath__new_2 ?l_EMPTY_STRING ?l_EMPTY_STRING))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N66720)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -232,7 +236,7 @@
             (return 0)
         )
     )
-    (jm_append_1 ?l_stringBuffer (jr_strOf (jm_getPath_0 ?this)))
+    (jm_append_1__hO ?l_stringBuffer (jm_getPath_0 ?this))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

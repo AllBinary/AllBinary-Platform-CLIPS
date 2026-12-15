@@ -75,12 +75,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69809 TRUE)
+    (bind ?jfirst_N69194 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69809) then
+        (if (not ?jfirst_N69194) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69809 FALSE)
+        (bind ?jfirst_N69194 FALSE)
         (if (not (< ?l_index ?l_maxLives)) then
             (break)
         )
@@ -119,9 +119,9 @@
         (return 0)
     )
     (bind ?l_index (jm_get_0 (jm_getLifeInterface_0 ?this)))
-    (bind ?jfirst_N70275 TRUE)
+    (bind ?jfirst_N69660 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70275 FALSE)
+        (bind ?jfirst_N69660 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

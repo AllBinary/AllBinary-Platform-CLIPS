@@ -227,9 +227,9 @@
 (deffunction CompoundRotationAnimation__m_set_1__pO (?this ?p_gl)
     (bind ?l_gl ?p_gl)
     (bind ?l_index (jr_alen (CompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N71590 TRUE)
+    (bind ?jfirst_N70983 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71590 FALSE)
+        (bind ?jfirst_N70983 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

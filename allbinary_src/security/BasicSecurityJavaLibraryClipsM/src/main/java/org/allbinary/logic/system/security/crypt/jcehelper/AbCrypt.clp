@@ -122,7 +122,11 @@
 (deffunction AbCrypt__m_encrypt_1__pA (?this ?p_array)
     (bind ?l_array ?p_array)
     (while TRUE do
-        (return (jm_encrypt_1__hA (AbCrypt__uget_secretComposite ?this) ?l_array))
+        (bind ?jreturn_N67657 (jm_encrypt_1__hA (AbCrypt__uget_secretComposite ?this) ?l_array))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67657)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -142,7 +146,11 @@
 (deffunction AbCrypt__m_decrypt_1__pA (?this ?p_array)
     (bind ?l_array ?p_array)
     (while TRUE do
-        (return (jm_decrypt_1__hA (AbCrypt__uget_secretComposite ?this) ?l_array))
+        (bind ?jreturn_N67881 (jm_decrypt_1__hA (AbCrypt__uget_secretComposite ?this) ?l_array))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67881)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

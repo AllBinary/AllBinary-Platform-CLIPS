@@ -143,12 +143,12 @@
 (deffunction TitleAnimation__m_setFrame_1__pI (?this ?p_frame)
     (bind ?l_frame ?p_frame)
     (bind ?l_index 0)
-    (bind ?jfirst_N71363 TRUE)
+    (bind ?jfirst_N70842 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71363) then
+        (if (not ?jfirst_N70842) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71363 FALSE)
+        (bind ?jfirst_N70842 FALSE)
         (if (not (< ?l_index (TitleAnimation__uget_sizeP ?this))) then
             (break)
         )
@@ -186,12 +186,12 @@
 )
 (deffunction TitleAnimation__m_previousFrame_0 (?this)
     (bind ?l_index 0)
-    (bind ?jfirst_N71755 TRUE)
+    (bind ?jfirst_N71234 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71755) then
+        (if (not ?jfirst_N71234) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71755 FALSE)
+        (bind ?jfirst_N71234 FALSE)
         (if (not (< ?l_index (TitleAnimation__uget_sizeP ?this))) then
             (break)
         )
@@ -234,12 +234,12 @@
     (bind ?l_deltaX 0)
     (bind ?l_deltaY 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N72338 TRUE)
+    (bind ?jfirst_N71817 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72338) then
+        (if (not ?jfirst_N71817) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72338 FALSE)
+        (bind ?jfirst_N71817 FALSE)
         (if (not (< ?l_index (TitleAnimation__uget_sizeP ?this))) then
             (break)
         )

@@ -139,7 +139,7 @@
     (return 0)
 )
 (deffunction NullClip__m_getLineInfo_0 (?this)
-    (return (Info__new_2 (jr_classNameOf ?this) (NullAudioFormat__sget_NULL_AUDIO_FORMAT)))
+    (return (Info__new_2 (jr_classOfObject ?this) (NullAudioFormat__sget_NULL_AUDIO_FORMAT)))
     (return 0)
 )
 (deffunction NullClip__m_open_0 (?this)

@@ -96,12 +96,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (UpKeyEventHandler__sget_instanceArray)) 1)))
-    (bind ?jfirst_N67439 TRUE)
+    (bind ?jfirst_N67113 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67439) then
+        (if (not ?jfirst_N67113) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67439 FALSE)
+        (bind ?jfirst_N67113 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -122,12 +122,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (UpKeyEventHandler__sget_instanceArray)) 1)))
-    (bind ?jfirst_N67640 TRUE)
+    (bind ?jfirst_N67314 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67640) then
+        (if (not ?jfirst_N67314) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67640 FALSE)
+        (bind ?jfirst_N67314 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -148,12 +148,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (UpKeyEventHandler__sget_instanceArray)) 1)))
-    (bind ?jfirst_N67872 TRUE)
+    (bind ?jfirst_N67546 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67872) then
+        (if (not ?jfirst_N67546) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67872 FALSE)
+        (bind ?jfirst_N67546 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

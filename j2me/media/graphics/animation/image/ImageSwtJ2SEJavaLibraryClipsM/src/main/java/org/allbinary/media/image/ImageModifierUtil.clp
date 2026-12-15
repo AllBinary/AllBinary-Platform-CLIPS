@@ -116,22 +116,22 @@
         (bind ?l_bx 0)
         (bind ?l_index3 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N75051 TRUE)
+        (bind ?jfirst_N72318 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N75051) then
+            (if (not ?jfirst_N72318) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N75051 FALSE)
+            (bind ?jfirst_N72318 FALSE)
             (if (not (< ?l_index ?l_width)) then
                 (break)
             )
             (bind ?l_index2 0)
-            (bind ?jfirst_N75059 TRUE)
+            (bind ?jfirst_N72326 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N75059) then
+                (if (not ?jfirst_N72326) then
                     (bind ?l_index2 (ji (+ ?l_index2 1)))
                 )
-                (bind ?jfirst_N75059 FALSE)
+                (bind ?jfirst_N72326 FALSE)
                 (if (not (< ?l_index2 ?l_height)) then
                     (break)
                 )
@@ -231,12 +231,12 @@
     (if (= (jgetf_depth ?l_imageData) 24) then
         (bind ?l_size (jr_alen (jgetf_data ?l_imageData)))
         (bind ?l_index 0)
-        (bind ?jfirst_N77046 TRUE)
+        (bind ?jfirst_N74313 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N77046) then
+            (if (not ?jfirst_N74313) then
                 (bind ?l_index (ji (+ ?l_index 4)))
             )
-            (bind ?jfirst_N77046 FALSE)
+            (bind ?jfirst_N74313 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -333,12 +333,12 @@
         (bind ?l_size (jr_alen ?l_newImageArray))
         (bind ?l_originalImage 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N78809 TRUE)
+        (bind ?jfirst_N76076 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N78809) then
+            (if (not ?jfirst_N76076) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N78809 FALSE)
+            (bind ?jfirst_N76076 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -358,7 +358,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_newImageArray)
+        (bind ?jreturn_N76292 ?l_newImageArray)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N76292)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

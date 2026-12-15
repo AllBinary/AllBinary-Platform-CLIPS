@@ -90,12 +90,12 @@
     )
     (bind ?l_size (jr_alen (HelpPaintable__uget_inputInfo ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N70491 TRUE)
+    (bind ?jfirst_N69596 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70491) then
+        (if (not ?jfirst_N69596) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70491 FALSE)
+        (bind ?jfirst_N69596 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -143,12 +143,12 @@
     )
     (bind ?l_size (jr_alen (HelpPaintable__uget_inputInfo ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N71179 TRUE)
+    (bind ?jfirst_N70284 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71179) then
+        (if (not ?jfirst_N70284) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71179 FALSE)
+        (bind ?jfirst_N70284 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

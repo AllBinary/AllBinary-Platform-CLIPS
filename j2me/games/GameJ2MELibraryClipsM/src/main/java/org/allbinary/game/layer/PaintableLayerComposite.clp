@@ -50,9 +50,9 @@
 (deffunction PaintableLayerComposite__m_paint_1__pO (?this ?p_graphics)
     (bind ?l_graphics ?p_graphics)
     (bind ?l_index (jr_alen (PaintableLayerComposite__uget_paintableArray ?this)))
-    (bind ?jfirst_N67620 TRUE)
+    (bind ?jfirst_N66746 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67620 FALSE)
+        (bind ?jfirst_N66746 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -70,9 +70,9 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_paintableInterface 0)
     (bind ?l_index (jr_alen (PaintableLayerComposite__uget_paintableArray ?this)))
-    (bind ?jfirst_N67830 TRUE)
+    (bind ?jfirst_N66956 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67830 FALSE)
+        (bind ?jfirst_N66956 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

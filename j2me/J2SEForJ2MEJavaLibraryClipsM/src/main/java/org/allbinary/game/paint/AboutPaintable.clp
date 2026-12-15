@@ -100,12 +100,12 @@
     )
     (bind ?l_infoSize (jr_alen (AboutPaintable__uget_info ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N70383 TRUE)
+    (bind ?jfirst_N69576 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70383) then
+        (if (not ?jfirst_N69576) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70383 FALSE)
+        (bind ?jfirst_N69576 FALSE)
         (if (not (< ?l_index ?l_infoSize)) then
             (break)
         )
@@ -119,12 +119,12 @@
     )
     (bind ?l_size (jr_alen (AboutPaintable__uget_developers ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N70593 TRUE)
+    (bind ?jfirst_N69786 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70593) then
+        (if (not ?jfirst_N69786) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70593 FALSE)
+        (bind ?jfirst_N69786 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -162,12 +162,12 @@
     )
     (bind ?l_infoSize (jr_alen (AboutPaintable__uget_info ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N71124 TRUE)
+    (bind ?jfirst_N70317 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71124) then
+        (if (not ?jfirst_N70317) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71124 FALSE)
+        (bind ?jfirst_N70317 FALSE)
         (if (not (< ?l_index ?l_infoSize)) then
             (break)
         )
@@ -181,12 +181,12 @@
     )
     (bind ?l_size (jr_alen (AboutPaintable__uget_developers ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N71377 TRUE)
+    (bind ?jfirst_N70570 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71377) then
+        (if (not ?jfirst_N70570) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71377 FALSE)
+        (bind ?jfirst_N70570 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

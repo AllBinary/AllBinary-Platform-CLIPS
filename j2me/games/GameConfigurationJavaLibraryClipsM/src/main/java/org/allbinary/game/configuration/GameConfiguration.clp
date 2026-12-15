@@ -113,7 +113,7 @@
     (if (<> (GameConfiguration__uget_value ?this) ?l_value) then
         (bind ?l_oldValue (GameConfiguration__uget_value ?this))
         (GameConfiguration__uset_value ?this ?l_value)
-        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 ?this (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (GameConfiguration__uget_name ?this)) (jr_str " value: from: ")) (jm_intValue_0 ?l_oldValue)) (jr_str " to ")) (jm_intValue_0 (GameConfiguration__uget_value ?this))))))
+        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 ?this (jm_toString_0 (jm_appendint_1__hU (jm_append_1__hS (jm_appendint_1__hU (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (GameConfiguration__uget_name ?this)) (jr_str " value: from: ")) (ji (jm_intValue_0 ?l_oldValue))) (jr_str " to ")) (ji (jm_intValue_0 (GameConfiguration__uget_value ?this)))))))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -184,7 +184,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getMinValue_0 ?this)))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getMinValue_0 ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -192,7 +192,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getMaxValue_0 ?this)))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getMaxValue_0 ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -200,7 +200,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 ?this)))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -208,7 +208,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getDefaultValue_0 ?this)))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getDefaultValue_0 ?this))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -216,7 +216,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendboolean_1__hZ ?l_stringBuffer (jm_booleanValue_0 (jm_isModifiable_0 ?this)))
+    (jm_appendboolean_1__hU ?l_stringBuffer (jm_booleanValue_0 (jm_isModifiable_0 ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

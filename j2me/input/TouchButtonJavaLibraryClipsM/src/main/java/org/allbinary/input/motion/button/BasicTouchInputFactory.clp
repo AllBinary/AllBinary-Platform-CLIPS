@@ -215,12 +215,12 @@
     )
     (bind ?l_touchButtonInput 0)
     (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-    (bind ?jfirst_N71622 TRUE)
+    (bind ?jfirst_N70232 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71622) then
+        (if (not ?jfirst_N70232) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N71622 FALSE)
+        (bind ?jfirst_N70232 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

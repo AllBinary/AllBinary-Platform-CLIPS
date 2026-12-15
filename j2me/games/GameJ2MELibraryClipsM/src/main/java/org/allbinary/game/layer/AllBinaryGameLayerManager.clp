@@ -150,12 +150,12 @@
     )
     (bind ?l_size (jr_alen ?l_layerProcessorInterfaceArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N71323 TRUE)
+    (bind ?jfirst_N70221 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71323) then
+        (if (not ?jfirst_N70221) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71323 FALSE)
+        (bind ?jfirst_N70221 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

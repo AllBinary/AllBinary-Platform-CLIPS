@@ -202,12 +202,12 @@
     (bind ?l_nextCountedLayerInterfaceFactory 0)
     (bind ?l_countedPickedUpLayerInterfaceFactory 0)
     (bind ?l_index (PickupBehavior__uget_countedIndex ?this))
-    (bind ?jfirst_N74692 TRUE)
+    (bind ?jfirst_N75908 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74692) then
+        (if (not ?jfirst_N75908) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74692 FALSE)
+        (bind ?jfirst_N75908 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -220,9 +220,9 @@
             (break)
         )
         (bind ?l_index2 (jr_alen ?l_pickedUpLayerTypeArray))
-        (bind ?jfirst_N74790 TRUE)
+        (bind ?jfirst_N76006 TRUE)
         (while TRUE do
-            (bind ?jfirst_N74790 FALSE)
+            (bind ?jfirst_N76006 FALSE)
             (if (not (>= (bind ?l_index2 (ji (- ?l_index2 1))) 0)) then
                 (break)
             )
@@ -253,12 +253,12 @@
     (bind ?l_size (jr_alen ?l_partInterfaceArray))
     (bind ?l_nextCountedLayerInterfaceFactory 0)
     (bind ?l_index (PickupBehavior__uget_countedIndex ?this))
-    (bind ?jfirst_N75325 TRUE)
+    (bind ?jfirst_N76541 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75325) then
+        (if (not ?jfirst_N76541) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75325 FALSE)
+        (bind ?jfirst_N76541 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

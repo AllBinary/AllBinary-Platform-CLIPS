@@ -85,9 +85,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CommandCurrentSelectionForm__uget_selectedAnimationArray ?this)))
-    (bind ?jfirst_N75437 TRUE)
+    (bind ?jfirst_N78154 TRUE)
     (while TRUE do
-        (bind ?jfirst_N75437 FALSE)
+        (bind ?jfirst_N78154 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -100,9 +100,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen (CommandCurrentSelectionForm__uget_unSelectedAnimationArray ?this)))
-    (bind ?jfirst_N75551 TRUE)
+    (bind ?jfirst_N78268 TRUE)
     (while TRUE do
-        (bind ?jfirst_N75551 FALSE)
+        (bind ?jfirst_N78268 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -119,9 +119,9 @@
 (deffunction CommandCurrentSelectionForm__m_addAll_1__pA (?this ?p_items)
     (bind ?l_items ?p_items)
     (bind ?l_index (jr_alen ?l_items))
-    (bind ?jfirst_N75690 TRUE)
+    (bind ?jfirst_N78407 TRUE)
     (while TRUE do
-        (bind ?jfirst_N75690 FALSE)
+        (bind ?jfirst_N78407 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -185,9 +185,9 @@
     (bind ?l_graphics ?p_graphics)
     (bind ?l_items ?p_items)
     (bind ?l_index (jr_alen ?l_items))
-    (bind ?jfirst_N76875 TRUE)
+    (bind ?jfirst_N79592 TRUE)
     (while TRUE do
-        (bind ?jfirst_N76875 FALSE)
+        (bind ?jfirst_N79592 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

@@ -86,12 +86,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69509 TRUE)
+    (bind ?jfirst_N68060 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69509) then
+        (if (not ?jfirst_N68060) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69509 FALSE)
+        (bind ?jfirst_N68060 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -99,7 +99,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_delete_2__hOI__xAbeClientInformationInterface_int ?this ?l_abeClientInformation (jm_intValue_0 ?l_integer))
+        (jm_delete_2__hOU ?this ?l_abeClientInformation (jm_intValue_0 ?l_integer))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -140,7 +140,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N69820 ?*jexc*)
+    (bind ?jsave_N68371 ?*jexc*)
     (bind ?*jexc* 0)
     (if (<> ?l_recordStore 0) then
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (BasicPersitance__uget_persistanceStrings ?this)) ?this (jgetf_delete (BasicPersitance__uget_commonStrings ?this)))
@@ -153,7 +153,7 @@
         )
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N69820)
+        (bind ?*jexc* ?jsave_N68371)
     )
     (if (<> ?*jexc* 0) then
         (return 0)

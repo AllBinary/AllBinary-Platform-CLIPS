@@ -76,7 +76,7 @@
     (return 0)
 )
 (deffunction RegistrationConfiguration__m_toString_0 (?this)
-    (return (jm_toString_0 (jm_append_1 (jm_append_1__hS (StringMaker__new_0) (jr_str "Registration Code: ")) (jr_strOf (jm_getRegistrationCode_0 ?this)))))
+    (return (jm_toString_0 (jm_append_1__hO (jm_append_1__hS (StringMaker__new_0) (jr_str "Registration Code: ")) (jm_getRegistrationCode_0 ?this))))
     (return 0)
 )
 (deffunction RegistrationConfiguration__m_setRegistrationCode_1__pS (?this ?p_registrationCode)

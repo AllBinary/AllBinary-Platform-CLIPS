@@ -121,12 +121,12 @@
     (bind ?l_bufferedImage 0)
     (bind ?l_imageData 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N96644 TRUE)
+    (bind ?jfirst_N91879 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N96644) then
+        (if (not ?jfirst_N91879) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N96644 FALSE)
+        (bind ?jfirst_N91879 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -163,12 +163,12 @@
     (bind ?l_bufferedImage 0)
     (bind ?l_imageData 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N97319 TRUE)
+    (bind ?jfirst_N92554 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N97319) then
+        (if (not ?jfirst_N92554) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N97319 FALSE)
+        (bind ?jfirst_N92554 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -204,12 +204,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N97922 TRUE)
+    (bind ?jfirst_N93157 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N97922) then
+        (if (not ?jfirst_N93157) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N97922 FALSE)
+        (bind ?jfirst_N93157 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

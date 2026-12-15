@@ -76,8 +76,8 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (<> (jr_classNameOf ?l_anyType) 0) then
-        (bind ?l_className (jr_newString1 (jr_classNameOf ?l_anyType)))
+    (if (<> (jm_getName_0 (jr_classOfObject ?l_anyType)) 0) then
+        (bind ?l_className (jr_newString1 (jm_getName_0 (jr_classOfObject ?l_anyType))))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

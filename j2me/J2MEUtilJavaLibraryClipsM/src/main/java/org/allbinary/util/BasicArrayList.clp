@@ -68,7 +68,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (BasicArrayList__sget_SIZE))
+        (jm_append_1__hO ?l_stringBuffer (BasicArrayList__sget_SIZE))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -124,7 +124,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (BasicArrayList__sget_SIZE))
+        (jm_append_1__hO ?l_stringBuffer (BasicArrayList__sget_SIZE))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -159,12 +159,12 @@
     (bind ?l_anyType ?p_anyType)
     (if (= ?l_anyType 0) then
         (bind ?l_index 0)
-        (bind ?jfirst_N69308 TRUE)
+        (bind ?jfirst_N68532 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69308) then
+            (if (not ?jfirst_N68532) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N69308 FALSE)
+            (bind ?jfirst_N68532 FALSE)
             (if (not (< ?l_index (BasicArrayList__uget_currentIndex ?this))) then
                 (break)
             )
@@ -188,12 +188,12 @@
         )
     else
         (bind ?l_index 0)
-        (bind ?jfirst_N68906 TRUE)
+        (bind ?jfirst_N68130 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N68906) then
+            (if (not ?jfirst_N68130) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N68906 FALSE)
+            (bind ?jfirst_N68130 FALSE)
             (if (not (< ?l_index (BasicArrayList__uget_currentIndex ?this))) then
                 (break)
             )
@@ -227,12 +227,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69795 TRUE)
+    (bind ?jfirst_N69019 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69795) then
+        (if (not ?jfirst_N69019) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69795 FALSE)
+        (bind ?jfirst_N69019 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -255,12 +255,12 @@
     )
     (bind ?l_listSize (jgetf_currentIndex ?l_list))
     (bind ?l_index 0)
-    (bind ?jfirst_N70110 TRUE)
+    (bind ?jfirst_N69334 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70110) then
+        (if (not ?jfirst_N69334) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70110 FALSE)
+        (bind ?jfirst_N69334 FALSE)
         (if (not (< ?l_index ?l_listSize)) then
             (break)
         )
@@ -328,12 +328,12 @@
     (bind ?l_anyType ?p_anyType)
     (if (= ?l_anyType 0) then
         (bind ?l_i 0)
-        (bind ?jfirst_N71421 TRUE)
+        (bind ?jfirst_N70645 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71421) then
+            (if (not ?jfirst_N70645) then
                 (bind ?l_i (ji (+ ?l_i 1)))
             )
-            (bind ?jfirst_N71421 FALSE)
+            (bind ?jfirst_N70645 FALSE)
             (if (not (< ?l_i (BasicArrayList__uget_currentIndex ?this))) then
                 (break)
             )
@@ -346,12 +346,12 @@
         )
     else
         (bind ?l_i 0)
-        (bind ?jfirst_N71272 TRUE)
+        (bind ?jfirst_N70496 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71272) then
+            (if (not ?jfirst_N70496) then
                 (bind ?l_i (ji (+ ?l_i 1)))
             )
-            (bind ?jfirst_N71272 FALSE)
+            (bind ?jfirst_N70496 FALSE)
             (if (not (< ?l_i (BasicArrayList__uget_currentIndex ?this))) then
                 (break)
             )
@@ -370,12 +370,12 @@
     (bind ?l_anyType ?p_anyType)
     (if (= ?l_anyType 0) then
         (bind ?l_i (ji (- (BasicArrayList__uget_currentIndex ?this) 1)))
-        (bind ?jfirst_N71814 TRUE)
+        (bind ?jfirst_N71038 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71814) then
+            (if (not ?jfirst_N71038) then
                 (bind ?l_i (ji (- ?l_i 1)))
             )
-            (bind ?jfirst_N71814 FALSE)
+            (bind ?jfirst_N71038 FALSE)
             (if (not (>= ?l_i 0)) then
                 (break)
             )
@@ -388,12 +388,12 @@
         )
     else
         (bind ?l_i (ji (- (BasicArrayList__uget_currentIndex ?this) 1)))
-        (bind ?jfirst_N71656 TRUE)
+        (bind ?jfirst_N70880 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71656) then
+            (if (not ?jfirst_N70880) then
                 (bind ?l_i (ji (- ?l_i 1)))
             )
-            (bind ?jfirst_N71656 FALSE)
+            (bind ?jfirst_N70880 FALSE)
             (if (not (>= ?l_i 0)) then
                 (break)
             )
@@ -423,7 +423,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (BasicArrayList__sget_SIZE))
+        (jm_append_1__hO ?l_stringBuffer (BasicArrayList__sget_SIZE))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -455,7 +455,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (jm_append_1__hS ?l_stringBuffer (BasicArrayList__sget_SIZE))
+        (jm_append_1__hO ?l_stringBuffer (BasicArrayList__sget_SIZE))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -481,12 +481,12 @@
 )
 (deffunction BasicArrayList__m_clear_0 (?this)
     (bind ?l_i 0)
-    (bind ?jfirst_N72856 TRUE)
+    (bind ?jfirst_N72080 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72856) then
+        (if (not ?jfirst_N72080) then
             (bind ?l_i (ji (+ ?l_i 1)))
         )
-        (bind ?jfirst_N72856 FALSE)
+        (bind ?jfirst_N72080 FALSE)
         (if (not (< ?l_i (BasicArrayList__uget_currentIndex ?this))) then
             (break)
         )
@@ -521,7 +521,7 @@
 (deffunction BasicArrayList__m_toArrayType_1__pA (?this ?p_objectArray)
     (bind ?l_objectArray ?p_objectArray)
     (if (< (jr_alen ?l_objectArray) (BasicArrayList__uget_currentIndex ?this)) then
-        (return (jm_copyOfType_3__hAIU (BasicArrayList__uget_arrayUtil ?this) (BasicArrayList__uget_objectArray ?this) (BasicArrayList__uget_currentIndex ?this) (jr_classNameOf ?l_objectArray)))
+        (return (jm_copyOfType_3__hAIU (BasicArrayList__uget_arrayUtil ?this) (BasicArrayList__uget_objectArray ?this) (BasicArrayList__uget_currentIndex ?this) (jr_classOfObject ?l_objectArray)))
     )
     (jr_arraycopy (BasicArrayList__uget_objectArray ?this) 0 ?l_objectArray 0 (BasicArrayList__uget_currentIndex ?this))
     (if (<> ?*jexc* 0) then
@@ -547,12 +547,12 @@
     )
     (bind ?l_anyType 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N73795 TRUE)
+    (bind ?jfirst_N73019 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73795) then
+        (if (not ?jfirst_N73019) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73795 FALSE)
+        (bind ?jfirst_N73019 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -581,12 +581,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N74097 TRUE)
+    (bind ?jfirst_N73321 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74097) then
+        (if (not ?jfirst_N73321) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74097 FALSE)
+        (bind ?jfirst_N73321 FALSE)
         (if (not (< ?l_index (BasicArrayList__uget_currentIndex ?this))) then
             (break)
         )

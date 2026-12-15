@@ -71,7 +71,11 @@
     (bind ?l_backgrounBasicColor ?p_backgrounBasicColor)
     (bind ?l_foregroundBasicColor ?p_foregroundBasicColor)
     (while TRUE do
-        (return (GameOptionsForm__new_4 ?l_commandListener ?l_title ?l_backgrounBasicColor ?l_foregroundBasicColor))
+        (bind ?jreturn_N71873 (GameOptionsForm__new_4 ?l_commandListener ?l_title ?l_backgrounBasicColor ?l_foregroundBasicColor))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N71873)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

@@ -73,12 +73,12 @@
     (bind ?l_size (jr_alen ?l_keys))
     (if (<> (jm_isOn_0 ?this) 0) then
         (bind ?l_index 0)
-        (bind ?jfirst_N71843 TRUE)
+        (bind ?jfirst_N72978 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71843) then
+            (if (not ?jfirst_N72978) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71843 FALSE)
+            (bind ?jfirst_N72978 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -98,12 +98,12 @@
         )
     else
         (bind ?l_index 0)
-        (bind ?jfirst_N71622 TRUE)
+        (bind ?jfirst_N72757 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71622) then
+            (if (not ?jfirst_N72757) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71622 FALSE)
+            (bind ?jfirst_N72757 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

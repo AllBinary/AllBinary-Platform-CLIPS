@@ -104,7 +104,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_partnerString)
+        (bind ?jreturn_N68191 ?l_partnerString)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N68191)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

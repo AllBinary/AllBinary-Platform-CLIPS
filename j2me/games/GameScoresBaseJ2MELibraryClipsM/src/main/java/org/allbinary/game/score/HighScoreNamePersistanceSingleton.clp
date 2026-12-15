@@ -103,12 +103,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N72793 TRUE)
+    (bind ?jfirst_N69098 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72793) then
+        (if (not ?jfirst_N69098) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72793 FALSE)
+        (bind ?jfirst_N69098 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -116,7 +116,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int ?this ?l_abeClientInformation ?l_gameInfo (jm_intValue_0 ?l_integer))
+        (jm_delete_3__hOOU ?this ?l_abeClientInformation ?l_gameInfo (jm_intValue_0 ?l_integer))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -163,7 +163,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N73241 ?*jexc*)
+    (bind ?jsave_N69546 ?*jexc*)
     (bind ?*jexc* 0)
     (if (<> ?l_recordStore 0) then
         (PreLogUtil__s_put_3__hSOS (jr_str "Closing RecordStore") ?this (jgetf_delete (HighScoreNamePersistanceSingleton__uget_commonStrings ?this)))
@@ -176,7 +176,7 @@
         )
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N73241)
+        (bind ?*jexc* ?jsave_N69546)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -262,7 +262,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N73788 ?*jexc*)
+    (bind ?jsave_N70093 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -289,7 +289,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N73788)
+        (bind ?*jexc* ?jsave_N70093)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -342,7 +342,7 @@
             (return 0)
         )
     )
-    (bind ?jsave_N75197 ?*jexc*)
+    (bind ?jsave_N71502 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -369,7 +369,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N75197)
+        (bind ?*jexc* ?jsave_N71502)
     )
     (if (<> ?*jexc* 0) then
         (return 0)

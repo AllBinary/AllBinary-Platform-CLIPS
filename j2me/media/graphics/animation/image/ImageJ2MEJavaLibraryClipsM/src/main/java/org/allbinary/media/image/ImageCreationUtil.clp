@@ -63,7 +63,7 @@
 (deffunction ImageCreationUtil__m_createImageWH_2__pII (?this ?p_width ?p_height)
     (bind ?l_width ?p_width)
     (bind ?l_height ?p_height)
-    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf ?this) ?l_width ?l_height))
+    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jm_getName_0 (jr_classOfObject ?this)) ?l_width ?l_height))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -75,7 +75,7 @@
     (bind ?l_height ?p_height)
     (bind ?l_maxScaleX ?p_maxScaleX)
     (bind ?l_maxScaleY ?p_maxScaleY)
-    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf ?this) (ji (+ (jr_d2i (jd2f (* (jd2f (float ?l_width)) ?l_maxScaleX))) 1)) (ji (+ (jr_d2i (jd2f (* (jd2f (float ?l_height)) ?l_maxScaleY))) 1))))
+    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jm_getName_0 (jr_classOfObject ?this)) (ji (+ (jr_d2i (jd2f (* (jd2f (float ?l_width)) ?l_maxScaleX))) 1)) (ji (+ (jr_d2i (jd2f (* (jd2f (float ?l_height)) ?l_maxScaleY))) 1))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

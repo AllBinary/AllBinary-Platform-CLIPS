@@ -60,7 +60,7 @@
     (return 0)
 )
 (deffunction DamageableBaseBehavior__m_getName_0 (?this)
-    (return (jr_classNameOf ?this))
+    (return (jm_getName_0 (jr_classOfObject ?this)))
     (return 0)
 )
 (deffunction DamageableBaseBehavior__m_damage_2__pII (?this ?p_damage ?p_damageType)

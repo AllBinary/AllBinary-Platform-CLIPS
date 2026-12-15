@@ -100,12 +100,12 @@
         )
         (bind ?l_size (jr_alen ?l_points))
         (bind ?l_index 0)
-        (bind ?jfirst_N69311 TRUE)
+        (bind ?jfirst_N68043 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69311) then
+            (if (not ?jfirst_N68043) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N69311 FALSE)
+            (bind ?jfirst_N68043 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -132,7 +132,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_newPoints)
+        (bind ?jreturn_N68474 ?l_newPoints)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N68474)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

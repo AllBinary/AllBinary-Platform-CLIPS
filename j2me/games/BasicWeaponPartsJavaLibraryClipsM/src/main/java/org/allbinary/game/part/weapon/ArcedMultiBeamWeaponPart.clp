@@ -69,12 +69,12 @@
     (bind ?l_next 0)
     (bind ?l_weaponLayer 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N73862 TRUE)
+    (bind ?jfirst_N75261 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73862) then
+        (if (not ?jfirst_N75261) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73862 FALSE)
+        (bind ?jfirst_N75261 FALSE)
         (if (not (< ?l_index (ArcedMultiBeamWeaponPart__uget_total ?this))) then
             (break)
         )
@@ -82,7 +82,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_append_1 ?l_allbinaryLayerManager (jr_strOf ?l_weaponLayer))
+        (jm_append_1__hO__xWeaponLayer ?l_allbinaryLayerManager ?l_weaponLayer)
         (if (<> ?*jexc* 0) then
             (break)
         )

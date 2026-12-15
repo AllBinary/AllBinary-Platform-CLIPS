@@ -164,7 +164,11 @@
 (deffunction PlayerComposite__m_setMediaTime_1__pL (?this ?p_now)
     (bind ?l_now ?p_now)
     (while TRUE do
-        (return (jm_setMediaTime_1__hL (PlayerComposite__uget_player ?this) ?l_now))
+        (bind ?jreturn_N78861 (jm_setMediaTime_1__hL (PlayerComposite__uget_player ?this) ?l_now))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N78861)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

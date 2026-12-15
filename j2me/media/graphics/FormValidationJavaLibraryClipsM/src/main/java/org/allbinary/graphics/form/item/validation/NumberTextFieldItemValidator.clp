@@ -144,7 +144,7 @@
     )
     (if (and (> ?l_textLength 0) (< ?l_textLength (NumberTextFieldItemValidator__uget_maxChars ?this))) then
         (while TRUE do
-            (bind ?l_number (jm_createInstance_1__hI ?l_smallIntegerSingletonFactory (Integer__s_parseInt_1__hS (jm_getString_0 (NumberTextFieldItemValidator__uget_textFieldItem ?this)))))
+            (bind ?l_number (jm_createInstance_1__hU ?l_smallIntegerSingletonFactory (Integer__s_parseInt_1__hS (jm_getString_0 (NumberTextFieldItemValidator__uget_textFieldItem ?this)))))
             (if (<> ?*jexc* 0) then
                 (break)
             )

@@ -106,12 +106,12 @@
     (bind ?l_size3 0)
     (bind ?l_size (ji (- (jr_alen (GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray ?this)) 2)))
     (bind ?l_index ?l_size)
-    (bind ?jfirst_N71240 TRUE)
+    (bind ?jfirst_N70362 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71240) then
+        (if (not ?jfirst_N70362) then
             (bind ?l_index (ji (- ?l_index 2)))
         )
-        (bind ?jfirst_N71240 FALSE)
+        (bind ?jfirst_N70362 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

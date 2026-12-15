@@ -53,7 +53,7 @@
 (deffunction ArrayUtil__m_copyOf_2__pAI (?this ?p_original ?p_newLength)
     (bind ?l_original ?p_original)
     (bind ?l_newLength ?p_newLength)
-    (return (jm_copyOfType_3__hAIU ?this ?l_original ?l_newLength (jr_classNameOf ?l_original)))
+    (return (jm_copyOfType_3__hAIU ?this ?l_original ?l_newLength (jr_classOfObject ?l_original)))
     (return 0)
 )
 (deffunction ArrayUtil__m_copyOfType_3__pAIO (?this ?p_original ?p_newLength ?p_newType)
@@ -189,12 +189,12 @@
     (bind ?l_temp 0)
     (bind ?l_size (jidiv ?l_length 2))
     (bind ?l_index 0)
-    (bind ?jfirst_N70021 TRUE)
+    (bind ?jfirst_N69027 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70021) then
+        (if (not ?jfirst_N69027) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70021 FALSE)
+        (bind ?jfirst_N69027 FALSE)
         (if (not (<= ?l_index ?l_size)) then
             (break)
         )
@@ -225,22 +225,22 @@
     (bind ?l_index 0)
     (bind ?l_rowIndex 0)
     (bind ?l_y 0)
-    (bind ?jfirst_N70424 TRUE)
+    (bind ?jfirst_N69430 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70424) then
+        (if (not ?jfirst_N69430) then
             (bind ?l_y (ji (+ ?l_y 1)))
         )
-        (bind ?jfirst_N70424 FALSE)
+        (bind ?jfirst_N69430 FALSE)
         (if (not (<= ?l_y (jidiv ?l_length 2))) then
             (break)
         )
         (bind ?l_x 0)
-        (bind ?jfirst_N70432 TRUE)
+        (bind ?jfirst_N69438 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70432) then
+            (if (not ?jfirst_N69438) then
                 (bind ?l_x (ji (+ ?l_x 1)))
             )
-            (bind ?jfirst_N70432 FALSE)
+            (bind ?jfirst_N69438 FALSE)
             (if (not (< ?l_x ?l_width)) then
                 (break)
             )
@@ -284,12 +284,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71144 TRUE)
+    (bind ?jfirst_N70150 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71144) then
+        (if (not ?jfirst_N70150) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71144 FALSE)
+        (bind ?jfirst_N70150 FALSE)
         (if (not (< ?l_index ?l_endIndex)) then
             (break)
         )
@@ -298,12 +298,12 @@
             (break)
         )
         (bind ?l_index2 0)
-        (bind ?jfirst_N71191 TRUE)
+        (bind ?jfirst_N70197 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71191) then
+            (if (not ?jfirst_N70197) then
                 (bind ?l_index2 (ji (+ ?l_index2 1)))
             )
-            (bind ?jfirst_N71191 FALSE)
+            (bind ?jfirst_N70197 FALSE)
             (if (not (< ?l_index2 ?l_endIndex2)) then
                 (break)
             )
@@ -345,12 +345,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71693 TRUE)
+    (bind ?jfirst_N70699 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71693) then
+        (if (not ?jfirst_N70699) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71693 FALSE)
+        (bind ?jfirst_N70699 FALSE)
         (if (not (< ?l_index (jr_alen ?l_objectArray))) then
             (break)
         )
@@ -380,12 +380,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N72073 TRUE)
+    (bind ?jfirst_N71079 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72073) then
+        (if (not ?jfirst_N71079) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72073 FALSE)
+        (bind ?jfirst_N71079 FALSE)
         (if (not (< ?l_index (jr_alen ?l_byteArray))) then
             (break)
         )

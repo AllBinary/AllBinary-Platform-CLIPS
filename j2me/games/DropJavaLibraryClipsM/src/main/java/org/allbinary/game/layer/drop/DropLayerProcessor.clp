@@ -73,12 +73,12 @@
     (bind ?l_layerInterface 0)
     (bind ?l_dropLayerInterface 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N70146 TRUE)
+    (bind ?jfirst_N72019 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70146) then
+        (if (not ?jfirst_N72019) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70146 FALSE)
+        (bind ?jfirst_N72019 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -91,7 +91,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_append_1 ?l_allBinaryLayerManager (jr_strOf ?l_layerInterface))
+        (jm_append_1__hO__xAllBinaryLayer ?l_allBinaryLayerManager ?l_layerInterface)
         (if (<> ?*jexc* 0) then
             (break)
         )

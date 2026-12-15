@@ -55,12 +55,12 @@
     )
     (bind ?l_size (jr_alen ?l_artificialIntelligenceInterfaceArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N70259 TRUE)
+    (bind ?jfirst_N72156 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70259) then
+        (if (not ?jfirst_N72156) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70259 FALSE)
+        (bind ?jfirst_N72156 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

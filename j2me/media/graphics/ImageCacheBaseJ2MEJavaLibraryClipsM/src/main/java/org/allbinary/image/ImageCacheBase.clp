@@ -75,12 +75,12 @@
     )
     (ImageCacheBase__initFields ?this)
     (bind ?l_index (ji (- (jr_alen (ImageCacheBase__uget_listOfList ?this)) 1)))
-    (bind ?jfirst_N74894 TRUE)
+    (bind ?jfirst_N71434 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74894) then
+        (if (not ?jfirst_N71434) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N74894 FALSE)
+        (bind ?jfirst_N71434 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -93,12 +93,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (ImageCacheBase__uget_availableListOfList ?this)) 1)))
-    (bind ?jfirst_N75036 TRUE)
+    (bind ?jfirst_N71576 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75036) then
+        (if (not ?jfirst_N71576) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N75036 FALSE)
+        (bind ?jfirst_N71576 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -135,12 +135,12 @@
 )
 (deffunction ImageCacheBase__m_releaseAll_0 (?this)
     (bind ?l_index (ji (- (jr_alen (ImageCacheBase__uget_listOfList ?this)) 1)))
-    (bind ?jfirst_N75392 TRUE)
+    (bind ?jfirst_N71932 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75392) then
+        (if (not ?jfirst_N71932) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N75392 FALSE)
+        (bind ?jfirst_N71932 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -168,12 +168,12 @@
     (bind ?l_foundIndex -1)
     (bind ?l_size (jr_alen (ImageCacheBase__uget_widths ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N75771 TRUE)
+    (bind ?jfirst_N72311 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75771) then
+        (if (not ?jfirst_N72311) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75771 FALSE)
+        (bind ?jfirst_N72311 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -241,12 +241,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (ImageCacheBase__uget_nextIndex ?this) 1)))
-    (bind ?jfirst_N76912 TRUE)
+    (bind ?jfirst_N73452 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N76912) then
+        (if (not ?jfirst_N73452) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N76912 FALSE)
+        (bind ?jfirst_N73452 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

@@ -93,12 +93,12 @@
     (bind ?l_item 0)
     (bind ?l_stringComponent 0)
     (bind ?l_index (ji (- (jm_size_0 ?l_scrollSelectionForm) 1)))
-    (bind ?jfirst_N74595 TRUE)
+    (bind ?jfirst_N77423 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74595) then
+        (if (not ?jfirst_N77423) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N74595 FALSE)
+        (bind ?jfirst_N77423 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

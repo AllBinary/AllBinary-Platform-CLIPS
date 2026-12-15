@@ -80,12 +80,12 @@
 (deffunction SecretComposite__m_mutilate_1__pA (?this ?p_array)
     (bind ?l_array ?p_array)
     (bind ?l_index 0)
-    (bind ?jfirst_N66844 TRUE)
+    (bind ?jfirst_N66529 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66844) then
+        (if (not ?jfirst_N66529) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N66844 FALSE)
+        (bind ?jfirst_N66529 FALSE)
         (if (not (< ?l_index (jr_alen (SecretComposite__uget_key ?this)))) then
             (break)
         )

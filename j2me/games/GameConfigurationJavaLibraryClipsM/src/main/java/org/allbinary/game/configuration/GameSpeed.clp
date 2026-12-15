@@ -59,7 +59,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (ji (+ (ji (- (jm_intValue_0 (jm_getMaxValue_0 ?l_speedGameConfiguration)) (jm_intValue_0 (jm_getValue_0 ?l_speedGameConfiguration)))) 1)))
+    (return (ji (+ (- (jm_intValue_0 (jm_getMaxValue_0 ?l_speedGameConfiguration)) (jm_intValue_0 (jm_getValue_0 ?l_speedGameConfiguration))) 1)))
     (return 0)
 )
 (deffunction GameSpeed__m_getDelay_0 (?this)
@@ -67,7 +67,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (return (ji (* 19 (ji (- (jm_intValue_0 (jm_getMaxValue_0 ?l_speedGameConfiguration)) (jm_intValue_0 (jm_getValue_0 ?l_speedGameConfiguration)))))))
+    (return (ji (* 19 (- (jm_intValue_0 (jm_getMaxValue_0 ?l_speedGameConfiguration)) (jm_intValue_0 (jm_getValue_0 ?l_speedGameConfiguration))))))
     (return 0)
 )
 (deffunction GameSpeed__s_getInstance_0 ()

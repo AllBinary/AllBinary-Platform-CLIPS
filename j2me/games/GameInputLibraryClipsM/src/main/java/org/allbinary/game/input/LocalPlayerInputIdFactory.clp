@@ -74,12 +74,12 @@
     )
     (LocalPlayerInputIdFactory__initFields ?this)
     (bind ?l_index (ji (- (jr_alen (LocalPlayerInputIdFactory__uget_deviceIdToplayerId ?this)) 1)))
-    (bind ?jfirst_N67697 TRUE)
+    (bind ?jfirst_N66741 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67697) then
+        (if (not ?jfirst_N66741) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67697 FALSE)
+        (bind ?jfirst_N66741 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -125,12 +125,12 @@
         )
     else
         (bind ?l_index (ji (- (LocalPlayerInputIdFactory__uget_totalDevicesMapped ?this) 1)))
-        (bind ?jfirst_N68032 TRUE)
+        (bind ?jfirst_N67076 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N68032) then
+            (if (not ?jfirst_N67076) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N68032 FALSE)
+            (bind ?jfirst_N67076 FALSE)
             (if (not (>= ?l_index 0)) then
                 (break)
             )
@@ -173,12 +173,12 @@
 (deffunction LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0 (?this)
     (bind ?l_total 0)
     (bind ?l_index (ji (- (LocalPlayerInputIdFactory__uget_totalDevicesMapped ?this) 1)))
-    (bind ?jfirst_N68841 TRUE)
+    (bind ?jfirst_N67885 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68841) then
+        (if (not ?jfirst_N67885) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N68841 FALSE)
+        (bind ?jfirst_N67885 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

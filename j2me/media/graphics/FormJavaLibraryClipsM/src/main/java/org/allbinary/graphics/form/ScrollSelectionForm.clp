@@ -109,7 +109,11 @@
     (bind ?l_foregroundBasicColor ?p_foregroundBasicColor)
     (while TRUE do
         (if (= ?l_formPaintableFactory (ItemPaintableFactory__s_getInstance_0)) then
-            (return (ScrollSelectionForm__new_7 ?l_title ?l_items ?l_formPaintableFactory ?l_border -3 ?l_backgroundBasicColor ?l_foregroundBasicColor))
+            (bind ?jreturn_N84621 (ScrollSelectionForm__new_7 ?l_title ?l_items ?l_formPaintableFactory ?l_border -3 ?l_backgroundBasicColor ?l_foregroundBasicColor))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (return ?jreturn_N84621)
         else
             (bind ?l_commonStrings (CommonStrings__s_getInstance_0))
             (if (<> ?*jexc* 0) then
@@ -123,7 +127,11 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (return (PaintableForm__s_getNullPaintableForm_0))
+            (bind ?jreturn_N84590 (PaintableForm__s_getNullPaintableForm_0))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (return ?jreturn_N84590)
         )
         (break)
     )
@@ -341,12 +349,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N84507 TRUE)
+    (bind ?jfirst_N88583 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84507) then
+        (if (not ?jfirst_N88583) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N84507 FALSE)
+        (bind ?jfirst_N88583 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -427,12 +435,12 @@
     (bind ?l_height 0)
     (bind ?l_diffX 0)
     (bind ?l_index ?l_start)
-    (bind ?jfirst_N85469 TRUE)
+    (bind ?jfirst_N89545 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N85469) then
+        (if (not ?jfirst_N89545) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N85469 FALSE)
+        (bind ?jfirst_N89545 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

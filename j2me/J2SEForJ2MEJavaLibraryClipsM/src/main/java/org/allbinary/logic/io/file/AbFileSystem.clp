@@ -122,7 +122,11 @@
             (break)
         )
         (if (> ?l_size 0) then
-            (return (jr_newString3 ?l_bytes 0 ?l_size))
+            (bind ?jreturn_N68642 (jr_newString3 ?l_bytes 0 ?l_size))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (return ?jreturn_N68642)
         )
         (break)
     )
@@ -134,14 +138,14 @@
             (return 0)
         )
     )
-    (bind ?jsave_N70581 ?*jexc*)
+    (bind ?jsave_N68437 ?*jexc*)
     (bind ?*jexc* 0)
     (jm_close_1__hO__xAny ?this ?l_closeable)
     (if (<> ?*jexc* 0) then
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N70581)
+        (bind ?*jexc* ?jsave_N68437)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -159,7 +163,11 @@
                 (break)
             )
         )
-        (return 1)
+        (bind ?jreturn_N69009 1)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N69009)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

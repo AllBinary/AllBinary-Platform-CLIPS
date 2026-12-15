@@ -120,12 +120,12 @@
     )
     (bind ?l_size (jr_alen ?l_booleanArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N67537 TRUE)
+    (bind ?jfirst_N67151 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67537) then
+        (if (not ?jfirst_N67151) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N67537 FALSE)
+        (bind ?jfirst_N67151 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

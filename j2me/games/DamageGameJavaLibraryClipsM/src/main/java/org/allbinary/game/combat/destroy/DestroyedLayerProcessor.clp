@@ -89,12 +89,12 @@
     (bind ?l_destroyedEvent 0)
     (bind ?l_layerInterface 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N74061 TRUE)
+    (bind ?jfirst_N75432 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74061) then
+        (if (not ?jfirst_N75432) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74061 FALSE)
+        (bind ?jfirst_N75432 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

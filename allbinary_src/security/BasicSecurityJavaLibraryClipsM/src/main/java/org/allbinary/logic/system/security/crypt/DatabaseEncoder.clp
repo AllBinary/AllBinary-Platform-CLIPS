@@ -54,12 +54,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N69125 TRUE)
+        (bind ?jfirst_N67118 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69125) then
+            (if (not ?jfirst_N67118) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N69125 FALSE)
+            (bind ?jfirst_N67118 FALSE)
             (if (not (< ?l_index (jr_alen ?l_array))) then
                 (break)
             )
@@ -77,7 +77,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return (jm_toString_0 ?l_stringBuffer))
+        (bind ?jreturn_N67362 (jm_toString_0 ?l_stringBuffer))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67362)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -120,12 +124,12 @@
         )
         (bind ?l_byteOfData 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N69908 TRUE)
+        (bind ?jfirst_N67901 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69908) then
+            (if (not ?jfirst_N67901) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N69908 FALSE)
+            (bind ?jfirst_N67901 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -141,7 +145,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_decode)
+        (bind ?jreturn_N68088 ?l_decode)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N68088)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

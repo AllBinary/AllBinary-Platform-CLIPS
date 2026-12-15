@@ -199,12 +199,12 @@
         (return 1)
     )
     (bind ?l_index ?l_size)
-    (bind ?jfirst_N89949 TRUE)
+    (bind ?jfirst_N88327 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N89949) then
+        (if (not ?jfirst_N88327) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N89949 FALSE)
+        (bind ?jfirst_N88327 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -213,12 +213,12 @@
             (break)
         )
         (bind ?l_index2 ?l_currentSize)
-        (bind ?jfirst_N90031 TRUE)
+        (bind ?jfirst_N88409 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N90031) then
+            (if (not ?jfirst_N88409) then
                 (bind ?l_index2 (ji (- ?l_index2 1)))
             )
-            (bind ?jfirst_N90031 FALSE)
+            (bind ?jfirst_N88409 FALSE)
             (if (not (>= ?l_index2 0)) then
                 (break)
             )

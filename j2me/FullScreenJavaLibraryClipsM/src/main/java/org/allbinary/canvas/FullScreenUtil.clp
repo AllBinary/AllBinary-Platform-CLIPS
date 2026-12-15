@@ -115,7 +115,7 @@
 )
 (deffunction FullScreenUtil__m_isScreenChangeCanvas_1__pO (?this ?p_fullScreenInterface)
     (bind ?l_fullScreenInterface ?p_fullScreenInterface)
-    (return (jm_isScreenChange_1__hZ ?this (jm_isFullScreenMode_0 ?l_fullScreenInterface)))
+    (return (jm_isScreenChange_1__hU ?this (jm_isFullScreenMode_0 ?l_fullScreenInterface)))
     (return 0)
 )
 

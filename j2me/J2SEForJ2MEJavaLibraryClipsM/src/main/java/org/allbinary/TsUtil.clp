@@ -120,7 +120,7 @@
 )
 (deffunction TsUtil__m_getClassClassLoader_1__pO (?this ?p_anyType)
     (bind ?l_anyType ?p_anyType)
-    (return (jm_getClassLoader_0 (jr_classNameOf ?l_anyType)))
+    (return (jm_getClassLoader_0 (jr_classOfObject ?l_anyType)))
     (return 0)
 )
 (deffunction TsUtil__m_toNumberFromChar_1__pC (?this ?p_value)

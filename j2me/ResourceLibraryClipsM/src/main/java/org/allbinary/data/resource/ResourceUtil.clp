@@ -87,7 +87,7 @@
 )
 (deffunction ResourceUtil__m_setClassLoader_1__pO (?this ?p_classLoader)
     (bind ?l_classLoader ?p_classLoader)
-    (jm_putF_3__hSOS (ResourceUtil__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Resource Loader: ")) (jr_classNameOf ?l_classLoader))) ?this (jr_str "setClassLoader"))
+    (jm_putF_3__hSOS (ResourceUtil__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Resource Loader: ")) (jm_getName_0 (jr_classOfObject ?l_classLoader)))) ?this (jr_str "setClassLoader"))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -130,7 +130,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_inputStream (jm_getResourceAsStream_1__hS (jr_classNameOf ?l_resource) ?l_resourcePath))
+    (bind ?l_inputStream (jm_getResourceAsStream_1__hS (jr_classOfObject ?l_resource) ?l_resourcePath))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

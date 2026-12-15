@@ -52,12 +52,12 @@
         (return 0)
     )
     (bind ?l_i 0)
-    (bind ?jfirst_N66168 TRUE)
+    (bind ?jfirst_N65663 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66168) then
+        (if (not ?jfirst_N65663) then
             (bind ?l_i (ji (+ ?l_i 1)))
         )
-        (bind ?jfirst_N66168 FALSE)
+        (bind ?jfirst_N65663 FALSE)
         (if (not (< ?l_i ?l_len)) then
             (break)
         )

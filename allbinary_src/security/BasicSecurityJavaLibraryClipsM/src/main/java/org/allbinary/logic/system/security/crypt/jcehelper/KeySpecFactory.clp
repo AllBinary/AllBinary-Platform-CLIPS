@@ -82,10 +82,18 @@
             (break)
         )
         (if (= (jm_compareTo_2__hSS ?l_tsUtil ?l_algorithm (KeySpecFactory__uget_DES ?this)) 0) then
-            (return (DESKeySpec__new_1 ?l_keyData))
+            (bind ?jreturn_N66726 (DESKeySpec__new_1 ?l_keyData))
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (return ?jreturn_N66726)
         else
             (if (= (jm_compareTo_2__hSS ?l_tsUtil ?l_algorithm (KeySpecFactory__uget_DESEDE ?this)) 0) then
-                (return (DESedeKeySpec__new_1 ?l_keyData))
+                (bind ?jreturn_N66691 (DESedeKeySpec__new_1 ?l_keyData))
+                (if (<> ?*jexc* 0) then
+                    (break)
+                )
+                (return ?jreturn_N66691)
             else
                 (jthrow (RuntimeException__new_0))
                 (if (<> ?*jexc* 0) then

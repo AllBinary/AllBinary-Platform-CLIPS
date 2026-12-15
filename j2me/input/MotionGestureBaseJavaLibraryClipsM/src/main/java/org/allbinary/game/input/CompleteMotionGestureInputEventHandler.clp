@@ -101,9 +101,9 @@
 (deffunction CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (CompleteMotionGestureInputEventHandler__uget_list ?this)))
-    (bind ?jfirst_N67801 TRUE)
+    (bind ?jfirst_N67399 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67801 FALSE)
+        (bind ?jfirst_N67399 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

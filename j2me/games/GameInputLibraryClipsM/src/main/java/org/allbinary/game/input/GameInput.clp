@@ -103,9 +103,9 @@
     (bind ?l_list (GameInput__uget_gameKeyEventList ?this))
     (bind ?l_gameKeyEvent 0)
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N69046 TRUE)
+    (bind ?jfirst_N67890 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69046 FALSE)
+        (bind ?jfirst_N67890 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -133,12 +133,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69389 TRUE)
+    (bind ?jfirst_N68233 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69389) then
+        (if (not ?jfirst_N68233) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69389 FALSE)
+        (bind ?jfirst_N68233 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -147,9 +147,9 @@
             (break)
         )
         (bind ?l_index2 (jm_size_0 ?l_list))
-        (bind ?jfirst_N69452 TRUE)
+        (bind ?jfirst_N68296 TRUE)
         (while TRUE do
-            (bind ?jfirst_N69452 FALSE)
+            (bind ?jfirst_N68296 FALSE)
             (if (not (>= (bind ?l_index2 (ji (- ?l_index2 1))) 0)) then
                 (break)
             )

@@ -138,12 +138,12 @@
     (bind ?l_value ?p_value)
     (bind ?l_negativeValue ?p_negativeValue)
     (bind ?l_index (ji (- ?l_value 1)))
-    (bind ?jfirst_N68466 TRUE)
+    (bind ?jfirst_N67319 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68466) then
+        (if (not ?jfirst_N67319) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N68466 FALSE)
+        (bind ?jfirst_N67319 FALSE)
         (if (not (>= ?l_index (SmallIntegerSingletonFactory__uget_lastMin ?this))) then
             (break)
         )
@@ -156,12 +156,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- ?l_negativeValue 1)))
-    (bind ?jfirst_N68627 TRUE)
+    (bind ?jfirst_N67480 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68627) then
+        (if (not ?jfirst_N67480) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N68627 FALSE)
+        (bind ?jfirst_N67480 FALSE)
         (if (not (>= ?l_index (SmallIntegerSingletonFactory__uget_lastNegativeMin ?this))) then
             (break)
         )
@@ -185,12 +185,12 @@
 (deffunction SmallIntegerSingletonFactory__m_init_0 (?this)
     (if (or (< (SmallIntegerSingletonFactory__uget_lastMin ?this) (SmallIntegerSingletonFactory__uget_POSITIVE_MAX ?this)) (< (SmallIntegerSingletonFactory__uget_lastNegativeMin ?this) (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX ?this))) then
         (bind ?l_index (ji (- (SmallIntegerSingletonFactory__uget_POSITIVE_MAX ?this) 1)))
-        (bind ?jfirst_N69052 TRUE)
+        (bind ?jfirst_N67905 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69052) then
+            (if (not ?jfirst_N67905) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N69052 FALSE)
+            (bind ?jfirst_N67905 FALSE)
             (if (not (>= ?l_index (SmallIntegerSingletonFactory__uget_lastMin ?this))) then
                 (break)
             )
@@ -203,12 +203,12 @@
             (return 0)
         )
         (bind ?l_index (ji (- (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX ?this) 1)))
-        (bind ?jfirst_N69216 TRUE)
+        (bind ?jfirst_N68069 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69216) then
+            (if (not ?jfirst_N68069) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N69216 FALSE)
+            (bind ?jfirst_N68069 FALSE)
             (if (not (>= ?l_index (SmallIntegerSingletonFactory__uget_lastNegativeMin ?this))) then
                 (break)
             )

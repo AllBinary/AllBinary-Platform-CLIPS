@@ -72,9 +72,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen ?l_gameKeyArray))
-    (bind ?jfirst_N67387 TRUE)
+    (bind ?jfirst_N67042 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67387 FALSE)
+        (bind ?jfirst_N67042 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

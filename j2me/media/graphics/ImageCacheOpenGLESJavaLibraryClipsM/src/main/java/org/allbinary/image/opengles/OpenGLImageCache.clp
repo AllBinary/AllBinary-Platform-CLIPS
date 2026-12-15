@@ -78,12 +78,12 @@
     (bind ?l_gl ?p_gl)
     (OpenGLImageCache__uset_gl ?this ?l_gl)
     (bind ?l_index (ji (- (jm_size_0 (OpenGLImageCache__uget_list ?this)) 1)))
-    (bind ?jfirst_N77576 TRUE)
+    (bind ?jfirst_N74097 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77576) then
+        (if (not ?jfirst_N74097) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N77576 FALSE)
+        (bind ?jfirst_N74097 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

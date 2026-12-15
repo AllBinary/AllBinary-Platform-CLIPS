@@ -96,12 +96,12 @@
     (bind ?l_increment (jidiv ?l_reducedWidth (ji (- (StraightMultiProjectileWeaponPart__uget_total ?this) 1))))
     (bind ?l_next (ji (- 0 ?l_halfWidth)))
     (bind ?l_index 0)
-    (bind ?jfirst_N74369 TRUE)
+    (bind ?jfirst_N75768 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74369) then
+        (if (not ?jfirst_N75768) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74369 FALSE)
+        (bind ?jfirst_N75768 FALSE)
         (if (not (< ?l_index (StraightMultiProjectileWeaponPart__uget_total ?this))) then
             (break)
         )
@@ -119,7 +119,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_append_1 ?l_allbinaryLayerManager (jr_strOf ?l_weaponLayer))
+        (jm_append_1__hO__xWeaponLayer ?l_allbinaryLayerManager ?l_weaponLayer)
         (if (<> ?*jexc* 0) then
             (break)
         )

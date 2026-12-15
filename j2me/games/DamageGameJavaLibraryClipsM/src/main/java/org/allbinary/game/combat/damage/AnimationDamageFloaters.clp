@@ -44,16 +44,16 @@
     (AnimationDamageFloaters__initFields ?this)
     (AnimationDamageFloaters__uset_animationInterfaceArray ?this ?l_animationInterfaceArray)
     (bind ?l_index (ji (- (jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray ?this)) 1)))
-    (bind ?jfirst_N71435 TRUE)
+    (bind ?jfirst_N72755 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71435) then
+        (if (not ?jfirst_N72755) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N71435 FALSE)
+        (bind ?jfirst_N72755 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
-        (jm_setFrame_1__hI (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray ?this) ?l_index) (ji (- (jm_getSize_0 (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray ?this) ?l_index)) 1)))
+        (jm_setFrame_1__hU (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray ?this) ?l_index) (ji (- (jm_getSize_0 (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray ?this) ?l_index)) 1)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -111,12 +111,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N72163 TRUE)
+        (bind ?jfirst_N73483 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N72163) then
+            (if (not ?jfirst_N73483) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N72163 FALSE)
+            (bind ?jfirst_N73483 FALSE)
             (if (not (< ?l_index (jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray ?this)))) then
                 (break)
             )

@@ -53,12 +53,12 @@
     (bind ?l_nextTouchButtonInput 0)
     (bind ?l_gameKeyEvent 0)
     (bind ?l_index (ji (- (jm_size_0 (jgetf_currentlyPressedTouchButtonSingleton (ReleaseHelper__uget_touchButtonRecognizer ?this))) 1)))
-    (bind ?jfirst_N67207 TRUE)
+    (bind ?jfirst_N66788 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67207) then
+        (if (not ?jfirst_N66788) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N67207 FALSE)
+        (bind ?jfirst_N66788 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

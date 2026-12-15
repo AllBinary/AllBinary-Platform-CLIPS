@@ -96,12 +96,12 @@
     (bind ?l_size (jidiv ?l_lastMinusOneIndex 2))
     (bind ?l_secondSwapIndex 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N68114 TRUE)
+    (bind ?jfirst_N67362 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68114) then
+        (if (not ?jfirst_N67362) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N68114 FALSE)
+        (bind ?jfirst_N67362 FALSE)
         (if (not (<= ?l_index ?l_size)) then
             (break)
         )
@@ -144,12 +144,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- ?l_size 1)))
-    (bind ?jfirst_N68640 TRUE)
+    (bind ?jfirst_N67888 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68640) then
+        (if (not ?jfirst_N67888) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N68640 FALSE)
+        (bind ?jfirst_N67888 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

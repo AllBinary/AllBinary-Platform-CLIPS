@@ -57,9 +57,9 @@
     )
     (bind ?l_point 0)
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N66480 TRUE)
+    (bind ?jfirst_N66193 TRUE)
     (while TRUE do
-        (bind ?jfirst_N66480 FALSE)
+        (bind ?jfirst_N66193 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -92,9 +92,9 @@
     )
     (bind ?l_point 0)
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N66902 TRUE)
+    (bind ?jfirst_N66615 TRUE)
     (while TRUE do
-        (bind ?jfirst_N66902 FALSE)
+        (bind ?jfirst_N66615 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

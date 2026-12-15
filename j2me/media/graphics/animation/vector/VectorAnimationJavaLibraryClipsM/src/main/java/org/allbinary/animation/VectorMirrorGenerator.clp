@@ -86,12 +86,12 @@
             (break)
         )
         (bind ?l_frame 0)
-        (bind ?jfirst_N68710 TRUE)
+        (bind ?jfirst_N67442 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N68710) then
+            (if (not ?jfirst_N67442) then
                 (bind ?l_frame (ji (+ ?l_frame 1)))
             )
-            (bind ?jfirst_N68710 FALSE)
+            (bind ?jfirst_N67442 FALSE)
             (if (not (< ?l_frame ?l_size)) then
                 (break)
             )
@@ -105,12 +105,12 @@
                 (break)
             )
             (bind ?l_index 0)
-            (bind ?jfirst_N68828 TRUE)
+            (bind ?jfirst_N67560 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N68828) then
+                (if (not ?jfirst_N67560) then
                     (bind ?l_index (ji (+ ?l_index 1)))
                 )
-                (bind ?jfirst_N68828 FALSE)
+                (bind ?jfirst_N67560 FALSE)
                 (if (not (< ?l_index ?l_size2)) then
                     (break)
                 )
@@ -131,12 +131,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N69097 TRUE)
+        (bind ?jfirst_N67829 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N69097) then
+            (if (not ?jfirst_N67829) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N69097 FALSE)
+            (bind ?jfirst_N67829 FALSE)
             (if (not (< ?l_index (jr_alen ?l_points))) then
                 (break)
             )
@@ -152,7 +152,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_newPoints)
+        (bind ?jreturn_N68064 ?l_newPoints)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N68064)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

@@ -83,9 +83,9 @@
     )
     (bind ?l_displayChangeEventListener 0)
     (bind ?l_index (jm_size_0 (GameLevelDisplayChangeEventListenersFactory__uget_list ?this)))
-    (bind ?jfirst_N67390 TRUE)
+    (bind ?jfirst_N67040 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67390 FALSE)
+        (bind ?jfirst_N67040 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

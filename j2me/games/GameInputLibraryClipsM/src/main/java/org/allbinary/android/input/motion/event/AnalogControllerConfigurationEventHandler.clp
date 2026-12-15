@@ -101,9 +101,9 @@
 (deffunction AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (AnalogControllerConfigurationEventHandler__uget_list ?this)))
-    (bind ?jfirst_N67668 TRUE)
+    (bind ?jfirst_N67266 TRUE)
     (while TRUE do
-        (bind ?jfirst_N67668 FALSE)
+        (bind ?jfirst_N67266 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

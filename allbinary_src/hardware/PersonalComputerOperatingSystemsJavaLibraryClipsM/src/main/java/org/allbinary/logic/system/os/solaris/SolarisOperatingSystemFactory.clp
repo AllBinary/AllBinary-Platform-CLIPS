@@ -94,7 +94,11 @@
                 )
             )
         )
-        (return ?l_operatingSystemInterface)
+        (bind ?jreturn_N67511 ?l_operatingSystemInterface)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67511)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

@@ -139,7 +139,11 @@
                 (if (<> ?*jexc* 0) then
                     (break)
                 )
-                (return (PCClipWavPlayer__new_1 ?l_bufferedInputStream))
+                (bind ?jreturn_N75066 (PCClipWavPlayer__new_1 ?l_bufferedInputStream))
+                (if (<> ?*jexc* 0) then
+                    (break)
+                )
+                (return ?jreturn_N75066)
                 (break)
             )
             (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

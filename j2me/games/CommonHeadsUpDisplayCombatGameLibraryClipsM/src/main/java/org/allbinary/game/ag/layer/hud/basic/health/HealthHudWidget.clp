@@ -99,12 +99,12 @@
 (deffunction HealthHudWidget__m_update_0 (?this)
     (if (<> (HealthHudWidget__uget_xArray ?this) 0) then
         (bind ?l_index 0)
-        (bind ?jfirst_N70183 TRUE)
+        (bind ?jfirst_N69592 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70183) then
+            (if (not ?jfirst_N69592) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N70183 FALSE)
+            (bind ?jfirst_N69592 FALSE)
             (if (not (< ?l_index (jr_alen (HealthHudWidget__uget_xArray ?this)))) then
                 (break)
             )
@@ -158,12 +158,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71174 TRUE)
+    (bind ?jfirst_N70583 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71174) then
+        (if (not ?jfirst_N70583) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71174 FALSE)
+        (bind ?jfirst_N70583 FALSE)
         (if (not (< ?l_index (HealthHudWidget__uget_max ?this))) then
             (break)
         )

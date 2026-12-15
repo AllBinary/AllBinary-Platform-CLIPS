@@ -51,9 +51,9 @@
 (deffunction SimultaneousCompoundRotationAnimation__m_setFrame_1__pI (?this ?p_frameIndex)
     (bind ?l_frameIndex ?p_frameIndex)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N69077 TRUE)
+    (bind ?jfirst_N68470 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69077 FALSE)
+        (bind ?jfirst_N68470 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -81,9 +81,9 @@
 )
 (deffunction SimultaneousCompoundRotationAnimation__m_previousFrame_0 (?this)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N69471 TRUE)
+    (bind ?jfirst_N68864 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69471 FALSE)
+        (bind ?jfirst_N68864 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -99,9 +99,9 @@
 )
 (deffunction SimultaneousCompoundRotationAnimation__m_nextFrame_0 (?this)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N69616 TRUE)
+    (bind ?jfirst_N69009 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69616 FALSE)
+        (bind ?jfirst_N69009 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -117,9 +117,9 @@
 )
 (deffunction SimultaneousCompoundRotationAnimation__m_previousRotation_0 (?this)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N69772 TRUE)
+    (bind ?jfirst_N69165 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69772 FALSE)
+        (bind ?jfirst_N69165 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -135,9 +135,9 @@
 )
 (deffunction SimultaneousCompoundRotationAnimation__m_nextRotation_0 (?this)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N69917 TRUE)
+    (bind ?jfirst_N69310 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69917 FALSE)
+        (bind ?jfirst_N69310 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -164,9 +164,9 @@
     (bind ?l_x ?p_x)
     (bind ?l_y ?p_y)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N70184 TRUE)
+    (bind ?jfirst_N69577 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70184 FALSE)
+        (bind ?jfirst_N69577 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -186,9 +186,9 @@
     (bind ?l_y ?p_y)
     (bind ?l_z ?p_z)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N70423 TRUE)
+    (bind ?jfirst_N69816 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70423 FALSE)
+        (bind ?jfirst_N69816 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -205,9 +205,9 @@
 (deffunction SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (?this ?p_direction)
     (bind ?l_direction ?p_direction)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N70690 TRUE)
+    (bind ?jfirst_N70083 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70690 FALSE)
+        (bind ?jfirst_N70083 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -224,9 +224,9 @@
 (deffunction SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (?this ?p_angle)
     (bind ?l_angle ?p_angle)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N70873 TRUE)
+    (bind ?jfirst_N70266 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70873 FALSE)
+        (bind ?jfirst_N70266 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -251,9 +251,9 @@
 (deffunction SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI (?this ?p_angle)
     (bind ?l_angle ?p_angle)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N71153 TRUE)
+    (bind ?jfirst_N70546 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71153 FALSE)
+        (bind ?jfirst_N70546 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -283,9 +283,9 @@
 (deffunction SimultaneousCompoundRotationAnimation__m_set_1__pO (?this ?p_gl)
     (bind ?l_gl ?p_gl)
     (bind ?l_index (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ?this)))
-    (bind ?jfirst_N71547 TRUE)
+    (bind ?jfirst_N70940 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71547 FALSE)
+        (bind ?jfirst_N70940 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

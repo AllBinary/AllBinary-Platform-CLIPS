@@ -97,16 +97,16 @@
         (return 0)
     )
     (bind ?l_index (GameKeyEventFactory__uget_MAX_SOURCES ?this))
-    (bind ?jfirst_N68434 TRUE)
+    (bind ?jfirst_N67244 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68434 FALSE)
+        (bind ?jfirst_N67244 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
         (bind ?l_index2 ?l_size)
-        (bind ?jfirst_N68442 TRUE)
+        (bind ?jfirst_N67252 TRUE)
         (while TRUE do
-            (bind ?jfirst_N68442 FALSE)
+            (bind ?jfirst_N67252 FALSE)
             (if (not (>= (bind ?l_index2 (ji (- ?l_index2 1))) 0)) then
                 (break)
             )

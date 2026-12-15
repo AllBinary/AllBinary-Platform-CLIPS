@@ -101,8 +101,8 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (<> (jr_classNameOf ?l_anyType) 0) then
-        (bind ?l_className (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_classNameOf ?l_anyType)) (jgetf_COLON (CommonSeps__s_getInstance_0))) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) ?l_anyType))))))
+    (if (<> (jm_getName_0 (jr_classOfObject ?l_anyType)) 0) then
+        (bind ?l_className (jr_newString1 (jm_toString_0 (jm_append_1__hU (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 (jr_classOfObject ?l_anyType))) (jgetf_COLON (CommonSeps__s_getInstance_0))) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) ?l_anyType))))))
         (if (<> ?*jexc* 0) then
             (return 0)
         )
@@ -148,7 +148,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (<> (jr_classNameOf ?l_anyType) 0) then
+    (if (<> (jm_getName_0 (jr_classOfObject ?l_anyType)) 0) then
         (bind ?l_hashCodeValue (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) ?l_anyType))
         (if (<> ?*jexc* 0) then
             (return 0)
@@ -157,7 +157,7 @@
         (if (<> ?*jexc* 0) then
             (return 0)
         )
-        (bind ?l_className (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_classNameOf ?l_anyType)) (jgetf_COLON (CommonSeps__s_getInstance_0))) ?l_hexString))))
+        (bind ?l_className (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 (jr_classOfObject ?l_anyType))) (jgetf_COLON (CommonSeps__s_getInstance_0))) ?l_hexString))))
         (if (<> ?*jexc* 0) then
             (return 0)
         )

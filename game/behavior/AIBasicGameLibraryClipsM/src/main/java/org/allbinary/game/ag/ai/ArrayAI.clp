@@ -53,12 +53,12 @@
     (bind ?l_allBinaryLayerManager ?p_allBinaryLayerManager)
     (bind ?l_size (jr_alen (ArrayAI__uget_artificialIntelligenceInterfaceArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N70209 TRUE)
+    (bind ?jfirst_N72106 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70209) then
+        (if (not ?jfirst_N72106) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70209 FALSE)
+        (bind ?jfirst_N72106 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

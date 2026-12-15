@@ -104,7 +104,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1__hS ?l_stringBuffer (jr_classNameOf ?l_classLoader))
+    (jm_append_1__hS ?l_stringBuffer (jm_getName_0 (jr_classOfObject ?l_classLoader)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

@@ -77,12 +77,12 @@
     (bind ?l_gameKey 0)
     (bind ?l_list 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N69665 TRUE)
+    (bind ?jfirst_N69264 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69665) then
+        (if (not ?jfirst_N69264) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69665 FALSE)
+        (bind ?jfirst_N69264 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -102,7 +102,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jr_aset ?l_keyInfo ?l_index (jm_toString_0 (jm_append_1 (jm_append_1__hS (jm_append_1__hS ?l_stringMaker (jm_getName_0 ?l_gameInputMapping)) ?l_EQUAL) (jr_strOf (jm_get_1__hO__xBasicArrayList ?this ?l_list)))))
+        (jr_aset ?l_keyInfo ?l_index (jm_toString_0 (jm_append_1__hO (jm_append_1__hS (jm_append_1__hS ?l_stringMaker (jm_getName_0 ?l_gameInputMapping)) ?l_EQUAL) (jm_get_1__hO__xBasicArrayList ?this ?l_list))))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -133,12 +133,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N70340 TRUE)
+    (bind ?jfirst_N69939 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N70340) then
+        (if (not ?jfirst_N69939) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N70340 FALSE)
+        (bind ?jfirst_N69939 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

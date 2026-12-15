@@ -109,9 +109,9 @@
 (deffunction LayerManagerEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (LayerManagerEventHandler__uget_list ?this)))
-    (bind ?jfirst_N68378 TRUE)
+    (bind ?jfirst_N67938 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68378 FALSE)
+        (bind ?jfirst_N67938 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -150,9 +150,9 @@
 (deffunction LayerManagerEventHandler__m_fireDeleteEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (LayerManagerEventHandler__uget_list ?this)))
-    (bind ?jfirst_N68870 TRUE)
+    (bind ?jfirst_N68430 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68870 FALSE)
+        (bind ?jfirst_N68430 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

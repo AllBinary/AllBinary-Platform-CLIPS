@@ -63,7 +63,7 @@
     (bind ?l_width ?p_width)
     (bind ?l_height ?p_height)
     (bind ?l_animationInterface ?p_animationInterface)
-    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf (AnimationFrameToImageUtil__sget_instance)) (jishr (ji (* ?l_width 3)) 1) (jishr (ji (* ?l_height 3)) 1)))
+    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jm_getName_0 (jr_classOfObject (AnimationFrameToImageUtil__sget_instance))) (jishr (ji (* ?l_width 3)) 1) (jishr (ji (* ?l_height 3)) 1)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -92,7 +92,7 @@
     (bind ?l_width ?p_width)
     (bind ?l_height ?p_height)
     (bind ?l_animationInterface ?p_animationInterface)
-    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf (AnimationFrameToImageUtil__sget_instance)) ?l_width ?l_height))
+    (bind ?l_image (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jm_getName_0 (jr_classOfObject (AnimationFrameToImageUtil__sget_instance))) ?l_width ?l_height))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

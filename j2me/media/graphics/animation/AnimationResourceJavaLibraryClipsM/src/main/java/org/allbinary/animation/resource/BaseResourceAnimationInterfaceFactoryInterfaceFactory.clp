@@ -175,7 +175,7 @@
     (return 0)
 )
 (deffunction BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0 (?this)
-    (return (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_classNameOf ?this)) (jgetf_SEMICOLON (CommonSeps__s_getInstance_0))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name ?this))))
+    (return (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 (jr_classOfObject ?this))) (jgetf_SEMICOLON (CommonSeps__s_getInstance_0))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name ?this))))
     (return 0)
 )
 (deffunction BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0 (?this)

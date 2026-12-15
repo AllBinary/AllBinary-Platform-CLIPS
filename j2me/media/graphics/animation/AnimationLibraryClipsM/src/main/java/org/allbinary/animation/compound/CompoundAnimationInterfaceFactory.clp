@@ -57,12 +57,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N67160 TRUE)
+    (bind ?jfirst_N66682 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67160) then
+        (if (not ?jfirst_N66682) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N67160 FALSE)
+        (bind ?jfirst_N66682 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -95,12 +95,12 @@
     (bind ?l_scaleProperties ?p_scaleProperties)
     (bind ?l_size (jr_alen (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N67688 TRUE)
+    (bind ?jfirst_N67210 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67688) then
+        (if (not ?jfirst_N67210) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N67688 FALSE)
+        (bind ?jfirst_N67210 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

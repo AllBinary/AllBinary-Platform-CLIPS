@@ -65,12 +65,12 @@
         (bind ?l_collidableInterfaceCompositeInterface2 0)
         (bind ?l_collidableBase2 0)
         (bind ?l_index (ji (+ ?l_startIndex 1)))
-        (bind ?jfirst_N70584 TRUE)
+        (bind ?jfirst_N72467 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70584) then
+            (if (not ?jfirst_N72467) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N70584 FALSE)
+            (bind ?jfirst_N72467 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )

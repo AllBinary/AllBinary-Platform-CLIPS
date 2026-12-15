@@ -119,7 +119,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_value (jm_getAt_1__hU ?l_smallIntegerSingletonFactory (ji (+ (jm_getValue_0 ?l_gauge) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration))))))
+    (bind ?l_value (jm_getAt_1__hU ?l_smallIntegerSingletonFactory (+ (jm_getValue_0 ?l_gauge) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -139,7 +139,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 ?l_gameConfiguration)))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 ?l_gameConfiguration))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -147,7 +147,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 ?l_value))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 ?l_value)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -187,7 +187,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getDefaultValue_0 ?l_gameConfiguration)))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getDefaultValue_0 ?l_gameConfiguration))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -195,7 +195,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_setValue_1__hI ?l_gauge (ji (- (jm_intValue_0 (jm_getDefaultValue_0 ?l_gameConfiguration)) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration)))))
+    (jm_setValue_1__hU ?l_gauge (- (jm_intValue_0 (jm_getDefaultValue_0 ?l_gameConfiguration)) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -242,12 +242,12 @@
             (return 0)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N81035 TRUE)
+        (bind ?jfirst_N77423 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N81035) then
+            (if (not ?jfirst_N77423) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N81035 FALSE)
+            (bind ?jfirst_N77423 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -266,25 +266,25 @@
                     (break)
                 )
                 (if (= ?l_nextGameConfiguration (jgetf_COLLIDE_DAMAGE ?l_gameConfigurationCentral)) then
-                    (jm_setValue_1__hI ?l_gauge (ji (- (jm_intValue_0 (jm_getValue_0 (jgetf_COLLIDE_DAMAGE ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration)))))
+                    (jm_setValue_1__hU ?l_gauge (- (jm_intValue_0 (jm_getValue_0 (jgetf_COLLIDE_DAMAGE ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration))))
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
                 else
                     (if (= ?l_nextGameConfiguration (jgetf_DURABILITY_CHALLENGE_LEVEL ?l_gameConfigurationCentral)) then
-                        (jm_setValue_1__hI ?l_gauge (ji (- (jm_intValue_0 (jm_getValue_0 (jgetf_DURABILITY_CHALLENGE_LEVEL ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration)))))
+                        (jm_setValue_1__hU ?l_gauge (- (jm_intValue_0 (jm_getValue_0 (jgetf_DURABILITY_CHALLENGE_LEVEL ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration))))
                         (if (<> ?*jexc* 0) then
                             (break)
                         )
                     else
                         (if (= ?l_nextGameConfiguration (jgetf_ATTACK_CHALLENGE_LEVEL ?l_gameConfigurationCentral)) then
-                            (jm_setValue_1__hI ?l_gauge (ji (- (jm_intValue_0 (jm_getValue_0 (jgetf_ATTACK_CHALLENGE_LEVEL ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration)))))
+                            (jm_setValue_1__hU ?l_gauge (- (jm_intValue_0 (jm_getValue_0 (jgetf_ATTACK_CHALLENGE_LEVEL ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration))))
                             (if (<> ?*jexc* 0) then
                                 (break)
                             )
                         else
                             (if (= ?l_nextGameConfiguration (jgetf_SPEED_CHALLENGE_LEVEL ?l_gameConfigurationCentral)) then
-                                (jm_setValue_1__hI ?l_gauge (ji (- (jm_intValue_0 (jm_getValue_0 (jgetf_SPEED_CHALLENGE_LEVEL ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration)))))
+                                (jm_setValue_1__hU ?l_gauge (- (jm_intValue_0 (jm_getValue_0 (jgetf_SPEED_CHALLENGE_LEVEL ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getMinValue_0 ?l_gameConfiguration))))
                                 (if (<> ?*jexc* 0) then
                                     (break)
                                 )
@@ -309,7 +309,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (GameConfigurationUtil__uset_COMPETITION_VALUE ?this (ji (+ (ji (+ (ji (+ (jm_intValue_0 (jm_getValue_0 (jgetf_COLLIDE_DAMAGE ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getValue_0 (jgetf_ATTACK_CHALLENGE_LEVEL ?l_gameConfigurationCentral))))) (jm_intValue_0 (jm_getValue_0 (jgetf_DURABILITY_CHALLENGE_LEVEL ?l_gameConfigurationCentral))))) (jm_intValue_0 (jm_getValue_0 (jgetf_SPEED_CHALLENGE_LEVEL ?l_gameConfigurationCentral))))))
+    (GameConfigurationUtil__uset_COMPETITION_VALUE ?this (+ (+ (+ (jm_intValue_0 (jm_getValue_0 (jgetf_COLLIDE_DAMAGE ?l_gameConfigurationCentral))) (jm_intValue_0 (jm_getValue_0 (jgetf_ATTACK_CHALLENGE_LEVEL ?l_gameConfigurationCentral)))) (jm_intValue_0 (jm_getValue_0 (jgetf_DURABILITY_CHALLENGE_LEVEL ?l_gameConfigurationCentral)))) (jm_intValue_0 (jm_getValue_0 (jgetf_SPEED_CHALLENGE_LEVEL ?l_gameConfigurationCentral)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

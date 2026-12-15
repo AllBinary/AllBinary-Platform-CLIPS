@@ -188,12 +188,12 @@
     )
     (bind ?l_size2 (jr_alen (ImageArrayBaseRotationAnimation__uget_imageArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N75182 TRUE)
+    (bind ?jfirst_N73015 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75182) then
+        (if (not ?jfirst_N73015) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75182 FALSE)
+        (bind ?jfirst_N73015 FALSE)
         (if (not (< ?l_index ?l_size2)) then
             (break)
         )
@@ -207,12 +207,12 @@
     )
     (bind ?l_size (jr_alen (ImageArrayBaseRotationAnimation__uget_originalImageArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N75351 TRUE)
+    (bind ?jfirst_N73184 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75351) then
+        (if (not ?jfirst_N73184) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75351 FALSE)
+        (bind ?jfirst_N73184 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -237,12 +237,12 @@
     )
     (bind ?l_size2 (jr_alen (ImageArrayBaseRotationAnimation__uget_imageArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N75640 TRUE)
+    (bind ?jfirst_N73473 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75640) then
+        (if (not ?jfirst_N73473) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75640 FALSE)
+        (bind ?jfirst_N73473 FALSE)
         (if (not (< ?l_index ?l_size2)) then
             (break)
         )
@@ -256,12 +256,12 @@
     )
     (bind ?l_size (jr_alen (ImageArrayBaseRotationAnimation__uget_originalImageArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N75809 TRUE)
+    (bind ?jfirst_N73642 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N75809) then
+        (if (not ?jfirst_N73642) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N75809 FALSE)
+        (bind ?jfirst_N73642 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

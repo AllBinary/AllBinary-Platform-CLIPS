@@ -68,7 +68,11 @@
 (deffunction HardwareFactory__m_getInstance_1__pO (?this ?p_os)
     (bind ?l_os ?p_os)
     (while TRUE do
-        (return (HardwareFactory__uget_SINGLETON ?this))
+        (bind ?jreturn_N66049 (HardwareFactory__uget_SINGLETON ?this))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N66049)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

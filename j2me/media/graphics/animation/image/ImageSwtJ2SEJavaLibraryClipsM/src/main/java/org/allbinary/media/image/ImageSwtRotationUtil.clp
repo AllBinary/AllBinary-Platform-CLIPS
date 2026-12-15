@@ -140,12 +140,12 @@
     (bind ?l_angle 0)
     (bind ?l_size (jr_alen ?l_bufferedImageArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N76648 TRUE)
+    (bind ?jfirst_N78339 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N76648) then
+        (if (not ?jfirst_N78339) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N76648 FALSE)
+        (bind ?jfirst_N78339 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -201,12 +201,12 @@
     (bind ?l_rowIndex 0)
     (bind ?l_nextBufferedImage 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N77638 TRUE)
+    (bind ?jfirst_N79329 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N77638) then
+        (if (not ?jfirst_N79329) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N77638 FALSE)
+        (bind ?jfirst_N79329 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

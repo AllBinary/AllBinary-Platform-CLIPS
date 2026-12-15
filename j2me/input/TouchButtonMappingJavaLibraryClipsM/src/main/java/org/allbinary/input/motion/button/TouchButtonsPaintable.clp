@@ -71,9 +71,9 @@
     )
     (bind ?l_touchButton 0)
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N68982 TRUE)
+    (bind ?jfirst_N68514 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68982 FALSE)
+        (bind ?jfirst_N68514 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -90,9 +90,9 @@
         (return 0)
     )
     (bind ?l_index (jm_size_0 ?l_list))
-    (bind ?jfirst_N69141 TRUE)
+    (bind ?jfirst_N68673 TRUE)
     (while TRUE do
-        (bind ?jfirst_N69141 FALSE)
+        (bind ?jfirst_N68673 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

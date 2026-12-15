@@ -91,12 +91,12 @@
         (return 0)
     )
     (bind ?l_i 0)
-    (bind ?jfirst_N82586 TRUE)
+    (bind ?jfirst_N84822 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N82586) then
+        (if (not ?jfirst_N84822) then
             (bind ?l_i (ji (+ ?l_i 1)))
         )
-        (bind ?jfirst_N82586 FALSE)
+        (bind ?jfirst_N84822 FALSE)
         (if (not (< ?l_i (jr_alen ?l_soundInterfaceArray))) then
             (break)
         )
@@ -129,7 +129,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_append_1__hS ?l_stringBuffer (jr_classNameOf ?l_soundInterface))
+            (jm_append_1__hS ?l_stringBuffer (jm_getName_0 (jr_classOfObject ?l_soundInterface)))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -175,12 +175,12 @@
     )
     (bind ?l_player 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N83543 TRUE)
+    (bind ?jfirst_N85779 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83543) then
+        (if (not ?jfirst_N85779) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N83543 FALSE)
+        (bind ?jfirst_N85779 FALSE)
         (if (not (< ?l_index (jr_alen ?l_soundInterfaceArray))) then
             (break)
         )
@@ -221,12 +221,12 @@
     )
     (bind ?l_player 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N84048 TRUE)
+    (bind ?jfirst_N86284 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84048) then
+        (if (not ?jfirst_N86284) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N84048 FALSE)
+        (bind ?jfirst_N86284 FALSE)
         (if (not (< ?l_index (jr_alen ?l_soundInterfaceArray))) then
             (break)
         )

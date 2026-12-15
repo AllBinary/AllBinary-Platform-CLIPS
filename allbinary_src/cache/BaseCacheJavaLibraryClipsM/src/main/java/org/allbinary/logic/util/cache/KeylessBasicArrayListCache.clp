@@ -65,7 +65,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_list)
+        (bind ?jreturn_N67174 ?l_list)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N67174)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -89,12 +93,12 @@
     )
     (bind ?l_basicArrayList 0)
     (bind ?l_index (ji (- (jm_size_0 (KeylessBasicArrayListCache__uget_list ?this)) 1)))
-    (bind ?jfirst_N68422 TRUE)
+    (bind ?jfirst_N67390 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68422) then
+        (if (not ?jfirst_N67390) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N68422 FALSE)
+        (bind ?jfirst_N67390 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -128,12 +132,12 @@
     (bind ?l_S_LABEL (jr_str " s: "))
     (bind ?l_basicArrayList 0)
     (bind ?l_index (ji (- (jm_size_0 (KeylessBasicArrayListCache__uget_list ?this)) 1)))
-    (bind ?jfirst_N68816 TRUE)
+    (bind ?jfirst_N67784 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68816) then
+        (if (not ?jfirst_N67784) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N68816 FALSE)
+        (bind ?jfirst_N67784 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

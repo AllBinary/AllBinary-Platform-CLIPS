@@ -69,9 +69,9 @@
         (return 0)
     )
     (bind ?l_index (jr_alen ?l_images))
-    (bind ?jfirst_N71433 TRUE)
+    (bind ?jfirst_N69601 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71433 FALSE)
+        (bind ?jfirst_N69601 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

@@ -76,12 +76,12 @@
     )
     (bind ?l_secondPoint 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N67185 TRUE)
+    (bind ?jfirst_N66786 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67185) then
+        (if (not ?jfirst_N66786) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N67185 FALSE)
+        (bind ?jfirst_N66786 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -137,12 +137,12 @@
     (bind ?l_sin 0)
     (bind ?l_cos 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N68031 TRUE)
+    (bind ?jfirst_N67632 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68031) then
+        (if (not ?jfirst_N67632) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N68031 FALSE)
+        (bind ?jfirst_N67632 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -211,12 +211,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69012 TRUE)
+    (bind ?jfirst_N68613 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69012) then
+        (if (not ?jfirst_N68613) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69012 FALSE)
+        (bind ?jfirst_N68613 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

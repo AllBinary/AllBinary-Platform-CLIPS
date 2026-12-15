@@ -82,12 +82,12 @@
     )
     (bind ?l_command 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N73899 TRUE)
+    (bind ?jfirst_N75966 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73899) then
+        (if (not ?jfirst_N75966) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73899 FALSE)
+        (bind ?jfirst_N75966 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -121,12 +121,12 @@
     )
     (bind ?l_size2 (jr_alen ?l_textItemArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N74434 TRUE)
+    (bind ?jfirst_N76501 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N74434) then
+        (if (not ?jfirst_N76501) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N74434 FALSE)
+        (bind ?jfirst_N76501 FALSE)
         (if (not (< ?l_index ?l_size2)) then
             (break)
         )

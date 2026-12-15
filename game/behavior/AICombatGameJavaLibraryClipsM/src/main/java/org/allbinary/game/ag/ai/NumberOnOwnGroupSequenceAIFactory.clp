@@ -62,12 +62,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N71278 TRUE)
+    (bind ?jfirst_N71963 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71278) then
+        (if (not ?jfirst_N71963) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71278 FALSE)
+        (bind ?jfirst_N71963 FALSE)
         (if (not (< ?l_index (jr_alen ?l_integerArray))) then
             (break)
         )
@@ -135,12 +135,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N72042 TRUE)
+    (bind ?jfirst_N72727 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N72042) then
+        (if (not ?jfirst_N72727) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N72042 FALSE)
+        (bind ?jfirst_N72727 FALSE)
         (if (not (< ?l_index (jr_alen ?l_numberOnSameTeam))) then
             (break)
         )

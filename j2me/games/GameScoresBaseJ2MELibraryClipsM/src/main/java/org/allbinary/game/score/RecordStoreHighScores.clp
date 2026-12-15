@@ -186,7 +186,7 @@
             )
         )
     )
-    (bind ?jsave_N74249 ?*jexc*)
+    (bind ?jsave_N70367 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -213,7 +213,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N74249)
+        (bind ?*jexc* ?jsave_N70367)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -306,7 +306,7 @@
             )
         )
     )
-    (bind ?jsave_N75331 ?*jexc*)
+    (bind ?jsave_N71449 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -333,7 +333,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N75331)
+        (bind ?*jexc* ?jsave_N71449)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -399,12 +399,12 @@
                     )
                     (bind ?l_lastIndex ?l_size)
                     (bind ?l_index 0)
-                    (bind ?jfirst_N77925 TRUE)
+                    (bind ?jfirst_N74043 TRUE)
                     (while TRUE do
-                        (if (not ?jfirst_N77925) then
+                        (if (not ?jfirst_N74043) then
                             (bind ?l_index (ji (+ ?l_index 1)))
                         )
-                        (bind ?jfirst_N77925 FALSE)
+                        (bind ?jfirst_N74043 FALSE)
                         (if (not (< ?l_index ?l_size)) then
                             (break)
                         )
@@ -483,7 +483,7 @@
             )
         )
     )
-    (bind ?jsave_N76894 ?*jexc*)
+    (bind ?jsave_N73012 ?*jexc*)
     (bind ?*jexc* 0)
     (while TRUE do
         (if (<> ?l_recordStore 0) then
@@ -510,7 +510,7 @@
         (return 0)
     )
     (if (= ?*jexc* 0) then
-        (bind ?*jexc* ?jsave_N76894)
+        (bind ?*jexc* ?jsave_N73012)
     )
     (if (<> ?*jexc* 0) then
         (return 0)
@@ -537,7 +537,11 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (return 1)
+            (bind ?jreturn_N75593 1)
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (return ?jreturn_N75593)
         else
             (bind ?l_list (jm_getList_0 ?this))
             (if (<> ?*jexc* 0) then
@@ -548,12 +552,12 @@
                 (break)
             )
             (bind ?l_index 0)
-            (bind ?jfirst_N79148 TRUE)
+            (bind ?jfirst_N75266 TRUE)
             (while TRUE do
-                (if (not ?jfirst_N79148) then
+                (if (not ?jfirst_N75266) then
                     (bind ?l_index (ji (+ ?l_index 1)))
                 )
-                (bind ?jfirst_N79148 FALSE)
+                (bind ?jfirst_N75266 FALSE)
                 (if (not (< ?l_index ?l_size)) then
                     (break)
                 )
@@ -566,7 +570,11 @@
                     (if (<> ?*jexc* 0) then
                         (break)
                     )
-                    (return 1)
+                    (bind ?jreturn_N75472 1)
+                    (if (<> ?*jexc* 0) then
+                        (break)
+                    )
+                    (return ?jreturn_N75472)
                 )
             )
             (if (<> ?*jexc* 0) then
@@ -577,7 +585,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return 0)
+        (bind ?jreturn_N75645 0)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N75645)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then
@@ -615,12 +627,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N79899 TRUE)
+    (bind ?jfirst_N76017 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N79899) then
+        (if (not ?jfirst_N76017) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N79899 FALSE)
+        (bind ?jfirst_N76017 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

@@ -82,12 +82,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jm_size_0 (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList ?this)) 1)))
-    (bind ?jfirst_N68532 TRUE)
+    (bind ?jfirst_N67547 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68532) then
+        (if (not ?jfirst_N67547) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N68532 FALSE)
+        (bind ?jfirst_N67547 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

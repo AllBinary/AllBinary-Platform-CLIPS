@@ -106,7 +106,11 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (return ?l_list)
+        (bind ?jreturn_N69284 ?l_list)
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N69284)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

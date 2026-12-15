@@ -123,7 +123,7 @@
     (return 0)
 )
 (deffunction BasicAI__m_getName_0 (?this)
-    (return (jr_classNameOf ?this))
+    (return (jm_getName_0 (jr_classOfObject ?this)))
     (return 0)
 )
 (deffunction BasicAI__m_toString_0 (?this)

@@ -119,12 +119,12 @@
     (bind ?l_layerInterface 0)
     (bind ?l_charArray 0)
     (bind ?l_index (CountedLayersHudPaintable__uget_startIndex ?this))
-    (bind ?jfirst_N73085 TRUE)
+    (bind ?jfirst_N74799 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73085) then
+        (if (not ?jfirst_N74799) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73085 FALSE)
+        (bind ?jfirst_N74799 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

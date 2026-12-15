@@ -122,7 +122,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1 ?l_stringBuffer (jr_strOf (jm_getO_1__hO__xAny ?this ?l_exception)))
+    (jm_append_1__hO ?l_stringBuffer (jm_getO_1__hO__xAny ?this ?l_exception))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

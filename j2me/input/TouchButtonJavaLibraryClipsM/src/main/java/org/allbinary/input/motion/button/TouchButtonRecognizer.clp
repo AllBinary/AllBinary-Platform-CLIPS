@@ -129,12 +129,12 @@
         (bind ?l_point 0)
         (bind ?l_touchButton 0)
         (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-        (bind ?jfirst_N70825 TRUE)
+        (bind ?jfirst_N69660 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N70825) then
+            (if (not ?jfirst_N69660) then
                 (bind ?l_index (ji (- ?l_index 1)))
             )
-            (bind ?jfirst_N70825 FALSE)
+            (bind ?jfirst_N69660 FALSE)
             (if (not (>= ?l_index 0)) then
                 (break)
             )
@@ -183,12 +183,12 @@
     (bind ?l_touchButtonInput 0)
     (bind ?l_gameKeyEvent 0)
     (bind ?l_index (ji (- (jm_size_0 ?l_list) 1)))
-    (bind ?jfirst_N71623 TRUE)
+    (bind ?jfirst_N70458 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71623) then
+        (if (not ?jfirst_N70458) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N71623 FALSE)
+        (bind ?jfirst_N70458 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

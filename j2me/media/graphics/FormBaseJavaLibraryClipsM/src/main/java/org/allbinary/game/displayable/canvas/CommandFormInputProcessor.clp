@@ -163,12 +163,12 @@
         (bind ?l_key 0)
         (bind ?l_gameKeyEvent 0)
         (bind ?l_index 0)
-        (bind ?jfirst_N83635 TRUE)
+        (bind ?jfirst_N89174 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N83635) then
+            (if (not ?jfirst_N89174) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N83635 FALSE)
+            (bind ?jfirst_N89174 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
@@ -194,9 +194,17 @@
             (break)
         )
         (if (or (> ?l_size 0) (>= ?l_motionInputsIndex 0)) then
-            (return 1)
+            (bind ?jreturn_N89512 1)
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (return ?jreturn_N89512)
         else
-            (return -1)
+            (bind ?jreturn_N89492 -1)
+            (if (<> ?*jexc* 0) then
+                (break)
+            )
+            (return ?jreturn_N89492)
         )
         (break)
     )

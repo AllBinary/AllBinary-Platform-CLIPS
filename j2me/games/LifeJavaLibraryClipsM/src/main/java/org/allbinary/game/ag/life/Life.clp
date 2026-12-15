@@ -42,7 +42,11 @@
 (deffunction Life__s_createLife_0 ()
     (Life__clinit)
     (while TRUE do
-        (return (Life__new_2 (jr_i16 0) (jr_i16 0)))
+        (bind ?jreturn_N65760 (Life__new_2 (jr_i16 0) (jr_i16 0)))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (return ?jreturn_N65760)
         (break)
     )
     (if (and (<> ?*jexc* 0) (jr_catch ?*jcid_Exception*)) then

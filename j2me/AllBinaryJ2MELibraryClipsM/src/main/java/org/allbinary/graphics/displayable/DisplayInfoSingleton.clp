@@ -180,12 +180,12 @@
     (DisplayInfoSingleton__initFields ?this)
     (bind ?l_size (jr_alen (DisplayInfoSingleton__uget_last ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N78942 TRUE)
+    (bind ?jfirst_N73227 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N78942) then
+        (if (not ?jfirst_N73227) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N78942 FALSE)
+        (bind ?jfirst_N73227 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -767,7 +767,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_append_1 ?l_stringBuffer (jr_strOf (if (<> (jm_isPortrait_0 ?this) 0) then (DisplayInfoSingleton__uget_PORTRAIT ?this) else (DisplayInfoSingleton__uget_LANDSCAPE ?this))))
+    (jm_append_1__hO ?l_stringBuffer (if (<> (jm_isPortrait_0 ?this) 0) then (DisplayInfoSingleton__uget_PORTRAIT ?this) else (DisplayInfoSingleton__uget_LANDSCAPE ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

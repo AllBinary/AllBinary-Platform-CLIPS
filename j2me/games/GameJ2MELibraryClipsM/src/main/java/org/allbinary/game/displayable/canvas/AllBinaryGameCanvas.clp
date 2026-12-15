@@ -696,16 +696,16 @@
     )
     (bind ?l_size (jr_alen ?l_items))
     (bind ?l_index 0)
-    (bind ?jfirst_N112531 TRUE)
+    (bind ?jfirst_N113055 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N112531) then
+        (if (not ?jfirst_N113055) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N112531 FALSE)
+        (bind ?jfirst_N113055 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
-        (jm_append_1 ?l_scrollSelectionForm (jr_strOf (jr_aget ?l_items ?l_index)))
+        (jm_append_1__hO ?l_scrollSelectionForm (jr_aget ?l_items ?l_index))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -1520,12 +1520,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList ?this)) 1)))
-    (bind ?jfirst_N121372 TRUE)
+    (bind ?jfirst_N121896 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N121372) then
+        (if (not ?jfirst_N121896) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N121372 FALSE)
+        (bind ?jfirst_N121896 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -1770,12 +1770,12 @@
     )
     (bind ?l_playerGameInput 0)
     (bind ?l_index (ji (- (jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList ?this)) 1)))
-    (bind ?jfirst_N123968 TRUE)
+    (bind ?jfirst_N124492 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N123968) then
+        (if (not ?jfirst_N124492) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N123968 FALSE)
+        (bind ?jfirst_N124492 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )
@@ -2543,12 +2543,12 @@
 (deffunction AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (?this)
     (bind ?l_playerGameInput 0)
     (bind ?l_index (ji (- (jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList ?this)) 1)))
-    (bind ?jfirst_N133367 TRUE)
+    (bind ?jfirst_N133891 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N133367) then
+        (if (not ?jfirst_N133891) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N133367 FALSE)
+        (bind ?jfirst_N133891 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

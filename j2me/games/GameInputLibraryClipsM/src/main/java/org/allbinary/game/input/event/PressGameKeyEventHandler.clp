@@ -101,9 +101,9 @@
 (deffunction PressGameKeyEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (PressGameKeyEventHandler__uget_list ?this)))
-    (bind ?jfirst_N68945 TRUE)
+    (bind ?jfirst_N67821 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68945 FALSE)
+        (bind ?jfirst_N67821 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )

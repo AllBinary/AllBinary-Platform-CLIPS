@@ -204,12 +204,12 @@
         (return 0)
     )
     (bind ?l_i 0)
-    (bind ?jfirst_N67646 TRUE)
+    (bind ?jfirst_N67505 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N67646) then
+        (if (not ?jfirst_N67505) then
             (bind ?l_i (ji (+ ?l_i 2)))
         )
-        (bind ?jfirst_N67646 FALSE)
+        (bind ?jfirst_N67505 FALSE)
         (if (not (< ?l_i (jr_alen ?l_uvs))) then
             (break)
         )

@@ -182,7 +182,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (if (and (< (jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath ?this) (jd2f (jm_getDeltaX_0 (MotionGestureRecognizer__uget_line ?this)))) ?l_minimumMotionGesture) (< (jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath ?this) (jd2f (jm_getDeltaY_0 (MotionGestureRecognizer__uget_line ?this)))) ?l_minimumMotionGesture)) then
+    (if (and (< (jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath ?this) (jd2f (jm_getDeltaX_0 (MotionGestureRecognizer__uget_line ?this)))) (jd2f (float ?l_minimumMotionGesture))) (< (jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath ?this) (jd2f (jm_getDeltaY_0 (MotionGestureRecognizer__uget_line ?this)))) (jd2f (float ?l_minimumMotionGesture)))) then
         (MotionGestureRecognizer__uset_intermediate ?this ?l_current)
         (return 0)
     )
@@ -190,7 +190,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_absGradient (float (jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath ?this) (jd2f ?l_gradient))))
+    (bind ?l_absGradient (jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath ?this) (jd2f ?l_gradient)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

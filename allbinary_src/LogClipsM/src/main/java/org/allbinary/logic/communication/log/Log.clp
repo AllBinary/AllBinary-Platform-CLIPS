@@ -78,7 +78,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (bind ?l_clazz (jr_classNameOf (Log__uget_anyType ?this)))
+    (bind ?l_clazz (jr_classOfObject (Log__uget_anyType ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

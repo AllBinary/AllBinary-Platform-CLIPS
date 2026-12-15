@@ -90,7 +90,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (bind ?l_cachedIntegerCanBeNull (jm_getAt_1__hI ?l_smallIntegerSingletonFactory (jm_intValue_0 ?l_integerCanBeNull)))
+        (bind ?l_cachedIntegerCanBeNull (jm_getAt_1__hU ?l_smallIntegerSingletonFactory (jm_intValue_0 ?l_integerCanBeNull)))
         (if (<> ?*jexc* 0) then
             (break)
         )

@@ -51,12 +51,12 @@
     )
     (bind ?l_size (jr_alen ?l_objectArray))
     (bind ?l_index 0)
-    (bind ?jfirst_N71192 TRUE)
+    (bind ?jfirst_N72327 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N71192) then
+        (if (not ?jfirst_N72327) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N71192 FALSE)
+        (bind ?jfirst_N72327 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -83,16 +83,16 @@
     (bind ?l_allBinaryLayerManager ?p_allBinaryLayerManager)
     (if (<> (KeyPressesAI__uget_on ?this) 0) then
         (bind ?l_index 0)
-        (bind ?jfirst_N71475 TRUE)
+        (bind ?jfirst_N72610 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N71475) then
+            (if (not ?jfirst_N72610) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N71475 FALSE)
+            (bind ?jfirst_N72610 FALSE)
             (if (not (< ?l_index (jr_alen (KeyPressesAI__uget_keys ?this)))) then
                 (break)
             )
-            (BasicAI__m_processKeyAI_1__hI ?this (jm_intValue_0 (jr_aget (KeyPressesAI__uget_keys ?this) ?l_index)))
+            (BasicAI__m_processKeyAI_1__hU ?this (jm_intValue_0 (jr_aget (KeyPressesAI__uget_keys ?this) ?l_index)))
             (if (<> ?*jexc* 0) then
                 (break)
             )

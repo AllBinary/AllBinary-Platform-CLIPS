@@ -86,12 +86,12 @@
     (InputFactory__initFields ?this)
     (bind ?l_size (jr_alen (InputFactory__uget_inputIntegerArray ?this)))
     (bind ?l_index 0)
-    (bind ?jfirst_N68488 TRUE)
+    (bind ?jfirst_N67265 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N68488) then
+        (if (not ?jfirst_N67265) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N68488 FALSE)
+        (bind ?jfirst_N67265 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

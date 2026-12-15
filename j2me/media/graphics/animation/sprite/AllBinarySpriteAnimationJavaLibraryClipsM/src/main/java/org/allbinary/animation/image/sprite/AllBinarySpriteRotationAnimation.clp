@@ -36,7 +36,7 @@
         (return 0)
     )
     (AllBinarySpriteRotationAnimation__initFields ?this)
-    (jm_adjustAngle_1__hU (AllBinarySpriteRotationAnimation__uget_angleInfo ?this) (jm_getFrame_0 (AllBinarySpriteRotationAnimation__uget_sprite ?this)))
+    (jm_adjustAngle_1__hI (AllBinarySpriteRotationAnimation__uget_angleInfo ?this) (jm_getFrame_0 (AllBinarySpriteRotationAnimation__uget_sprite ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -56,7 +56,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_adjustAngle_1__hU (AllBinarySpriteRotationAnimation__uget_angleInfo ?this) (jm_getFrame_0 (AllBinarySpriteRotationAnimation__uget_sprite ?this)))
+    (jm_adjustAngle_1__hI (AllBinarySpriteRotationAnimation__uget_angleInfo ?this) (jm_getFrame_0 (AllBinarySpriteRotationAnimation__uget_sprite ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -67,7 +67,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_adjustAngle_1__hU (AllBinarySpriteRotationAnimation__uget_angleInfo ?this) (jm_getFrame_0 (AllBinarySpriteRotationAnimation__uget_sprite ?this)))
+    (jm_adjustAngle_1__hI (AllBinarySpriteRotationAnimation__uget_angleInfo ?this) (jm_getFrame_0 (AllBinarySpriteRotationAnimation__uget_sprite ?this)))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

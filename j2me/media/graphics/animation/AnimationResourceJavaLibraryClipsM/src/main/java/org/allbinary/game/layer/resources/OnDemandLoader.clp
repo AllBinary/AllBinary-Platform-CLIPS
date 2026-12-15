@@ -88,13 +88,13 @@
     (bind ?l_portion 120)
     (bind ?l_onDemandResources 0)
     (bind ?l_onDemandIndex (jm_size_0 (OnDemandLoader__uget_onDemandResourcesFactory ?this)))
-    (bind ?jfirst_N70819 TRUE)
+    (bind ?jfirst_N69161 TRUE)
     (while TRUE do
-        (bind ?jfirst_N70819 FALSE)
+        (bind ?jfirst_N69161 FALSE)
         (if (not (>= (bind ?l_onDemandIndex (ji (- ?l_onDemandIndex 1))) 0)) then
             (break)
         )
-        (bind ?l_onDemandResources (jm_removeAt_1 (OnDemandLoader__uget_onDemandResourcesFactory ?this) ?l_onDemandIndex))
+        (bind ?l_onDemandResources (jm_remove_1__hI (OnDemandLoader__uget_onDemandResourcesFactory ?this) ?l_onDemandIndex))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -131,13 +131,13 @@
     )
     (bind ?l_onDemandResources 0)
     (bind ?l_onDemandIndex (jr_alen ?l_onDemandArray))
-    (bind ?jfirst_N71443 TRUE)
+    (bind ?jfirst_N69785 TRUE)
     (while TRUE do
-        (bind ?jfirst_N71443 FALSE)
+        (bind ?jfirst_N69785 FALSE)
         (if (not (>= (bind ?l_onDemandIndex (ji (- ?l_onDemandIndex 1))) 0)) then
             (break)
         )
-        (bind ?l_onDemandResources (jm_removeAt_1 (OnDemandLoader__uget_onDemandResourcesFactory ?this) (jr_aget ?l_onDemandArray ?l_onDemandIndex)))
+        (bind ?l_onDemandResources (jm_remove_1__hI (OnDemandLoader__uget_onDemandResourcesFactory ?this) (jr_aget ?l_onDemandArray ?l_onDemandIndex)))
         (if (<> ?*jexc* 0) then
             (break)
         )

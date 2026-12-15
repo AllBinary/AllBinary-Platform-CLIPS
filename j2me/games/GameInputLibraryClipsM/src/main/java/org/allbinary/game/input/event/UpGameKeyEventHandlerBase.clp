@@ -119,9 +119,9 @@
 (deffunction UpGameKeyEventHandlerBase__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (UpGameKeyEventHandlerBase__uget_list ?this)))
-    (bind ?jfirst_N68264 TRUE)
+    (bind ?jfirst_N67844 TRUE)
     (while TRUE do
-        (bind ?jfirst_N68264 FALSE)
+        (bind ?jfirst_N67844 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
@@ -189,12 +189,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N69155 TRUE)
+    (bind ?jfirst_N68735 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69155) then
+        (if (not ?jfirst_N68735) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69155 FALSE)
+        (bind ?jfirst_N68735 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

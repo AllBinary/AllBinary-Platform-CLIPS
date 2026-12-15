@@ -65,12 +65,12 @@
 (deffunction SpriteIndexedAnimation__m_setBasicColorP_1__pO (?this ?p_basicColor)
     (bind ?l_basicColor ?p_basicColor)
     (bind ?l_index 0)
-    (bind ?jfirst_N73789 TRUE)
+    (bind ?jfirst_N71474 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N73789) then
+        (if (not ?jfirst_N71474) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N73789 FALSE)
+        (bind ?jfirst_N71474 FALSE)
         (if (not (< ?l_index (jr_alen (SpriteIndexedAnimation__uget_basicColorArray ?this)))) then
             (break)
         )

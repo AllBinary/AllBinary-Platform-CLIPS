@@ -108,12 +108,12 @@
     (bind ?l_y ?p_y)
     (bind ?l_extraLines 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N69122 TRUE)
+    (bind ?jfirst_N68218 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N69122) then
+        (if (not ?jfirst_N68218) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N69122 FALSE)
+        (bind ?jfirst_N68218 FALSE)
         (if (not (< ?l_index (jr_alen ?l_stringArray))) then
             (break)
         )

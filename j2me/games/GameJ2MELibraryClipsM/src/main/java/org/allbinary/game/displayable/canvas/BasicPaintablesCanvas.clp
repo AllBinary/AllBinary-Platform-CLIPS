@@ -65,12 +65,12 @@
         (return 0)
     )
     (bind ?l_index (ji (- (jr_alen (BasicPaintablesCanvas__uget_paintableArray ?this)) 1)))
-    (bind ?jfirst_N79104 TRUE)
+    (bind ?jfirst_N85173 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N79104) then
+        (if (not ?jfirst_N85173) then
             (bind ?l_index (ji (- ?l_index 1)))
         )
-        (bind ?jfirst_N79104 FALSE)
+        (bind ?jfirst_N85173 FALSE)
         (if (not (>= ?l_index 0)) then
             (break)
         )

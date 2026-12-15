@@ -56,12 +56,12 @@
         (return 0)
     )
     (bind ?l_localIndex 0)
-    (bind ?jfirst_N66933 TRUE)
+    (bind ?jfirst_N66523 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66933) then
+        (if (not ?jfirst_N66523) then
             (bind ?l_localIndex (ji (+ ?l_localIndex 1)))
         )
-        (bind ?jfirst_N66933 FALSE)
+        (bind ?jfirst_N66523 FALSE)
         (if (not (< ?l_localIndex ?l_total)) then
             (break)
         )

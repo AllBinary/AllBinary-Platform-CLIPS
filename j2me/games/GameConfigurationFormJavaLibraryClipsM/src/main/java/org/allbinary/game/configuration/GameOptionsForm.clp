@@ -139,12 +139,12 @@
     (bind ?l_gameConfigurationTextInput 0)
     (bind ?l_textField 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N83527 TRUE)
+    (bind ?jfirst_N79774 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N83527) then
+        (if (not ?jfirst_N79774) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N83527 FALSE)
+        (bind ?jfirst_N79774 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -188,12 +188,12 @@
     (bind ?l_gameConfiguration 0)
     (bind ?l_gauge 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N84165 TRUE)
+    (bind ?jfirst_N80412 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84165) then
+        (if (not ?jfirst_N80412) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N84165 FALSE)
+        (bind ?jfirst_N80412 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -263,12 +263,12 @@
     )
     (bind ?l_item 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N84906 TRUE)
+    (bind ?jfirst_N81153 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N84906) then
+        (if (not ?jfirst_N81153) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N84906 FALSE)
+        (bind ?jfirst_N81153 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )
@@ -335,12 +335,12 @@
     )
     (bind ?l_integer 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N85683 TRUE)
+    (bind ?jfirst_N81930 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N85683) then
+        (if (not ?jfirst_N81930) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N85683 FALSE)
+        (bind ?jfirst_N81930 FALSE)
         (if (not (< ?l_index ?l_size2)) then
             (break)
         )

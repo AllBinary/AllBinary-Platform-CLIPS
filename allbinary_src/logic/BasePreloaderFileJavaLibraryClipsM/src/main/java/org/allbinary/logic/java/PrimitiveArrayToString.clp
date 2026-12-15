@@ -51,12 +51,12 @@
         (return 0)
     )
     (bind ?l_index 0)
-    (bind ?jfirst_N66068 TRUE)
+    (bind ?jfirst_N65787 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N66068) then
+        (if (not ?jfirst_N65787) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N66068 FALSE)
+        (bind ?jfirst_N65787 FALSE)
         (if (not (< ?l_index (jr_alen ?l_floats))) then
             (break)
         )

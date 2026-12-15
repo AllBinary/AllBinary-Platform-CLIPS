@@ -179,7 +179,7 @@
             (if (<> ?*jexc* 0) then
                 (break)
             )
-            (jm_setValue_1__hU (GameConfigurationCentral__uget_SCALE ?this) (jm_getAt_1__hI ?l_smallIntegerSingletonFactory (jm_intValue_0 (Integer__s_valueOfString_1 ?l_value))))
+            (jm_setValue_1__hU (GameConfigurationCentral__uget_SCALE ?this) (jm_getAt_1__hU ?l_smallIntegerSingletonFactory (jm_intValue_0 (Integer__s_valueOfString_1 ?l_value))))
             (if (<> ?*jexc* 0) then
                 (break)
             )
@@ -234,7 +234,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SCALE ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SCALE ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -250,7 +250,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_ORIENTATION ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_ORIENTATION ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -266,7 +266,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SENSOR_UPDATE_RATE ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SENSOR_UPDATE_RATE ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -282,7 +282,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_VIBRATION ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_VIBRATION ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -298,7 +298,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_CHALLENGE_LEVEL ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_CHALLENGE_LEVEL ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -314,7 +314,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_COLLIDE_DAMAGE ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_COLLIDE_DAMAGE ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -330,7 +330,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -346,7 +346,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -362,7 +362,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -378,7 +378,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_CONTROL_LEVEL ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_CONTROL_LEVEL ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -394,7 +394,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SPEED ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_SPEED ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -410,7 +410,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_MAX_GAME_OBJECTS ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_MAX_GAME_OBJECTS ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )
@@ -426,7 +426,7 @@
     (if (<> ?*jexc* 0) then
         (return 0)
     )
-    (jm_appendint_1__hI ?l_stringBuffer (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_MAX_LAYERS ?this))))
+    (jm_appendint_1__hU ?l_stringBuffer (ji (jm_intValue_0 (jm_getValue_0 (GameConfigurationCentral__uget_MAX_LAYERS ?this)))))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

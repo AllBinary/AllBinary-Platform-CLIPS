@@ -126,12 +126,12 @@
     (bind ?l_highScores 0)
     (bind ?l_highScoresAsString 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N80167 TRUE)
+    (bind ?jfirst_N84418 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N80167) then
+        (if (not ?jfirst_N84418) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N80167 FALSE)
+        (bind ?jfirst_N84418 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

@@ -175,12 +175,12 @@
     )
     (bind ?l_anyType 0)
     (bind ?l_index 0)
-    (bind ?jfirst_N80178 TRUE)
+    (bind ?jfirst_N80101 TRUE)
     (while TRUE do
-        (if (not ?jfirst_N80178) then
+        (if (not ?jfirst_N80101) then
             (bind ?l_index (ji (+ ?l_index 1)))
         )
-        (bind ?jfirst_N80178 FALSE)
+        (bind ?jfirst_N80101 FALSE)
         (if (not (< ?l_index ?l_size)) then
             (break)
         )

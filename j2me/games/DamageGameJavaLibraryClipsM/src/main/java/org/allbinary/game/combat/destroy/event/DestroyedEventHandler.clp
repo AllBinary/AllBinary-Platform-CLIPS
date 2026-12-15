@@ -101,9 +101,9 @@
 (deffunction DestroyedEventHandler__m_fireEvent_1__pO (?this ?p_eventObject)
     (bind ?l_eventObject ?p_eventObject)
     (bind ?l_index (jm_size_0 (DestroyedEventHandler__uget_list ?this)))
-    (bind ?jfirst_N74345 TRUE)
+    (bind ?jfirst_N75975 TRUE)
     (while TRUE do
-        (bind ?jfirst_N74345 FALSE)
+        (bind ?jfirst_N75975 FALSE)
         (if (not (>= (bind ?l_index (ji (- ?l_index 1))) 0)) then
             (break)
         )
