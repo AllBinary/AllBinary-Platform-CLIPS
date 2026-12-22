@@ -26,3 +26,12 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/GaryRiley_CLIPS.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/GaryRiley_CLIPS.png" width="310" alt="Gary Riley — CLIPS"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/BrianDonnell_CLIPS.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/BrianDonnell_CLIPS.png" width="310" alt="Brian Donnell — CLIPS"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/RobertSavely_CLIPS.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/RobertSavely_CLIPS.png" width="310" alt="Robert Savely — CLIPS"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/ChrisCulbert_CLIPS.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/ChrisCulbert_CLIPS.png" width="310" alt="Chris Culbert — CLIPS"></a>
+<!-- /polyglot-cards -->
