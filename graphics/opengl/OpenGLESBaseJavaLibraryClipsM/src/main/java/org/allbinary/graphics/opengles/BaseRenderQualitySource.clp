@@ -1,0 +1,40 @@
+; Generated Code Do Not Modify
+; jpackage org.allbinary.graphics.opengles
+; jclass BaseRenderQualitySource extends Object implements RenderQualitySource
+(defglobal ?*BaseRenderQualitySource__sinit* = 0)
+(deffunction BaseRenderQualitySource__clinit ()
+    (if (<> ?*BaseRenderQualitySource__sinit* 0) then
+        (return 0)
+    )
+    (bind ?*BaseRenderQualitySource__sinit* 1)
+    (Object__clinit)
+    (return 0)
+)
+(deffunction BaseRenderQualitySource__initFields (?this)
+    (return 0)
+)
+(deffunction BaseRenderQualitySource__init_0 (?this)
+    (Object__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return (BaseRenderQualitySource__initFields ?this))
+)
+(deffunction BaseRenderQualitySource__new_0 ()
+    (BaseRenderQualitySource__clinit)
+    (bind ?this (jnew ?*jcid_BaseRenderQualitySource* ?*jsize_BaseRenderQualitySource*))
+    (BaseRenderQualitySource__init_0 ?this)
+    (if (<> ?*jexc* 0) then
+        (return 0)
+    )
+    (return ?this)
+)
+(deffunction BaseRenderQualitySource__m_scene_0 (?this)
+    (return (FrameQuality__sget_NONE))
+    (return 0)
+)
+(deffunction BaseRenderQualitySource__m_targetMs_0 (?this)
+    (return 33)
+    (return 0)
+)
+

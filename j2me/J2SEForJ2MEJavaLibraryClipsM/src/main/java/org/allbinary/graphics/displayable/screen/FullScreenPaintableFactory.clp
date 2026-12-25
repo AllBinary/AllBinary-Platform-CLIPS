@@ -37,7 +37,7 @@
     (return 0)
 )
 (deffunction FullScreenPaintableFactory__initFields (?this)
-    (FullScreenPaintableFactory__uset_paintable ?this (NullPaintable__s_getInstance_0))
+    (FullScreenPaintableFactory__uset_paintable ?this (FullScreenPaintable__s_getInstance_0))
     (if (<> ?*jexc* 0) then
         (return 0)
     )

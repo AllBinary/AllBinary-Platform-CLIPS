@@ -99,7 +99,7 @@
     )
     (return ?this)
 )
-(deffunction AllBinaryMidlet__m_setDisplay_1__pO (?this ?p_newDisplay)
+(deffunction AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable (?this ?p_newDisplay)
     (bind ?l_newDisplay ?p_newDisplay)
     (bind ?l_title (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     (if (<> ?*jexc* 0) then
@@ -109,6 +109,12 @@
         (bind ?l_title (jm_getTitle_0 ?l_newDisplay))
         (if (<> ?*jexc* 0) then
             (return 0)
+        )
+        (if (= ?l_title 0) then
+            (bind ?l_title (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+            (if (<> ?*jexc* 0) then
+                (return 0)
+            )
         )
         (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (AllBinaryMidlet__uget_SETTING_ ?this)) ?l_title) (AllBinaryMidlet__uget__DISPLAY_ ?this)) (jm_toString_1__hO__xDisplayable (StringUtil__s_getInstance_0) ?l_newDisplay))) ?this (AllBinaryMidlet__uget_SET_DISPLAY ?this))
         (if (<> ?*jexc* 0) then
@@ -192,7 +198,7 @@
     )
     (return 0)
 )
-(deffunction AllBinaryMidlet__m_setStartStateHashtable_1__pO (?this ?p_hashtable)
+(deffunction AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable (?this ?p_hashtable)
     (bind ?l_hashtable ?p_hashtable)
     (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil ?this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) ?l_hashtable))) ?this (jr_str "setStartStateHashtable"))
     (if (<> ?*jexc* 0) then
@@ -217,7 +223,7 @@
     (return (jgetf_NULL_TABLE (StdUtil__s_getInstance_0)))
     (return 0)
 )
-(deffunction AllBinaryMidlet__m_commandAction_2__pOO (?this ?p_command ?p_displayable)
+(deffunction AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable (?this ?p_command ?p_displayable)
     (bind ?l_command ?p_command)
     (bind ?l_displayable ?p_displayable)
     (return 0)

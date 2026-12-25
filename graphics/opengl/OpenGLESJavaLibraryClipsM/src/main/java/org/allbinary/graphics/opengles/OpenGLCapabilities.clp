@@ -164,7 +164,7 @@
 (deffunction OpenGLCapabilities__m_requireInitialization_0 (?this)
     (return 0)
 )
-(deffunction OpenGLCapabilities__m_initCapabilities_1__pO (?this ?p_gl)
+(deffunction OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 (?this ?p_gl)
     (bind ?l_gl ?p_gl)
     (bind ?l_METHOD_NAME (jr_str "initGLCapabilities"))
     (while TRUE do
@@ -189,7 +189,11 @@
             (break)
         )
         (bind ?l_GL_SHADING_LANGUAGE_VERSION 35724)
-        (OpenGLCapabilities__uset_glShaderVersionString ?this (jm_glGetString_1__hI ?l_gl ?l_GL_SHADING_LANGUAGE_VERSION))
+        (bind ?l_fixedES (if (and (<> (OpenGLCapabilities__uget_glVersionString ?this) 0) (or (or (<> (jm_startsWith_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str "OpenGL ES-CM 1.")) 0) (<> (jm_startsWith_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str "OpenGL ES-CL 1.")) 0)) (<> (jm_startsWith_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str "OpenGL ES 1.")) 0))) then 1 else 0))
+        (if (<> ?*jexc* 0) then
+            (break)
+        )
+        (OpenGLCapabilities__uset_glShaderVersionString ?this (if (<> ?l_fixedES 0) then 0 else (jm_glGetString_1__hI ?l_gl ?l_GL_SHADING_LANGUAGE_VERSION)))
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -273,7 +277,23 @@
                 (if (>= (jm_indexOf_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str " 1.1")) 0) then
                     (OpenGLCapabilities__uset_glVersion ?this (OpenGLCapabilities__uget_VERSION_1_1 ?this))
                 else
-                    (OpenGLCapabilities__uset_glVersion ?this (OpenGLCapabilities__uget_VERSION_UNK ?this))
+                    (if (<> (jm_startsWith_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str "OpenGL ES 2.0")) 0) then
+                        (OpenGLCapabilities__uset_glVersion ?this (OpenGLCapabilities__uget_VERSION_2_0 ?this))
+                    else
+                        (if (<> (jm_startsWith_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str "OpenGL ES 3.0")) 0) then
+                            (OpenGLCapabilities__uset_glVersion ?this (OpenGLCapabilities__uget_VERSION_3_0 ?this))
+                        else
+                            (if (<> (jm_startsWith_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str "OpenGL ES 3.1")) 0) then
+                                (OpenGLCapabilities__uset_glVersion ?this (OpenGLCapabilities__uget_VERSION_3_1 ?this))
+                            else
+                                (if (<> (jm_startsWith_1__hS (OpenGLCapabilities__uget_glVersionString ?this) (jr_str "OpenGL ES 3.2")) 0) then
+                                    (OpenGLCapabilities__uset_glVersion ?this (OpenGLCapabilities__uget_VERSION_3_2 ?this))
+                                else
+                                    (OpenGLCapabilities__uset_glVersion ?this (OpenGLCapabilities__uget_VERSION_UNK ?this))
+                                )
+                            )
+                        )
+                    )
                 )
             )
         )
@@ -363,7 +383,7 @@
         (if (<> ?*jexc* 0) then
             (break)
         )
-        (jm_glGetIntegerv_3__hIAI ?l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) ?l_maxTextureSizeArray 0)
+        (jm_glGetIntegerv_3__hIAI__xint_intA_int ?l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) ?l_maxTextureSizeArray 0)
         (if (<> ?*jexc* 0) then
             (break)
         )
@@ -391,7 +411,7 @@
     )
     (return 0)
 )
-(deffunction OpenGLCapabilities__m_isExtension_1__pO (?this ?p_gameFeature)
+(deffunction OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature (?this ?p_gameFeature)
     (bind ?l_gameFeature ?p_gameFeature)
     (bind ?l_index (jm_indexOf_1__hS (OpenGLCapabilities__uget_glExtensions ?this) (jm_getName_0 ?l_gameFeature)))
     (if (<> ?*jexc* 0) then
@@ -583,12 +603,12 @@
             (break)
         )
         (bind ?l_index 0)
-        (bind ?jfirst_N80327 TRUE)
+        (bind ?jfirst_N77966 TRUE)
         (while TRUE do
-            (if (not ?jfirst_N80327) then
+            (if (not ?jfirst_N77966) then
                 (bind ?l_index (ji (+ ?l_index 1)))
             )
-            (bind ?jfirst_N80327 FALSE)
+            (bind ?jfirst_N77966 FALSE)
             (if (not (< ?l_index ?l_size)) then
                 (break)
             )
